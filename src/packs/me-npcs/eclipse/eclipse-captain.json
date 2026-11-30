@@ -900,7 +900,63 @@
   "folder": "menpcfoldr000006",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "beba49a0c92f6dff": {
+          "names": [
+            "M-451 Firestorm"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "eclipsecaporders": {
+          "names": [
+            "Issue Orders"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "fbfcd10ec3080cb1": {
+          "names": [
+            "Duelist Armor (H)"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "IFXb7ovdvoJSOKaV": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "RWaJo5pqPRfWzUEL": {
+          "names": [
+            "Armored Fist"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "uT3coyBs6cshld00": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "uT3coyBs6cshld01": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "uT3coyBs6cstrk00": {
+          "names": [
+            "M-451 Firestorm"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "VSIgZDyLtf7Rnbdl": {
+          "names": [
+            "Immolate"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        }
+      }
     }
   },
   "ownership": {

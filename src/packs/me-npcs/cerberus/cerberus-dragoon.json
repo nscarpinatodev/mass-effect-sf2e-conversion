@@ -5,7 +5,53 @@
   "folder": "menpcfoldr000004",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "025cd3042266cf41": {
+          "names": [
+            "M-96 Mattock"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "ce3bdr490on0a001": {
+          "names": [
+            "Biotic Lash (Area)",
+            "Lash (NPC)"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ce3bdr490on0m001": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ce3bdr490on0r001": {
+          "names": [
+            "Assault Rifle",
+            "M-96 Mattock"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ce3bdr490on0s001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ce3bdr490on0w001": {
+          "names": [
+            "Biotic Lash"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "d0e39859edeb5ae6": {
+          "names": [
+            "Phoenix Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        }
+      }
     }
   },
   "ownership": {

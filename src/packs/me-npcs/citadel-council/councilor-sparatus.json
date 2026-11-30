@@ -511,7 +511,34 @@
   "folder": "menpcfoldr000002",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "HmheiUDGEARDPTch": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "tcg4HV1b7L0PHac7": {
+          "names": [
+            "M-3 Predator",
+            "Sidearm"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "tHLzhfG1kNZCla9B": {
+          "names": [
+            "Skeptical Rebuttal"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "vw5AERZPizwpn000": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        }
+      }
     }
   },
   "ownership": {

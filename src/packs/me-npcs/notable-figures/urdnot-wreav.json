@@ -955,7 +955,69 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "urdnotwreav00001": {
+          "names": [
+            "M-300 Claymore"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "urdnotwreav00002": {
+          "names": [
+            "M-300 Claymore"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "urdnotwreav00003": {
+          "names": [
+            "Colossus Armor (H)"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "urdnotwreav00004": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "urdnotwreav00005": {
+          "names": [
+            "Shield HP Mod - Tier 3"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "urdnotwreav00006": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "urdnotwreav00007": {
+          "names": [
+            "Headbutt"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "urdnotwreav00008": {
+          "names": [
+            "Krogan Regeneration"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "urdnotwreav00009": {
+          "names": [
+            "Clan Chief's Roar"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "urdnotwreav00010": {
+          "names": [
+            "Issue Orders"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        }
+      }
     }
   },
   "ownership": {

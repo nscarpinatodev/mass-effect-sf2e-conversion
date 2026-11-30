@@ -749,7 +749,52 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "71f39cfc36f4be3f": {
+          "names": [
+            "Predator Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "8b6b53205eb93329": {
+          "names": [
+            "Phaeston"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "9Q6BUrX5ZUcDwNEX": {
+          "names": [
+            "Disciplined Volley"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "h6fePWVk430vL9Gh": {
+          "names": [
+            "Omni-Blade"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "kGkxedJ4MMB1zwOI": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "R7VUO5PXC6KNFnmD": {
+          "names": [
+            "Phaeston",
+            "Phaeston Rifle"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "RYxQtTJcA3shld00": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        }
+      }
     }
   },
   "ownership": {

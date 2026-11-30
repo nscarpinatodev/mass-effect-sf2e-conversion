@@ -800,7 +800,57 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "nassanadanti0001": {
+          "names": [
+            "M-6 Carnifex"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "nassanadanti0002": {
+          "names": [
+            "M-6 Carnifex"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "nassanadanti0003": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "nassanadanti0004": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "nassanadanti0005": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "nassanadanti0006": {
+          "names": [
+            "Warp (NPC)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "nassanadanti0007": {
+          "names": [
+            "Issue Orders"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "nassanadanti0008": {
+          "names": [
+            "Hired Guns"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

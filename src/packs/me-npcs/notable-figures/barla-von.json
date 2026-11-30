@@ -513,7 +513,40 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "barlavon00000001": {
+          "names": [
+            "Holdout Pistol",
+            "M-3 Predator"
+          ],
+          "since": "2026-10-09T02:46:37.000Z"
+        },
+        "barlavon00000002": {
+          "names": [
+            "Shadow Broker's Ear"
+          ],
+          "since": "2026-10-09T02:46:37.000Z"
+        },
+        "barlavon00000003": {
+          "names": [
+            "Pressure Suit"
+          ],
+          "since": "2026-10-09T02:46:37.000Z"
+        },
+        "barlavon00000004": {
+          "names": [
+            "Call in a Favor"
+          ],
+          "since": "2026-10-09T02:46:37.000Z"
+        },
+        "barlavon00wpn000": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        }
+      }
     }
   },
   "ownership": {

@@ -369,7 +369,21 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "4cd092b4829dcf93": {
+          "names": [
+            "Predator Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "NPCMelee003300A1": {
+          "names": [
+            "Bite"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

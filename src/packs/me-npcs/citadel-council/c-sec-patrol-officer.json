@@ -662,7 +662,45 @@
   "folder": "menpcfoldr000002",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "csecpatrol000001": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecpatrol000002": {
+          "names": [
+            "Stun Baton"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecpatrol000003": {
+          "names": [
+            "Halt! C-Sec!"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecpatrol000004": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecpatrol000005": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecpatrol000006": {
+          "names": [
+            "Predator Armor (L)"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        }
+      }
     }
   },
   "ownership": {

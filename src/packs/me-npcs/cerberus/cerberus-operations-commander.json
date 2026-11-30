@@ -5,7 +5,40 @@
   "folder": "menpcfoldr000004",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "bfaffb987302e0cc": {
+          "names": [
+            "Phoenix Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "cb4ace867d1c5eab": {
+          "names": [
+            "M-96 Mattock"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "ce3bcmdrm0000001": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ce3bcmdrs0000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ce3bcmdrw0000001": {
+          "names": [
+            "Assault Rifle",
+            "M-96 Mattock"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        }
+      }
     }
   },
   "ownership": {

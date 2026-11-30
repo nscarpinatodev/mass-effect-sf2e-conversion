@@ -5,7 +5,72 @@
   "folder": "menpcfoldr000009",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "7d5e7298f2adbf7d": {
+          "names": [
+            "N7 Hurricane"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "bcb09882583c47ec": {
+          "names": [
+            "Predator Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "samara0000000001": {
+          "names": [
+            "Reave",
+            "Reave (NPC)"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "samara0000000002": {
+          "names": [
+            "Biotic Throw",
+            "Throw (NPC)"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "samara0000000003": {
+          "names": [
+            "Justicar's Resolve"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "samara0000000004": {
+          "names": [
+            "Biotic Deflection"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "samarhm000000001": {
+          "names": [
+            "Shield HP Mod - Tier 3"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "samarrm000000001": {
+          "names": [
+            "Shield Regen Mod - Tier 2"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "samarsh000000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "samarw0000000001": {
+          "names": [
+            "M-9 Tempest",
+            "N7 Hurricane"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        }
+      }
     }
   },
   "ownership": {

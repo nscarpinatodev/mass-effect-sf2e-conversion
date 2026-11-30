@@ -615,7 +615,40 @@
   "folder": "menpcfoldr000007",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "4ecdb94d4666d482": {
+          "names": [
+            "M-27 Scimitar"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "e7b5dc03c1f3d1be": {
+          "names": [
+            "Gladiator Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "KEpHwQF7FxyJ1Hpg": {
+          "names": [
+            "Vorcha Regeneration"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "rP3shFM4nAX8uJQg": {
+          "names": [
+            "M-27 Scimitar",
+            "Shotgun"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "YGvAw5eJmuFwnbB4": {
+          "names": [
+            "Claws"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

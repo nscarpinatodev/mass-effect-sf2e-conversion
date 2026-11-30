@@ -1121,7 +1121,75 @@
   "folder": "menpcfoldr000009",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "jacobtaylor00001": {
+          "names": [
+            "M-23 Eviscerator"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "jacobtaylor00002": {
+          "names": [
+            "M-23 Eviscerator"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "jacobtaylor00003": {
+          "names": [
+            "M-5 Phalanx"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "jacobtaylor00004": {
+          "names": [
+            "M-5 Phalanx"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "jacobtaylor00005": {
+          "names": [
+            "Predator Armor (M)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "jacobtaylor00006": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "jacobtaylor00007": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "jacobtaylor00008": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "jacobtaylor00009": {
+          "names": [
+            "Activate Biotic Barrier (NPC)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "jacobtaylor00010": {
+          "names": [
+            "Pull (NPC)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "jacobtaylor00011": {
+          "names": [
+            "Incendiary Ammo"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        }
+      }
     }
   },
   "ownership": {

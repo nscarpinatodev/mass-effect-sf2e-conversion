@@ -847,7 +847,58 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "1b851a63d4c6bf00": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "425a1f3881cd0666": {
+          "names": [
+            "Mantis Armor (L)"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "MENPC00000strk01": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "MENPC00000wpn000": {
+          "names": [
+            "M-8 Avenger"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "NPCAction000001A": {
+          "names": [
+            "Activate Biotic Barrier (NPC)"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCMelee0000001A": {
+          "names": [
+            "Combat Strike"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCRanged000001A": {
+          "names": [
+            "Autotarget Rifle",
+            "M-8 Avenger"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCShield000001A": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

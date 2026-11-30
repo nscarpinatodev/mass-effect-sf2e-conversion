@@ -5,7 +5,65 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "12ae62e9f44881f9": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "199a40a192d30e8d": {
+          "names": [
+            "Heavy Combat Frame"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "37a3f76a1ffb358d": {
+          "names": [
+            "Rocket Barrage"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "6429896854341980": {
+          "names": [
+            "Shield HP Mod - Tier 4",
+            "Shield HP Mod — Tier 4"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "6af333345085af3b": {
+          "names": [
+            "Geth Armor Plating"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "93046b4471ed9c8d": {
+          "names": [
+            "Particle Cannon"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "beb3d62e7233f8e5": {
+          "names": [
+            "Kinetic Barrier"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "e9f1b1b585a47138": {
+          "names": [
+            "Network Boost"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "fef1fa94b8bec88e": {
+          "names": [
+            "Shield Regen Mod - Tier 4",
+            "Shield Regen Mod — Tier 4"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        }
+      }
     }
   },
   "ownership": {

@@ -316,7 +316,21 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "NPCMelee0000001A": {
+          "names": [
+            "Bite"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCRanged000001A": {
+          "names": [
+            "Thrown Debris"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

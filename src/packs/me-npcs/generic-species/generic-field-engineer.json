@@ -686,7 +686,46 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "6b717d2cd68162b7": {
+          "names": [
+            "M-9 Tempest"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "96b5c2bac5b197a1": {
+          "names": [
+            "Predator Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "fv9adaWIN1OQdPyu": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "JXw2e58Ce4QNuint": {
+          "names": [
+            "Overload"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "Ol2ZzLVbMUMb4EVc": {
+          "names": [
+            "M-9 Tempest",
+            "Sidearm"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "UNV9IjBREI1hB43T": {
+          "names": [
+            "Deploy Combat Drone"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

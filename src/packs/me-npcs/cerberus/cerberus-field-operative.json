@@ -5,7 +5,40 @@
   "folder": "menpcfoldr000004",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "201cb81e2bee6cdd": {
+          "names": [
+            "Phoenix Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "2f84a2fa207c098d": {
+          "names": [
+            "M-5 Phalanx"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "ce3bop3rvm000001": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ce3bop3rvs000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ce3bop3rvw000001": {
+          "names": [
+            "Holdout Pistol",
+            "M-5 Phalanx"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        }
+      }
     }
   },
   "ownership": {

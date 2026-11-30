@@ -830,7 +830,57 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "maelonheplor0001": {
+          "names": [
+            "M-4 Shuriken"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "maelonheplor0002": {
+          "names": [
+            "M-4 Shuriken"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "maelonheplor0003": {
+          "names": [
+            "Explorer Armor (L)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "maelonheplor0004": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "maelonheplor0005": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "maelonheplor0006": {
+          "names": [
+            "Incinerate (NPC)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "maelonheplor0007": {
+          "names": [
+            "Combat Drone (NPC)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "maelonheplor0008": {
+          "names": [
+            "Field Stimulant"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

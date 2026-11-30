@@ -1117,7 +1117,81 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "lorddarius000001": {
+          "names": [
+            "M-8 Avenger"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "lorddarius000002": {
+          "names": [
+            "M-8 Avenger"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "lorddarius000003": {
+          "names": [
+            "M-27 Scimitar"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "lorddarius000004": {
+          "names": [
+            "M-27 Scimitar"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "lorddarius000005": {
+          "names": [
+            "Onyx Armor (M)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "lorddarius000006": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "lorddarius000007": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "lorddarius000008": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "lorddarius000009": {
+          "names": [
+            "Carnage"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "lorddarius000010": {
+          "names": [
+            "Immunity"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "lorddarius000011": {
+          "names": [
+            "Shield Boost"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "lorddarius000012": {
+          "names": [
+            "Issue Orders"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

@@ -3,7 +3,24 @@
   "type": "npc",
   "img": "modules/mass-effect-sf2e-conversion/assets/img/ships/Turian_cruiser_Front.png",
   "folder": null,
-  "flags": {},
+  "flags": {
+    "mass-effect-sf2e-conversion": {
+      "itemHistory": {
+        "10d27e8432f16080": {
+          "names": [
+            "Broadside Cannons"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "6f32b66f37d04528": {
+          "names": [
+            "ECM Burst"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
+    }
+  },
   "ownership": {
     "default": 0
   },

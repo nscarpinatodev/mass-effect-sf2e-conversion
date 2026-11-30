@@ -707,7 +707,51 @@
   "folder": "menpcfoldr000002",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "csecenforcer0001": {
+          "names": [
+            "M-8 Avenger"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecenforcer0002": {
+          "names": [
+            "Stun Baton"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecenforcer0003": {
+          "names": [
+            "Takedown"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecenforcer0004": {
+          "names": [
+            "Cuff"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecenforcer0005": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecenforcer0006": {
+          "names": [
+            "M-8 Avenger"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecenforcer0007": {
+          "names": [
+            "Predator Armor (M)"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        }
+      }
     }
   },
   "ownership": {

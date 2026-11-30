@@ -738,7 +738,51 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "helenablake00001": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "helenablake00002": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "helenablake00003": {
+          "names": [
+            "Duelist Armor (L)"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "helenablake00004": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "helenablake00005": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "helenablake00006": {
+          "names": [
+            "Friends in Low Places"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "helenablake00007": {
+          "names": [
+            "Issue Orders"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        }
+      }
     }
   },
   "ownership": {

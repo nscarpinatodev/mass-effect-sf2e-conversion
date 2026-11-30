@@ -896,7 +896,63 @@
   "folder": "menpcfoldr000002",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "csecaptain000001": {
+          "names": [
+            "M-5 Phalanx"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecaptain000002": {
+          "names": [
+            "Stun Baton"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecaptain000003": {
+          "names": [
+            "Coordinate Response"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecaptain000004": {
+          "names": [
+            "C-Sec Authority"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecaptain000005": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecaptain000006": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecaptain000007": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecaptain000008": {
+          "names": [
+            "M-5 Phalanx"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecaptain000009": {
+          "names": [
+            "Predator Armor (M)"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        }
+      }
     }
   },
   "ownership": {

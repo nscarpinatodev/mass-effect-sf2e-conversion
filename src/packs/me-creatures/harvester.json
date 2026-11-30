@@ -5,7 +5,33 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "b8030546a108d0a5": {
+          "names": [
+            "Titan Combat Frame"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "e8bdb369cd3707e9": {
+          "names": [
+            "Acid Spit"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "ec8e915ff5b5e33c": {
+          "names": [
+            "Reaper Armor"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "f8b7d43717863532": {
+          "names": [
+            "Claw"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

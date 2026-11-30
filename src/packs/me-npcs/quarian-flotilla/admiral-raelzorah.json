@@ -781,7 +781,52 @@
   "folder": "menpcfoldr000008",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "2GgJKkt0s0shld00": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "7f5f9fe8b918e5a3": {
+          "names": [
+            "Explorer Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "8Bav15rlWncpmlzD": {
+          "names": [
+            "Omni-Blade"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "bwK3p5vtS2zkKMK5": {
+          "names": [
+            "Sabotage"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "fb20a127663efb91": {
+          "names": [
+            "M-5 Phalanx"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "LU2cG2NjXeAAQF5p": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "N7qUt3sbaKtFY3M6": {
+          "names": [
+            "M-5 Phalanx",
+            "Sidearm"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

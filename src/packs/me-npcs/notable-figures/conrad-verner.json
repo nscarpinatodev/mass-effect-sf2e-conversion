@@ -428,7 +428,34 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "0Ikh0dwzdmEK93Wb": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "o8n0omqHYbcgYPhP": {
+          "names": [
+            "Misguided Heroics"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "OJDv2bgitjwpn000": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "YbhKrZguS7fIja6l": {
+          "names": [
+            "Borrowed Pistol",
+            "M-3 Predator"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

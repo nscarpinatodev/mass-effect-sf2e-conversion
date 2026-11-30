@@ -1126,7 +1126,82 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "2l72wM8Snt2Omjjq": {
+          "names": [
+            "Adrenaline Rush"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "54f9d5a71bd514d6": {
+          "names": [
+            "Predator Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "8gb8TloAVQDXuL62": {
+          "names": [
+            "Omni-Blade"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "Dl6cg4aleU7G1zS7": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "e21b2ab14da7885d": {
+          "names": [
+            "M-99 Saber"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "JP7MqAG3gk8DLbGe": {
+          "names": [
+            "Concussive Shot"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "KmUQiXQxEsZxIUEs": {
+          "names": [
+            "M-8 Avenger",
+            "M-99 Saber"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "RxxaNOgPDBYkZ2uv": {
+          "names": [
+            "Squad Command"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "tjqeoYNW2ce0BawR": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "x0JYzl5SGeshld00": {
+          "names": [
+            "Shield HP Mod - Tier 3"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "x0JYzl5SGeshld01": {
+          "names": [
+            "Shield Regen Mod - Tier 2"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "x0JYzl5SGewpn000": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        }
+      }
     }
   },
   "ownership": {

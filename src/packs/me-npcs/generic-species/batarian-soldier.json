@@ -647,7 +647,40 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "3dab1df4f2cb51d0": {
+          "names": [
+            "M-8 Avenger"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "9d7d7b27a4fe6e8f": {
+          "names": [
+            "Mantis Armor (M)"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCMelee0000001A": {
+          "names": [
+            "Combat Strike"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCRanged000001A": {
+          "names": [
+            "Assault Rifle",
+            "M-8 Avenger"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCShield000001A": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

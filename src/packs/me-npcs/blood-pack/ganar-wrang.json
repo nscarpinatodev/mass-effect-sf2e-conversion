@@ -712,7 +712,52 @@
   "folder": "menpcfoldr000007",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "3fc59c7886acac14": {
+          "names": [
+            "Gladiator Armor (H)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "aaTCNJv0APPKpE7L": {
+          "names": [
+            "Redundant Physiology"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "augxxlM9LAaRBZW9": {
+          "names": [
+            "Blood Rage"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "BmyA7zJVIMolLYwP": {
+          "names": [
+            "Krogan Charge"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "c7c26bdf8c4335c3": {
+          "names": [
+            "M-11 Wraith"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "GvXoLWbtU5GSy9LD": {
+          "names": [
+            "Heavy Shotgun",
+            "M-11 Wraith"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "kGPKUstkGETuk1GX": {
+          "names": [
+            "Krogan Headbutt"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

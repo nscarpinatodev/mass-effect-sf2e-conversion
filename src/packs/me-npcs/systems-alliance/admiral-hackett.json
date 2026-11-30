@@ -5,7 +5,39 @@
   "folder": "menpcfoldr000001",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "f1a2b3c4d5wpn000": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "hcktta0000000001": {
+          "names": [
+            "Fleet Command"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "hcktta0000000002": {
+          "names": [
+            "Strategic Directive"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "hckttsh000000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "hckttw0000000001": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        }
+      }
     }
   },
   "ownership": {

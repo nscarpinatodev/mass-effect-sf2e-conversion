@@ -735,7 +735,46 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "48b7794c6b87807c": {
+          "names": [
+            "M-300 Claymore"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "f883fb7a4d3c4792": {
+          "names": [
+            "Colossus Armor (H)"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "MENPC00000shld00": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "NPCMelee0000001A": {
+          "names": [
+            "Headbutt"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCMelee0000002A": {
+          "names": [
+            "Claymore Shotgun",
+            "M-300 Claymore"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCShield000001A": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

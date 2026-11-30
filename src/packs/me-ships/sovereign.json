@@ -3,7 +3,60 @@
   "type": "npc",
   "img": "modules/mass-effect-sf2e-conversion/assets/img/ships/Sovereign_charshot_LE.png",
   "folder": null,
-  "flags": {},
+  "flags": {
+    "mass-effect-sf2e-conversion": {
+      "itemHistory": {
+        "sovereignrea0001": {
+          "names": [
+            "Main Gun"
+          ],
+          "since": "2026-10-21T16:42:09.000Z"
+        },
+        "sovereignrea0002": {
+          "names": [
+            "Tendril"
+          ],
+          "since": "2026-10-21T16:42:09.000Z"
+        },
+        "sovereignrea0003": {
+          "names": [
+            "Kinetic Barrier Array"
+          ],
+          "since": "2026-10-21T16:42:09.000Z"
+        },
+        "sovereignrea0004": {
+          "names": [
+            "Indoctrination"
+          ],
+          "since": "2026-10-21T16:42:09.000Z"
+        },
+        "sovereignrea0005": {
+          "names": [
+            "I Am Sovereign"
+          ],
+          "since": "2026-10-21T16:42:09.000Z"
+        },
+        "sovereignrea0006": {
+          "names": [
+            "Avatar"
+          ],
+          "since": "2026-10-21T16:42:09.000Z"
+        },
+        "sovereignrea0007": {
+          "names": [
+            "Mass Relay Control"
+          ],
+          "since": "2026-10-21T16:42:09.000Z"
+        },
+        "sovereignrea0008": {
+          "names": [
+            "Reaper Hull"
+          ],
+          "since": "2026-10-21T16:42:09.000Z"
+        }
+      }
+    }
+  },
   "ownership": {
     "default": 0
   },

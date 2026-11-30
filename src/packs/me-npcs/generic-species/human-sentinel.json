@@ -913,7 +913,65 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "4m0P5X0PhbyGLDPf": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "77d49e5da2336a00": {
+          "names": [
+            "Predator Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "a69b4b1bb1d5f810": {
+          "names": [
+            "M-9 Tempest"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "bOK8qsY2IlQUgi5q": {
+          "names": [
+            "M-9 Tempest",
+            "Submachine Gun"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "IqXEBpZQAkshld00": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "IqXEBpZQAkshld01": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "STvCxOJEHsrIHO6k": {
+          "names": [
+            "Tech Armor Detonation"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "WmTzK1VPprylNmx3": {
+          "names": [
+            "Warp",
+            "Warp (NPC)"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "Zy0ijYLHSRiRhcT5": {
+          "names": [
+            "Biotic Strike"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

@@ -3,7 +3,24 @@
   "type": "npc",
   "img": "modules/mass-effect-sf2e-conversion/assets/img/ships/Citadel_fleet_2183.png",
   "folder": null,
-  "flags": {},
+  "flags": {
+    "mass-effect-sf2e-conversion": {
+      "itemHistory": {
+        "528b8170edca54c7": {
+          "names": [
+            "Broadside Cannons"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "5ad7c00cfce7987c": {
+          "names": [
+            "Spinal Mass Accelerator"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
+    }
+  },
   "ownership": {
     "default": 0
   },

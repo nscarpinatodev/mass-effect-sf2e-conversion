@@ -806,7 +806,53 @@
   "folder": "menpcfoldr000006",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "14ad7fb5f814670e": {
+          "names": [
+            "M-100 Grenade Launcher"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "ARSBf3GejLwpn000": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "f381c0d003c2fa3c": {
+          "names": [
+            "Duelist Armor (H)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "irmB5jPcXTs1AJ9m": {
+          "names": [
+            "M-3 Predator",
+            "Sidearm"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "qMDRn7Ba4YLqjTyH": {
+          "names": [
+            "Missile Barrage"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "Rawp2w6IdpsRfFk3": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "SZSGHHSwsUbD7rEh": {
+          "names": [
+            "M-100 Grenade Launcher",
+            "Missile Launcher"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

@@ -5,7 +5,52 @@
   "folder": "menpcfoldr000001",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "1358d7b95da6285d": {
+          "names": [
+            "M-99 Saber"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "andsna0000000001": {
+          "names": [
+            "Inspiring Presence"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "andsnhm000000001": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "andsnsh000000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "andsnw0000000001": {
+          "names": [
+            "M-8 Avenger",
+            "M-99 Saber"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "andsnw0000000002": {
+          "names": [
+            "Combat Knife"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "c25755934f539630": {
+          "names": [
+            "Onyx Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        }
+      }
     }
   },
   "ownership": {

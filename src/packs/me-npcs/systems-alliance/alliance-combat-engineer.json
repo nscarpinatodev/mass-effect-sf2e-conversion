@@ -687,7 +687,46 @@
   "folder": "menpcfoldr000001",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "24c0d1d596bc49a4": {
+          "names": [
+            "Onyx Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "3SOlNjCK5y5XMt6A": {
+          "names": [
+            "M-9 Tempest",
+            "Sidearm"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "88057444f477480b": {
+          "names": [
+            "M-9 Tempest"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "lNiUGoMQEga87jjH": {
+          "names": [
+            "Overload"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "vIG5obRqSVTCyBxv": {
+          "names": [
+            "Deploy Combat Drone"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "yxZGhVU16MCmh1lr": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

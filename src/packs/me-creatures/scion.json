@@ -5,7 +5,33 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "3df83120dc7ea3a0": {
+          "names": [
+            "Tentacle Slam"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "420c009824caae95": {
+          "names": [
+            "Acid Spray"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "848de21a3258a40a": {
+          "names": [
+            "Collector Armor Plating"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "e68acfaa42238638": {
+          "names": [
+            "Heavy Combat Frame"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        }
+      }
     }
   },
   "ownership": {

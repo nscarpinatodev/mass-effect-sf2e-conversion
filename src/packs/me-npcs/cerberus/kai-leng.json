@@ -5,7 +5,58 @@
   "folder": "menpcfoldr000004",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "34b0f928a4132b16": {
+          "names": [
+            "Phoenix Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "a0a3fca43aae55a6": {
+          "names": [
+            "Black Widow"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "k4il3nga00000001": {
+          "names": [
+            "Phase Cloak"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "k4il3ngm00000001": {
+          "names": [
+            "Shield HP Mod - Tier 3"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "k4il3ngr00000001": {
+          "names": [
+            "Black Widow",
+            "Sniper Rifle"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "k4il3ngr00000002": {
+          "names": [
+            "Shield Regen Mod - Tier 3"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "k4il3ngs00000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "k4il3ngw00000001": {
+          "names": [
+            "Omni-Katana"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        }
+      }
     }
   },
   "ownership": {

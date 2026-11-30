@@ -868,7 +868,59 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "4817185938d6bac7": {
+          "names": [
+            "M-5 Phalanx"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "64232a59a0529bc7": {
+          "names": [
+            "Predator Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "cPeOMqKB4WNE0QRV": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "iAIG7Dyc5qCDyTJS": {
+          "names": [
+            "Biotic Warhammer"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "j8nmssSOBfilfUcX": {
+          "names": [
+            "Heavy Pistol",
+            "M-5 Phalanx"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "Lvm0ECmKl3vbsI7z": {
+          "names": [
+            "Matriarch's Throw",
+            "Throw (NPC)"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "Q31W9lrKoYshld00": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "Q31W9lrKoYshld01": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        }
+      }
     }
   },
   "ownership": {

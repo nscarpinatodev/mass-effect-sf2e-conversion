@@ -5,7 +5,52 @@
   "folder": "menpcfoldr000004",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "2851f42db8e7ffc4": {
+          "names": [
+            "Phoenix Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "63bcafd7ce8b9720": {
+          "names": [
+            "M-9 Tempest"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "mys1cl0000000001": {
+          "names": [
+            "Phantom Cloak"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "mys1ps0000000001": {
+          "names": [
+            "Light Pistol",
+            "M-9 Tempest"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "mys1sa0000000001": {
+          "names": [
+            "Sneak Attack"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "mys1sh0000000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "mys1sw0000000001": {
+          "names": [
+            "Plasma Sword"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        }
+      }
     }
   },
   "ownership": {

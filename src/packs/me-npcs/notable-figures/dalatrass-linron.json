@@ -311,7 +311,21 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "dalatrasslin0001": {
+          "names": [
+            "Fist"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "dalatrasslin0002": {
+          "names": [
+            "Salarian Union"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        }
+      }
     }
   },
   "ownership": {

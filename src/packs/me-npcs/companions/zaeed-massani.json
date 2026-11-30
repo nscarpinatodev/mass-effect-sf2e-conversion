@@ -1152,7 +1152,81 @@
   "folder": "menpcfoldr000009",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "zaeedmassani0001": {
+          "names": [
+            "M-76 Revenant"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "zaeedmassani0002": {
+          "names": [
+            "M-76 Revenant"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "zaeedmassani0003": {
+          "names": [
+            "M-97 Viper"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "zaeedmassani0004": {
+          "names": [
+            "M-97 Viper"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "zaeedmassani0005": {
+          "names": [
+            "Predator Armor (H)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "zaeedmassani0006": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "zaeedmassani0007": {
+          "names": [
+            "Shield HP Mod - Tier 3"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "zaeedmassani0008": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "zaeedmassani0009": {
+          "names": [
+            "Disruptor Ammo"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "zaeedmassani0010": {
+          "names": [
+            "Concussive Shot"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "zaeedmassani0011": {
+          "names": [
+            "Inferno Grenade"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "zaeedmassani0012": {
+          "names": [
+            "Too Mean to Die"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        }
+      }
     }
   },
   "ownership": {

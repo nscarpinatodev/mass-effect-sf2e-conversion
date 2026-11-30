@@ -5,7 +5,63 @@
   "folder": "menpcfoldr000004",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "60962413527b2f01": {
+          "names": [
+            "Phoenix Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "e1f2a3b4c5raptor": {
+          "names": [
+            "M-13 Raptor"
+          ],
+          "since": "2026-10-09T02:46:37.000Z"
+        },
+        "e1f2a3b4c5wpn000": {
+          "names": [
+            "M-25 Hornet"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "mys2ar0000000001": {
+          "names": [
+            "M-13 Raptor"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "mys2cl0000000001": {
+          "names": [
+            "Phantom Cloak"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "mys2sa0000000001": {
+          "names": [
+            "Sneak Attack"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "mys2sh0000000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "mys2smg000000001": {
+          "names": [
+            "M-25 Hornet"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "mys2sw0000000001": {
+          "names": [
+            "Plasma Sword"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        }
+      }
     }
   },
   "ownership": {

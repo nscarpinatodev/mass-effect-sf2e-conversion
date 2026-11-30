@@ -407,7 +407,27 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "0Mc86jGHCiKczT6e": {
+          "names": [
+            "Words of Insight"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "F7quTxoCPnEJMyqv": {
+          "names": [
+            "Biotic Push"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "wQo87KQwMKGMT9Xm": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

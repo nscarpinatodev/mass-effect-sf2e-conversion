@@ -3,7 +3,18 @@
   "type": "npc",
   "img": "modules/mass-effect-sf2e-conversion/assets/img/vehicles/ME2_Cerberus_Kodiak_Shuttle.png",
   "folder": null,
-  "flags": {},
+  "flags": {
+    "mass-effect-sf2e-conversion": {
+      "itemHistory": {
+        "2599f623d99c04d6": {
+          "names": [
+            "Chin Gun"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
+    }
+  },
   "ownership": {
     "default": 0
   },

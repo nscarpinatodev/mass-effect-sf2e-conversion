@@ -5,7 +5,40 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "39f6c05ddb265ad2": {
+          "names": [
+            "Biotic Shockwave",
+            "Shockwave (NPC)"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "4b5068a760a9d822": {
+          "names": [
+            "Biotic Barrier"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "6b25f4ccbdd7abde": {
+          "names": [
+            "Eye Beam"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "8c3f39798f062add": {
+          "names": [
+            "Titan Combat Frame"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "f76c16ccae3d4bae": {
+          "names": [
+            "Collector Armor Plating"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

@@ -5,7 +5,46 @@
   "folder": "menpcfoldr000004",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "c30733d2db57f342": {
+          "names": [
+            "M-4 Shuriken"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "ce3bmed1ca000001": {
+          "names": [
+            "Field Triage"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ce3bmed1ca000002": {
+          "names": [
+            "Medi-Gel Injection"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ce3bmed1cs000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ce3bmed1cw000001": {
+          "names": [
+            "Light Pistol",
+            "M-4 Shuriken"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "e8745849be3636ab": {
+          "names": [
+            "Phoenix Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        }
+      }
     }
   },
   "ownership": {

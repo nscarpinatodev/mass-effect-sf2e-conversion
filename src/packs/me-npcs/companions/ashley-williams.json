@@ -1103,7 +1103,75 @@
   "folder": "menpcfoldr000009",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "ashleywillia0001": {
+          "names": [
+            "M-96 Mattock"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "ashleywillia0002": {
+          "names": [
+            "M-96 Mattock"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "ashleywillia0003": {
+          "names": [
+            "M-97 Viper"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "ashleywillia0004": {
+          "names": [
+            "M-97 Viper"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "ashleywillia0005": {
+          "names": [
+            "Predator Armor (M)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "ashleywillia0006": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "ashleywillia0007": {
+          "names": [
+            "Shield HP Mod - Tier 3"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "ashleywillia0008": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "ashleywillia0009": {
+          "names": [
+            "Concussive Shot"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "ashleywillia0010": {
+          "names": [
+            "Marksman"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "ashleywillia0011": {
+          "names": [
+            "Inferno Grenade"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        }
+      }
     }
   },
   "ownership": {

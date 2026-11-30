@@ -666,7 +666,46 @@
   "folder": "menpcfoldr000008",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "cL2MYsf6BdjjqrXN": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "mZ54SlhWIuFPWaoq": {
+          "names": [
+            "Overload"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "nIX41suQWlshld00": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "nIX41suQWlwpn000": {
+          "names": [
+            "M-5 Phalanx"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "rMflAAZFtLihsCXh": {
+          "names": [
+            "Deploy Reprogrammed Drone"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "VoQG9UPU9ebkdnmT": {
+          "names": [
+            "M-5 Phalanx",
+            "Sidearm"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

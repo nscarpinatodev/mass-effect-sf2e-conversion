@@ -707,7 +707,46 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "5a25db399c7f8f38": {
+          "names": [
+            "M-97 Viper"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "c6fd3fb28f044c05": {
+          "names": [
+            "Assassin Armor (L)"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "MENPC00000shld00": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "NPCMelee0000001A": {
+          "names": [
+            "Combat Strike"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCRanged000001A": {
+          "names": [
+            "M-97 Viper",
+            "M-97 Viper Sniper Rifle"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCShield000001A": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

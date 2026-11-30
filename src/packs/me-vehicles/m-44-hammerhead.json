@@ -3,7 +3,24 @@
   "type": "npc",
   "img": "modules/mass-effect-sf2e-conversion/assets/img/vehicles/M-44_Hammerhead_2160p.png",
   "folder": null,
-  "flags": {},
+  "flags": {
+    "mass-effect-sf2e-conversion": {
+      "itemHistory": {
+        "0332e8bcbe4cc4ba": {
+          "names": [
+            "Guided Missile"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "a9265da80bcc53ca": {
+          "names": [
+            "Boost Dash"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
+    }
+  },
   "ownership": {
     "default": 0
   },

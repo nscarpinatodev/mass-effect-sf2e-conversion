@@ -909,7 +909,64 @@
   "folder": "menpcfoldr000001",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "15a0de0a51539d88": {
+          "names": [
+            "M-96 Mattock"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "4uEqgTqr6pLEoFgm": {
+          "names": [
+            "Adrenaline Rush"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "7PqrJ5JunYlQuCt8": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "cac9aff3e1e10e15": {
+          "names": [
+            "Onyx Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "ih6E5vFX7xPgVJkO": {
+          "names": [
+            "Omni-Blade"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "nrj0JbJ725pZOfXW": {
+          "names": [
+            "Tactical Cloak"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "T9iKRAgfMzshld00": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "T9iKRAgfMzshld01": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "w5RVdBbemXeVdCTo": {
+          "names": [
+            "M-8 Avenger",
+            "M-96 Mattock"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

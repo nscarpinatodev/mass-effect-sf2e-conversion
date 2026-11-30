@@ -865,7 +865,59 @@
   "folder": "menpcfoldr000001",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "4a38131b0154aa76": {
+          "names": [
+            "Onyx Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "6kAgnePVOzo17Ezw": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "83d239ba788096c1": {
+          "names": [
+            "Phaeston"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "EbYSi7Ro4r7hgoCQ": {
+          "names": [
+            "Issue Orders"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "eoXlHTq0KWshld00": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "eoXlHTq0KWwpn000": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "KwbWqTUGiuwWj6US": {
+          "names": [
+            "M-8 Avenger",
+            "Phaeston"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "WUCqbZhgGCFtSCKt": {
+          "names": [
+            "M-3 Predator",
+            "Sidearm"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

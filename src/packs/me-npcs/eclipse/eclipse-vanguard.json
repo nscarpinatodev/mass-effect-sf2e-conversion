@@ -847,7 +847,59 @@
   "folder": "menpcfoldr000006",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "474b7dbb9b8aa8ed": {
+          "names": [
+            "M-23 Eviscerator"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "7Rmi5NFjGz0ZZqvf": {
+          "names": [
+            "Biotic Strike"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "a01e95eaf0595b01": {
+          "names": [
+            "Duelist Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "BHfTApgkP7GxXAoF": {
+          "names": [
+            "M-23 Eviscerator",
+            "Shotgun"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "itSkFcJeLef4bRfx": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "Lbpni5zDyE86pcbF": {
+          "names": [
+            "Biotic Charge",
+            "Biotic Charge (NPC)"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "VQff4eP6lYbbar00": {
+          "names": [
+            "Activate Biotic Barrier (NPC)"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "VQff4eP6lYshld00": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        }
+      }
     }
   },
   "ownership": {

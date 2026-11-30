@@ -637,7 +637,40 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "4122f4e9aa7e874a": {
+          "names": [
+            "Predator Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "5ylHMF6bXpQfHlu5": {
+          "names": [
+            "M-9 Tempest",
+            "Sidearm"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "e63676f472f91241": {
+          "names": [
+            "M-9 Tempest"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "mySrhwjx9noKhG3H": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "pLgUUH6zfmgw8bZR": {
+          "names": [
+            "Apply Medi-Gel"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

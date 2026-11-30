@@ -5,7 +5,58 @@
   "folder": "menpcfoldr000009",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "c092a904d9fd704a": {
+          "names": [
+            "Predator Armor (H)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "e3973506e016a710": {
+          "names": [
+            "N7 Crusader"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "grunta0000000001": {
+          "names": [
+            "Krogan Regeneration"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "grunta0000000002": {
+          "names": [
+            "Berserker Charge"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "grunthmm00000001": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "gruntsh000000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "gruntw0000000001": {
+          "names": [
+            "M-300 Claymore",
+            "N7 Crusader"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "gruntw0000000002": {
+          "names": [
+            "Headbutt"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        }
+      }
     }
   },
   "ownership": {

@@ -655,7 +655,46 @@
   "folder": "menpcfoldr000007",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "1fa99379f92951a1": {
+          "names": [
+            "M-451 Firestorm"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "e4b55a51e409930b": {
+          "names": [
+            "Gladiator Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "JPEA81Yu3051Tas8": {
+          "names": [
+            "Immolate"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "szG7TDKd5uTR9gJv": {
+          "names": [
+            "Flamethrower",
+            "M-451 Firestorm"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "W24lHXJuI0OFQ8V2": {
+          "names": [
+            "Claws"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "wodDHcS8ctYHjAh5": {
+          "names": [
+            "Vorcha Regeneration"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

@@ -5,7 +5,54 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "031fdf30b5wpn000": {
+          "names": [
+            "Geth Plasma Shotgun"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "17073298a044745e": {
+          "names": [
+            "Cloak"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "40e57253033ddcf8": {
+          "names": [
+            "Shield Regen Mod - Tier 2",
+            "Shield Regen Mod — Tier 2"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "4e14bdf7a7431583": {
+          "names": [
+            "Geth Plasma Shotgun",
+            "Geth Shotgun"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "567ebcc22a73ac75": {
+          "names": [
+            "Shield HP Mod - Tier 2",
+            "Shield HP Mod — Tier 2"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "da9f4a9685ee261e": {
+          "names": [
+            "Kinetic Barrier"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "db16a72757b0f42d": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        }
+      }
     }
   },
   "ownership": {

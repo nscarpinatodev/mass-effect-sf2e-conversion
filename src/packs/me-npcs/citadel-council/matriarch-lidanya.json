@@ -588,7 +588,45 @@
   "folder": "menpcfoldr000002",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "captainlidan0001": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "captainlidan0002": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "captainlidan0003": {
+          "names": [
+            "Activate Biotic Barrier (NPC)"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "captainlidan0004": {
+          "names": [
+            "Warp (NPC)"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "captainlidan0005": {
+          "names": [
+            "Destiny Ascension"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "captainlidan0006": {
+          "names": [
+            "Issue Orders"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        }
+      }
     }
   },
   "ownership": {

@@ -5,7 +5,46 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "38e76a81ae274946": {
+          "names": [
+            "Standard Combat Frame"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "44abac8b1bf2185c": {
+          "names": [
+            "Bone Armor"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "5fde5ccab472b46e": {
+          "names": [
+            "M-11 Wraith",
+            "Shotgun Blast"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "aeede87dbcwpn000": {
+          "names": [
+            "M-11 Wraith"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "c3107de3eff9f422": {
+          "names": [
+            "Bone Fist"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "f306766a6ef61c63": {
+          "names": [
+            "Cannibalize"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

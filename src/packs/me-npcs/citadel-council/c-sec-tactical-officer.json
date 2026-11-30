@@ -897,7 +897,63 @@
   "folder": "menpcfoldr000002",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "csectactical0001": {
+          "names": [
+            "M-27 Scimitar"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csectactical0002": {
+          "names": [
+            "Combat Knife"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csectactical0003": {
+          "names": [
+            "Flashbang"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csectactical0004": {
+          "names": [
+            "Breach and Clear"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csectactical0005": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csectactical0006": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csectactical0007": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csectactical0008": {
+          "names": [
+            "M-27 Scimitar"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csectactical0009": {
+          "names": [
+            "Guardian Armor (H)"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        }
+      }
     }
   },
   "ownership": {

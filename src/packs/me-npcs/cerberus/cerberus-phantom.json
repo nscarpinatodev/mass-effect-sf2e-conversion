@@ -5,7 +5,67 @@
   "folder": "menpcfoldr000004",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "1f27bddcf13ad7df": {
+          "names": [
+            "Kinetic Barrier"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "510fb0c0d3534589": {
+          "names": [
+            "Shield HP Mod - Tier 3",
+            "Shield HP Mod — Tier 3"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "5466a2a502d895a2": {
+          "names": [
+            "Shield Regen Mod - Tier 2",
+            "Shield Regen Mod - Tier 3",
+            "Shield Regen Mod — Tier 3"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "67f4ae64f7af946d": {
+          "names": [
+            "Phoenix Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "6a0b9b782c57749d": {
+          "names": [
+            "Scorpion",
+            "Submachine Gun"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "6c9150a4ae3de615": {
+          "names": [
+            "Phase Cloak"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "9f9ba43f8c265571": {
+          "names": [
+            "Scorpion"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "bc6e82fb0092a014": {
+          "names": [
+            "Monomolecular Blade"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "bdbb2460e65e1e47": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        }
+      }
     }
   },
   "ownership": {

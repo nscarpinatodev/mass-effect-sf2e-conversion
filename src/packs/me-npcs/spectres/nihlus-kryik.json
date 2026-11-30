@@ -1118,7 +1118,77 @@
   "folder": "menpcfoldr000003",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "4msVwmmcLRGHxd2q": {
+          "names": [
+            "Omni-Blade"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "52JJmSnZ1bvtGACl": {
+          "names": [
+            "Combat Roll"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "5hr9BjdxnVshld00": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "5hr9BjdxnVshld01": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "5hr9BjdxnVwpn000": {
+          "names": [
+            "M-6 Carnifex"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "edfe29a3f49d0c7f": {
+          "names": [
+            "M-76 Revenant"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "f9ab6c45055e2bb6": {
+          "names": [
+            "Colossus Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "PsqpLySL6FUYwhMv": {
+          "names": [
+            "Marksman's Focus"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "QXoJSaTsuhYDdKiJ": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "utJlIAaqTVIBf8DC": {
+          "names": [
+            "M-76 Revenant",
+            "Phaeston Assault Rifle"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "ZB2sDkuK9ShQEPrA": {
+          "names": [
+            "Heavy Pistol",
+            "M-6 Carnifex"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

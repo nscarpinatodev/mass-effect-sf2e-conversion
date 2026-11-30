@@ -5,7 +5,65 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "3448debf03e0cf47": {
+          "names": [
+            "Mass Accelerator Cannon"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "3df06347ee51f2ec": {
+          "names": [
+            "Shield HP Mod - Tier 4",
+            "Shield HP Mod — Tier 4"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "4581697b7da2b6fa": {
+          "names": [
+            "Rocket Pod"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "472cd6c389aa718d": {
+          "names": [
+            "Mech Armor Plating"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "7626484a77c29beb": {
+          "names": [
+            "Shield Regen Mod - Tier 4",
+            "Shield Regen Mod — Tier 4"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "b43923cf74340f11": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "cc1aa438e0b4009f": {
+          "names": [
+            "Titan Combat Frame"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "db925d0e4d9b6c3d": {
+          "names": [
+            "Kinetic Barrier"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "faa645dcf460531c": {
+          "names": [
+            "Stomp"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

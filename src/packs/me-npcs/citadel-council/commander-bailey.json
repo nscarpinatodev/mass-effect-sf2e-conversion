@@ -5,7 +5,45 @@
   "folder": "menpcfoldr000002",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "0783b3916cb5c91b": {
+          "names": [
+            "Predator Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "bailyhm000000001": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "bailysh000000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "bailyw0000000001": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "bailyw0000000002": {
+          "names": [
+            "Combat Baton"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "f1a2b3c4d5wpn000": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        }
+      }
     }
   },
   "ownership": {

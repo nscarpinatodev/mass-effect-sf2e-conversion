@@ -1106,7 +1106,75 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "donovanhock00001": {
+          "names": [
+            "M-9 Tempest"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "donovanhock00002": {
+          "names": [
+            "M-9 Tempest"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "donovanhock00003": {
+          "names": [
+            "M-6 Carnifex"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "donovanhock00004": {
+          "names": [
+            "M-6 Carnifex"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "donovanhock00005": {
+          "names": [
+            "Duelist Armor (M)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "donovanhock00006": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "donovanhock00007": {
+          "names": [
+            "Shield HP Mod - Tier 3"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "donovanhock00008": {
+          "names": [
+            "Shield Regen Mod - Tier 2"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "donovanhock00009": {
+          "names": [
+            "Gunship"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "donovanhock00010": {
+          "names": [
+            "Collector's Eye"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "donovanhock00011": {
+          "names": [
+            "Issue Orders"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

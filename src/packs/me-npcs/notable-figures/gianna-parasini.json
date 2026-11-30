@@ -612,7 +612,39 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "giannaparasi0001": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "giannaparasi0002": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "giannaparasi0003": {
+          "names": [
+            "Explorer Armor (L)"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "giannaparasi0004": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "giannaparasi0005": {
+          "names": [
+            "Undercover"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        }
+      }
     }
   },
   "ownership": {

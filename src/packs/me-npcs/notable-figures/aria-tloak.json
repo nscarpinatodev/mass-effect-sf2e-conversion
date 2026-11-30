@@ -5,7 +5,72 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "53578bb14faeb417": {
+          "names": [
+            "N7 Eagle"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "ariaa00000000001": {
+          "names": [
+            "I Am Omega"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ariaa00000000002": {
+          "names": [
+            "Biotic Shockwave",
+            "Shockwave (NPC)"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ariaa00000000003": {
+          "names": [
+            "Biotic Pull",
+            "Pull (NPC)"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ariaa00000000004": {
+          "names": [
+            "Omega's Resolve"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ariahm0000000001": {
+          "names": [
+            "Shield HP Mod - Tier 3"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ariarm0000000001": {
+          "names": [
+            "Shield Regen Mod - Tier 2"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ariash0000000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ariaw00000000001": {
+          "names": [
+            "M-5 Phalanx",
+            "N7 Eagle"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "e735350782b7ff42": {
+          "names": [
+            "Predator Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        }
+      }
     }
   },
   "ownership": {

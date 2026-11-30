@@ -5,7 +5,52 @@
   "folder": "menpcfoldr000009",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "389d3e2ecb722b5c": {
+          "names": [
+            "Predator Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "ba0cc4f8c6cce2e3": {
+          "names": [
+            "Scorpion"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "mordia0000000001": {
+          "names": [
+            "Incinerate"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "mordia0000000002": {
+          "names": [
+            "Neural Shock"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "mordia0000000003": {
+          "names": [
+            "Salarian Metabolism"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "mordish000000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "mordiw0000000001": {
+          "names": [
+            "M-9 Tempest",
+            "Scorpion"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        }
+      }
     }
   },
   "ownership": {

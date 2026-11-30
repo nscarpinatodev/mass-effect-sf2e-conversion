@@ -432,7 +432,27 @@
   "folder": "menpcfoldr000001",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "karinchakwas0001": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "karinchakwas0002": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "karinchakwas0003": {
+          "names": [
+            "Field Medicine"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        }
+      }
     }
   },
   "ownership": {

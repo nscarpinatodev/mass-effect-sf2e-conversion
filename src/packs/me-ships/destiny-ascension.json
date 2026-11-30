@@ -3,7 +3,24 @@
   "type": "npc",
   "img": "modules/mass-effect-sf2e-conversion/assets/img/ships/Destiny_Ascension_ME1.png",
   "folder": null,
-  "flags": {},
+  "flags": {
+    "mass-effect-sf2e-conversion": {
+      "itemHistory": {
+        "6fb073b3307c8b7d": {
+          "names": [
+            "Kinetic Barrier Array"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "70db4ffffcefac72": {
+          "names": [
+            "Spinal Mass Accelerator"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
+    }
+  },
   "ownership": {
     "default": 0
   },

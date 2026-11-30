@@ -777,7 +777,52 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "5fec79d3b4ab018c": {
+          "names": [
+            "Mercenary Armor (M)"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "6250c5cc22cfe5da": {
+          "names": [
+            "M-77 Paladin"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "MENPC00000shld00": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "NPCAction000001A": {
+          "names": [
+            "Tech Grenade"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCMelee0000001A": {
+          "names": [
+            "Disruptor Pulse"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCRanged000001A": {
+          "names": [
+            "Heavy Pistol",
+            "M-77 Paladin"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCShield000001A": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

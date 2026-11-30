@@ -5,7 +5,46 @@
   "folder": "menpcfoldr000004",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "3ac5c1e504aa298f": {
+          "names": [
+            "Phaeston"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "6480d257b834d049": {
+          "names": [
+            "Phoenix Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "ce3bcent0r10a001": {
+          "names": [
+            "Deploy Smoke Grenade"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ce3bcent0r10m001": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ce3bcent0r10s001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ce3bcent0r10w001": {
+          "names": [
+            "M-96 Mattock",
+            "Phaeston"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        }
+      }
     }
   },
   "ownership": {

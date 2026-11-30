@@ -961,7 +961,69 @@
   "folder": "menpcfoldr000009",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "kasumigoto000001": {
+          "names": [
+            "M-12 Locust"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kasumigoto000002": {
+          "names": [
+            "M-12 Locust"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kasumigoto000003": {
+          "names": [
+            "Assassin Armor (L)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kasumigoto000004": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kasumigoto000005": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kasumigoto000006": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kasumigoto000007": {
+          "names": [
+            "Omni-Blade"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kasumigoto000008": {
+          "names": [
+            "Tactical Cloak (NPC)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kasumigoto000009": {
+          "names": [
+            "Shadow Strike"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kasumigoto000010": {
+          "names": [
+            "Flashbang Grenade"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        }
+      }
     }
   },
   "ownership": {

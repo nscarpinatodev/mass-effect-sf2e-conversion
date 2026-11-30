@@ -360,7 +360,27 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "urdnotbakara0001": {
+          "names": [
+            "Staff"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "urdnotbakara0002": {
+          "names": [
+            "Shaman's Counsel"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "urdnotbakara0003": {
+          "names": [
+            "Krogan Regeneration"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        }
+      }
     }
   },
   "ownership": {

@@ -354,7 +354,27 @@
   "folder": "menpcfoldr000001",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "jeffjokermor0001": {
+          "names": [
+            "Fist"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "jeffjokermor0002": {
+          "names": [
+            "Best Pilot in the Alliance"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "jeffjokermor0003": {
+          "names": [
+            "Brittle Bones"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        }
+      }
     }
   },
   "ownership": {

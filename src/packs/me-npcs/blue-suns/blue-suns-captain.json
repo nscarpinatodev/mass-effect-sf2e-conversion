@@ -867,7 +867,63 @@
   "folder": "menpcfoldr000005",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "2BcEQfqauNB3D14h": {
+          "names": [
+            "Tactical Order"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "Agjol122kvJLOZLD": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "bluesunscaorders": {
+          "names": [
+            "Issue Orders"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "br9vBzdMV63HVT81": {
+          "names": [
+            "Combat Knife"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "dad52761a0f8e799": {
+          "names": [
+            "M-9 Tempest"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "e8e015e231cad8a0": {
+          "names": [
+            "Mercenary Armor (M)"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "F3TCCgoyNlizdzV3": {
+          "names": [
+            "M-9 Tempest"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "VtjrLCqNlXshld00": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "X8eXoWjuVkhMFmjP": {
+          "names": [
+            "Concussive Grenade"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        }
+      }
     }
   },
   "ownership": {

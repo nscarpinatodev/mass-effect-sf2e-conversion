@@ -528,7 +528,39 @@
   "folder": "menpcfoldr000002",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "csecdeskoffi0001": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecdeskoffi0002": {
+          "names": [
+            "Fist"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecdeskoffi0003": {
+          "names": [
+            "Call for Backup"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecdeskoffi0004": {
+          "names": [
+            "Lockdown"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecdeskoffi0005": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        }
+      }
     }
   },
   "ownership": {

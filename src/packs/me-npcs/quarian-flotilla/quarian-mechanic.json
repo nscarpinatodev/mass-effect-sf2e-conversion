@@ -847,7 +847,58 @@
   "folder": "menpcfoldr000008",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "79a984e81937d35a": {
+          "names": [
+            "M-27 Scimitar"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "cf79c3b3250f9588": {
+          "names": [
+            "Explorer Armor (L)"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "MENPC00000strk01": {
+          "names": [
+            "M-27 Scimitar"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "MENPC00000wpn000": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "NPCAction000001A": {
+          "names": [
+            "Omni-Tool Overload"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCMelee0000001A": {
+          "names": [
+            "Omni-Blade"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCRanged000001A": {
+          "names": [
+            "M-3 Predator",
+            "Pistol"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCShield000001A": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

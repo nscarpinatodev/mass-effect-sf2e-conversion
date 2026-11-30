@@ -835,7 +835,57 @@
   "folder": "menpcfoldr000002",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "csecdetectiv0001": {
+          "names": [
+            "M-5 Phalanx"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecdetectiv0002": {
+          "names": [
+            "Fist"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecdetectiv0003": {
+          "names": [
+            "Read the Room"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecdetectiv0004": {
+          "names": [
+            "Exploit the Tell"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecdetectiv0005": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecdetectiv0006": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecdetectiv0007": {
+          "names": [
+            "M-5 Phalanx"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "csecdetectiv0008": {
+          "names": [
+            "Duelist Armor (L)"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        }
+      }
     }
   },
   "ownership": {

@@ -1158,7 +1158,81 @@
   "folder": "menpcfoldr000004",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "olegpetrovsk0001": {
+          "names": [
+            "M-15 Vindicator"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "olegpetrovsk0002": {
+          "names": [
+            "M-15 Vindicator"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "olegpetrovsk0003": {
+          "names": [
+            "M-6 Carnifex"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "olegpetrovsk0004": {
+          "names": [
+            "M-6 Carnifex"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "olegpetrovsk0005": {
+          "names": [
+            "Guardian Armor (H)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "olegpetrovsk0006": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "olegpetrovsk0007": {
+          "names": [
+            "Shield HP Mod - Tier 4"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "olegpetrovsk0008": {
+          "names": [
+            "Shield Regen Mod - Tier 2"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "olegpetrovsk0009": {
+          "names": [
+            "Combat Drone (NPC)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "olegpetrovsk0010": {
+          "names": [
+            "Tactical Genius"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "olegpetrovsk0011": {
+          "names": [
+            "Adjutant Release"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "olegpetrovsk0012": {
+          "names": [
+            "Issue Orders"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

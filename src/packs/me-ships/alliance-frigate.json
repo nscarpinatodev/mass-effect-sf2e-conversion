@@ -3,7 +3,18 @@
   "type": "npc",
   "img": "modules/mass-effect-sf2e-conversion/assets/img/ships/Citadel_final_battle_-_Arcturus_Fleet_to_the_rescue.png",
   "folder": null,
-  "flags": {},
+  "flags": {
+    "mass-effect-sf2e-conversion": {
+      "itemHistory": {
+        "8fdbbec2d5cfb70b": {
+          "names": [
+            "Broadside Cannons"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
+    }
+  },
   "ownership": {
     "default": 0
   },

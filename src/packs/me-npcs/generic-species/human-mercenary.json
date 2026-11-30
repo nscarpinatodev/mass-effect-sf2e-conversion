@@ -648,7 +648,40 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "aa598bca2d23d607": {
+          "names": [
+            "M-8 Avenger"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "c557e375e22856cc": {
+          "names": [
+            "Gladiator Armor (L)"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCMelee0000001A": {
+          "names": [
+            "Pistol Whip"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCRanged000001A": {
+          "names": [
+            "Autotarget Rifle",
+            "M-8 Avenger"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCShield000001A": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

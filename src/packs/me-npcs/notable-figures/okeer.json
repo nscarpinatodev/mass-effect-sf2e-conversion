@@ -1067,7 +1067,81 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "okeerkrogan00001": {
+          "names": [
+            "M-300 Claymore"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "okeerkrogan00002": {
+          "names": [
+            "M-300 Claymore"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "okeerkrogan00003": {
+          "names": [
+            "Colossus Armor (H)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "okeerkrogan00004": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "okeerkrogan00005": {
+          "names": [
+            "Shield HP Mod - Tier 3"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "okeerkrogan00006": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "okeerkrogan00007": {
+          "names": [
+            "Activate Biotic Barrier (NPC)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "okeerkrogan00008": {
+          "names": [
+            "Headbutt"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "okeerkrogan00009": {
+          "names": [
+            "Shockwave (NPC)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "okeerkrogan00010": {
+          "names": [
+            "Krogan Regeneration"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "okeerkrogan00011": {
+          "names": [
+            "Blood Rage"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "okeerkrogan00012": {
+          "names": [
+            "Issue Orders"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

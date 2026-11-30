@@ -1120,7 +1120,81 @@
   "folder": "menpcfoldr000009",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "edi0000000000001": {
+          "names": [
+            "M-25 Hornet"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "edi0000000000002": {
+          "names": [
+            "M-25 Hornet"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "edi0000000000003": {
+          "names": [
+            "M-5 Phalanx"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "edi0000000000004": {
+          "names": [
+            "M-5 Phalanx"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "edi0000000000005": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "edi0000000000006": {
+          "names": [
+            "Shield HP Mod - Tier 3"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "edi0000000000007": {
+          "names": [
+            "Shield Regen Mod - Tier 2"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "edi0000000000008": {
+          "names": [
+            "Overload (NPC)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "edi0000000000009": {
+          "names": [
+            "Incinerate (NPC)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "edi0000000000010": {
+          "names": [
+            "Defense Matrix (NPC)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "edi0000000000011": {
+          "names": [
+            "Decoy"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "edi0000000000012": {
+          "names": [
+            "Unshackled AI"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        }
+      }
     }
   },
   "ownership": {

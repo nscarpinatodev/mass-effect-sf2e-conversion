@@ -5,7 +5,45 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "227c3a555eba4ec5": {
+          "names": [
+            "Composite Armor Plating"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "5232ab8639c5285d": {
+          "names": [
+            "Titan Combat Frame"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "cab7a6b931401aa4": {
+          "names": [
+            "Siege Cannon"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "e6c96c3d9f5df0c2": {
+          "names": [
+            "Stomp"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "fb2dc44473shld00": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "fb2dc44473shx000": {
+          "names": [
+            "Shield HP Mod - Tier 3"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        }
+      }
     }
   },
   "ownership": {

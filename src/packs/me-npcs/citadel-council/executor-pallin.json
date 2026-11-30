@@ -852,7 +852,57 @@
   "folder": "menpcfoldr000002",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "executorpall0001": {
+          "names": [
+            "M-6 Carnifex"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "executorpall0002": {
+          "names": [
+            "M-6 Carnifex"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "executorpall0003": {
+          "names": [
+            "Guardian Armor (M)"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "executorpall0004": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "executorpall0005": {
+          "names": [
+            "Shield HP Mod - Tier 3"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "executorpall0006": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "executorpall0007": {
+          "names": [
+            "By the Book"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "executorpall0008": {
+          "names": [
+            "Issue Orders"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        }
+      }
     }
   },
   "ownership": {

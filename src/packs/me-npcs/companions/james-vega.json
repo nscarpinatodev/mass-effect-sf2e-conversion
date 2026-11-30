@@ -5,7 +5,52 @@
   "folder": "menpcfoldr000009",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "32fc63b882bfa299": {
+          "names": [
+            "M-76 Revenant"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "e2dab7059ce02acb": {
+          "names": [
+            "Predator Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "vegaa00000000001": {
+          "names": [
+            "Soldier's Endurance"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "vegahm0000000001": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "vegash0000000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "vegaw00000000001": {
+          "names": [
+            "M-76 Revenant",
+            "M-96 Mattock"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "vegaw00000000002": {
+          "names": [
+            "Combat Knife"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        }
+      }
     }
   },
   "ownership": {

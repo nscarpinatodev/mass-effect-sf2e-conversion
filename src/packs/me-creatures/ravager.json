@@ -5,7 +5,33 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "6dcb7118846d570c": {
+          "names": [
+            "Spawn Seekers"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "7c28a794e3b9e4b0": {
+          "names": [
+            "Reaper Armor"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "7e8180e760cf2005": {
+          "names": [
+            "Acid Barrage"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "bea5163442fd25cc": {
+          "names": [
+            "Heavy Combat Frame"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        }
+      }
     }
   },
   "ownership": {

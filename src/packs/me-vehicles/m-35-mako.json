@@ -3,7 +3,30 @@
   "type": "npc",
   "img": "modules/mass-effect-sf2e-conversion/assets/img/vehicles/Normandy_-_M35_Mako.png",
   "folder": null,
-  "flags": {},
+  "flags": {
+    "mass-effect-sf2e-conversion": {
+      "itemHistory": {
+        "33d8fa95398ada8a": {
+          "names": [
+            "Jump Jets"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "c9c742e94ea85e4a": {
+          "names": [
+            "Machine Guns"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "ffd04491811c94ef": {
+          "names": [
+            "155mm Cannon"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
+    }
+  },
   "ownership": {
     "default": 0
   },

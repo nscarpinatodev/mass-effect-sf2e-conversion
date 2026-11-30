@@ -5,7 +5,47 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "11bfe199c30b7e69": {
+          "names": [
+            "Shield HP Mod - Tier 1",
+            "Shield HP Mod — Tier 1"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "6520a109f44c7c6d": {
+          "names": [
+            "Shield Regen Mod - Tier 1",
+            "Shield Regen Mod — Tier 1"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "7b8ccc7ee8181154": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "ad953ee688f1d413": {
+          "names": [
+            "Plasma Spit"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "cb8e6761db68b209": {
+          "names": [
+            "Bite"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "fc85a83b2844ba23": {
+          "names": [
+            "Kinetic Barrier"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

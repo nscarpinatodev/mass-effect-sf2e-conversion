@@ -609,7 +609,39 @@
   "folder": "menpcfoldr000006",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "elnoraeclips0001": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "elnoraeclips0002": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "elnoraeclips0003": {
+          "names": [
+            "Mercenary Armor (L)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "elnoraeclips0004": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "elnoraeclips0005": {
+          "names": [
+            "Just a Recruit"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

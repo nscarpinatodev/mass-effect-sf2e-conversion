@@ -734,7 +734,46 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "2d0637410ccf258b": {
+          "names": [
+            "Scorpion Armor (M)"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "85baae88a7088edd": {
+          "names": [
+            "M-23 Eviscerator"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "MENPC00000shld00": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "NPCMelee0000001A": {
+          "names": [
+            "Feral Bite"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCRanged000001A": {
+          "names": [
+            "M-23 Eviscerator",
+            "Scattergun"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCShield000001A": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

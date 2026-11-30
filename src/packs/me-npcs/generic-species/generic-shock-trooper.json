@@ -689,7 +689,46 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "5ddcbee35a888052": {
+          "names": [
+            "M-23 Eviscerator"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "715cb3737a142445": {
+          "names": [
+            "Predator Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "aviIYuLwKxbvxklp": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "HhA9kC4GTj0Ow5e4": {
+          "names": [
+            "Combat Knife"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "XReJmgv3JxdcEJI2": {
+          "names": [
+            "M-23 Eviscerator",
+            "Shotgun"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "xvVa3p6X9car5EFz": {
+          "names": [
+            "Breaching Charge"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

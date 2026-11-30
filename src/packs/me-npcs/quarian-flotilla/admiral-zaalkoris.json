@@ -591,7 +591,40 @@
   "folder": "menpcfoldr000008",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "8rHj8AtHKkrIwA4L": {
+          "names": [
+            "Voice of Reason"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "ee5ixosjflAbfwWu": {
+          "names": [
+            "M-3 Predator",
+            "Sidearm"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "PlNElWMYzD7JpHqt": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "UkZLCxb37qshld00": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "UkZLCxb37qwpn000": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        }
+      }
     }
   },
   "ownership": {

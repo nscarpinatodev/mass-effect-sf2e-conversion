@@ -5,7 +5,48 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "16cf484e8154aa2b": {
+          "names": [
+            "Shield Regen Mod - Tier 2",
+            "Shield Regen Mod — Tier 2"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "1c176f62e9wpn000": {
+          "names": [
+            "M-100 Grenade Launcher"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "3243de9cd2c16085": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "40e672cff9c0f54d": {
+          "names": [
+            "M-100 Grenade Launcher",
+            "Rocket Launcher"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "41c301571dcd6e1e": {
+          "names": [
+            "Kinetic Barrier"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "e5e0abc7027f0aae": {
+          "names": [
+            "Shield HP Mod - Tier 2",
+            "Shield HP Mod — Tier 2"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        }
+      }
     }
   },
   "ownership": {

@@ -948,7 +948,70 @@
   "folder": "menpcfoldr000007",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "617d609f4314d935": {
+          "names": [
+            "Gladiator Armor (H)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "d3UbzBnNmO3b4wGE": {
+          "names": [
+            "Berserker Charge"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "DLoNvX3zj43hFtvQ": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "etOi2EiqrbpVWQJq": {
+          "names": [
+            "Redundant Physiology"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "ff3a0e9bf93a2403": {
+          "names": [
+            "M-11 Wraith"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "IuvV5ZGrKWxAlJh2": {
+          "names": [
+            "Regenerative Fury"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "qBeczJB6Agshld00": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "qBeczJB6Agshld01": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "xaRSEzww4sYacgBO": {
+          "names": [
+            "Claymore Shotgun",
+            "M-11 Wraith"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "ZQVvnOrWS7Nf905X": {
+          "names": [
+            "Krogan Headbutt"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

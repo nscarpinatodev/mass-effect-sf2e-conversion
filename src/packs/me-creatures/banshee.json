@@ -5,7 +5,33 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "36c4873a154487d5": {
+          "names": [
+            "Biotic Blast"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "4c6a1762fcc2cf81": {
+          "names": [
+            "Banshee Claw"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "589d263c9d44daed": {
+          "names": [
+            "Biotic Barrier"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "5cd17ea9b7fb45de": {
+          "names": [
+            "Banshee Wail"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

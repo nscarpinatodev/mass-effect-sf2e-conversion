@@ -5,7 +5,54 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "0d1222b21677ff7a": {
+          "names": [
+            "Kinetic Barrier"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "1db3ba8835291450": {
+          "names": [
+            "Shield HP Mod - Tier 2",
+            "Shield HP Mod — Tier 2"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "35c997f7f57f4610": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "5dc9f037e31f1970": {
+          "names": [
+            "Shield Regen Mod - Tier 2",
+            "Shield Regen Mod — Tier 2"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "9c68e2227aecd34e": {
+          "names": [
+            "Shield Boost"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "bd1190f69e748ce0": {
+          "names": [
+            "Assault Rifle",
+            "M-7 Lancer"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "c1d4a27a23wpn000": {
+          "names": [
+            "M-7 Lancer"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        }
+      }
     }
   },
   "ownership": {

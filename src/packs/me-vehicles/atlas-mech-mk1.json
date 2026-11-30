@@ -5,7 +5,21 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "4tl4smecha000001": {
+          "names": [
+            "Missile Barrage"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "4tl4smechw000001": {
+          "names": [
+            "Heavy Cannon"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        }
+      }
     }
   },
   "ownership": {

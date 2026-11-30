@@ -5,7 +5,52 @@
   "folder": "menpcfoldr000004",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "4e5780d76b6f1d57": {
+          "names": [
+            "M-8 Avenger"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "ab9fdb3114b2a541": {
+          "names": [
+            "Shield HP Mod — Tier 1"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "c12a2ebce914d362": {
+          "names": [
+            "Assault Rifle",
+            "M-8 Avenger"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "d864a10afec069b5": {
+          "names": [
+            "Shield Regen Mod — Tier 1"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "dabb34676af4a0f6": {
+          "names": [
+            "Kinetic Barrier"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "e93225220b8d8d48": {
+          "names": [
+            "Phoenix Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "ebbbcb05aed5d94f": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        }
+      }
     }
   },
   "ownership": {

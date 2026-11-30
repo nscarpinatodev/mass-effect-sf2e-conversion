@@ -727,7 +727,57 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "morinth000000001": {
+          "names": [
+            "M-6 Carnifex"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "morinth000000002": {
+          "names": [
+            "M-6 Carnifex"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "morinth000000003": {
+          "names": [
+            "Activate Biotic Barrier (NPC)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "morinth000000004": {
+          "names": [
+            "Dominate (NPC)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "morinth000000005": {
+          "names": [
+            "Reave (NPC)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "morinth000000006": {
+          "names": [
+            "Throw (NPC)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "morinth000000007": {
+          "names": [
+            "Embrace Eternity"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "morinth000000008": {
+          "names": [
+            "Ardat-Yakshi"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

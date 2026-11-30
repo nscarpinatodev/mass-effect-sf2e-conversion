@@ -5,7 +5,45 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "071ab5daf47bc0f8": {
+          "names": [
+            "Composite Armor Plating"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "2521db58adc7052b": {
+          "names": [
+            "Plasma Cannon"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "365aad4133eb2e06": {
+          "names": [
+            "Heavy Combat Frame"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "c26da1c2be439b67": {
+          "names": [
+            "Stomp"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "c5a097839cshld00": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "c5a097839cshx000": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        }
+      }
     }
   },
   "ownership": {

@@ -5,7 +5,34 @@
   "folder": "menpcfoldr000002",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "f1a2b3c4d5wpn000": {
+          "names": [
+            "M-5 Phalanx"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "udinaa0000000001": {
+          "names": [
+            "Political Leverage"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "udinash000000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "udinaw0000000001": {
+          "names": [
+            "Light Pistol",
+            "M-5 Phalanx"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        }
+      }
     }
   },
   "ownership": {

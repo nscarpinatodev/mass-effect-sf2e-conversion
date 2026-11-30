@@ -1212,7 +1212,87 @@
   "folder": "menpcfoldr000009",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "kaidanalenko0001": {
+          "names": [
+            "M-15 Vindicator"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kaidanalenko0002": {
+          "names": [
+            "M-15 Vindicator"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kaidanalenko0003": {
+          "names": [
+            "M-5 Phalanx"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kaidanalenko0004": {
+          "names": [
+            "M-5 Phalanx"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kaidanalenko0005": {
+          "names": [
+            "Predator Armor (M)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kaidanalenko0006": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kaidanalenko0007": {
+          "names": [
+            "Shield HP Mod - Tier 3"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kaidanalenko0008": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kaidanalenko0009": {
+          "names": [
+            "Overload (NPC)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kaidanalenko0010": {
+          "names": [
+            "Throw (NPC)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kaidanalenko0011": {
+          "names": [
+            "Cryo Blast (NPC)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kaidanalenko0012": {
+          "names": [
+            "Reave (NPC)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "kaidanalenko0013": {
+          "names": [
+            "L2 Implant Strain"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        }
+      }
     }
   },
   "ownership": {

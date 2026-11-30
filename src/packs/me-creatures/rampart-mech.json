@@ -5,7 +5,40 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "b1c2d3e4f5wpn000": {
+          "names": [
+            "M-5 Phalanx"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "r4mp4rtmecha001a": {
+          "names": [
+            "Barrier Pulse"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "r4mp4rtmechm001a": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "r4mp4rtmechs001a": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "r4mp4rtmechw001a": {
+          "names": [
+            "M-5 Phalanx",
+            "Submachine Gun"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        }
+      }
     }
   },
   "ownership": {

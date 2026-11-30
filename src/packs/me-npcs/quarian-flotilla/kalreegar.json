@@ -1104,7 +1104,75 @@
   "folder": "menpcfoldr000008",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "kalreegar0000001": {
+          "names": [
+            "M-622 Avalanche"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "kalreegar0000002": {
+          "names": [
+            "M-622 Avalanche"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "kalreegar0000003": {
+          "names": [
+            "M-23 Eviscerator"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "kalreegar0000004": {
+          "names": [
+            "M-23 Eviscerator"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "kalreegar0000005": {
+          "names": [
+            "Survivor Armor (M)"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "kalreegar0000006": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "kalreegar0000007": {
+          "names": [
+            "Shield HP Mod - Tier 3"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "kalreegar0000008": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "kalreegar0000009": {
+          "names": [
+            "Rocket Barrage"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "kalreegar0000010": {
+          "names": [
+            "Hold the Line"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "kalreegar0000011": {
+          "names": [
+            "Issue Orders"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        }
+      }
     }
   },
   "ownership": {

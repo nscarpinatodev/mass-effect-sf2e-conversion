@@ -5,7 +5,39 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "f3nr15boom000001": {
+          "names": [
+            "Post-Mortem Explosion"
+          ],
+          "since": "2026-09-20T23:08:41.000Z"
+        },
+        "f3nr15deact00001": {
+          "names": [
+            "Deactivation Protocol"
+          ],
+          "since": "2026-09-20T23:08:41.000Z"
+        },
+        "f3nr15frame00001": {
+          "names": [
+            "Light Combat Frame"
+          ],
+          "since": "2026-09-21T00:20:36.000Z"
+        },
+        "f3nr15pounce0001": {
+          "names": [
+            "Pounce"
+          ],
+          "since": "2026-09-20T23:08:41.000Z"
+        },
+        "f3nr15taser00001": {
+          "names": [
+            "Taser"
+          ],
+          "since": "2026-09-20T23:08:41.000Z"
+        }
+      }
     }
   },
   "ownership": {

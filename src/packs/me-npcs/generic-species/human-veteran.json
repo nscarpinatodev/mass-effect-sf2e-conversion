@@ -856,7 +856,58 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "37088cab491f4937": {
+          "names": [
+            "Predator Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "4yANj6V0lZ1LsFU8": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "f8b8b35c64afdeed": {
+          "names": [
+            "M-96 Mattock"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "hjr2OnLEdZA911mk": {
+          "names": [
+            "Veteran's Instinct"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "KiaIwb3hf1shld00": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "KiaIwb3hf1shld01": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "Q1vitC2U3tGpLQTl": {
+          "names": [
+            "Assault Rifle",
+            "M-96 Mattock"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "XVWLwTunG1k5j3qh": {
+          "names": [
+            "Omni-Blade"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

@@ -646,7 +646,40 @@
   "folder": "menpcfoldr000006",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "4p5BxJ6vWdFOilPw": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "64d0baf044e0638e": {
+          "names": [
+            "Duelist Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "f2f774cb2f7d0e9f": {
+          "names": [
+            "M-4 Shuriken"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "RTGcmn8gC03cDy05": {
+          "names": [
+            "M-4 Shuriken",
+            "Submachine Gun"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "w4ZS0P11WTAkEfJe": {
+          "names": [
+            "Combat Knife"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

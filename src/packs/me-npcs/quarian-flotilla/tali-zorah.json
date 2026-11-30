@@ -5,7 +5,58 @@
   "folder": "menpcfoldr000008",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "04c4e45278dd6f40": {
+          "names": [
+            "Explorer Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "g1h2i3j4k5wpn000": {
+          "names": [
+            "M-300 Claymore"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "taliza0000000001": {
+          "names": [
+            "Combat Drone"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "taliza0000000002": {
+          "names": [
+            "AI Hacking"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "talizhm000000001": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "talizrm000000001": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "talizsh000000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "talizw0000000001": {
+          "names": [
+            "M-23 Katana",
+            "M-300 Claymore"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        }
+      }
     }
   },
   "ownership": {

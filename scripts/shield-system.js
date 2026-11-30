@@ -229,7 +229,7 @@ Hooks.once('init', () => {
     hint: 'Using Activate Biotic Barrier raises the barrier at once, at full HP, instead of waiting for its Apply Effect button. A barrier already up is replaced with a fresh one.',
     scope: 'world', config: true, type: Boolean, default: true,
   });
-  // Which balance pass this world's characters have been brought up to (see migrateBalance).
+  // Which balance pass this world's characters and NPCs have been brought up to (see migrateBalance).
   game.settings.register(MODULE_ID, 'balanceVersion', { scope: 'world', config: false, type: Number, default: 0 });
   // Which icon cleanup this world's actors and items have had (see migrateIcons).
   game.settings.register(MODULE_ID, 'iconFixVersion', { scope: 'world', config: false, type: Number, default: 0 });
@@ -318,7 +318,8 @@ Hooks.on('createItem', async (item, _options, _userId) => {
     const hpMod   = getShieldHpMod(actor);
     const hpBonus = hpMod ? (hpMod.getFlag(MODULE_ID, 'shieldHpBonus') ?? 0) : 0;
     const effectiveMax = baseMax + hpBonus;
-    if (effectiveMax > 0) await actor.update({ 'system.attributes.hp.temp': effectiveMax });
+    // not damage: tell the routing hook to leave this change alone
+    if (effectiveMax > 0) await actor.update({ 'system.attributes.hp.temp': effectiveMax }, { [MODULE_ID]: { shieldRemoval: true } });
     return;
   }
 
@@ -332,7 +333,7 @@ Hooks.on('createItem', async (item, _options, _userId) => {
       const baseMax  = shield.getFlag(MODULE_ID, 'shieldMax') ?? 0;
       const hpBonus  = item.getFlag(MODULE_ID, 'shieldHpBonus') ?? 0;
       const effectiveMax = baseMax + hpBonus;
-      if (effectiveMax > 0) await actor.update({ 'system.attributes.hp.temp': effectiveMax });
+      if (effectiveMax > 0) await actor.update({ 'system.attributes.hp.temp': effectiveMax }, { [MODULE_ID]: { shieldRemoval: true } });
     }
     return;
   }
@@ -805,7 +806,8 @@ Hooks.on('updateItem', async (item, changes) => {
   const bonus   = hpMod ? (hpMod.getFlag(MODULE_ID, 'shieldHpBonus') ?? 0) : 0;
   const max     = baseMax + bonus;
   const cur     = actor.system.attributes.hp.temp ?? 0;
-  if (cur > max) await actor.update({ 'system.attributes.hp.temp': max });
+  // not damage: tell the routing hook to leave this change alone
+  if (cur > max) await actor.update({ 'system.attributes.hp.temp': max }, { [MODULE_ID]: { shieldRemoval: true } });
 });
 Hooks.on('createItem', (item) => {
   if (!item.parent || (!isBioticBarrier(item) && !isArmorFrame(item))) return;
@@ -1246,14 +1248,25 @@ const ARMOR_FRAME_DEFAULTS = {
 };
 
 // ── 2026-11 REBALANCE ─────────────────────────────────────────────────────────
-// The kinetic shield went to half size and half recharge, and a handful of class
-// features changed (see docs/power-level-review.md, "The tiered design"). Items
-// already on a character are copies, so they keep the old numbers until refreshed.
-// This runs once per world (GM only) and brings player characters up to date:
-//   - shield items still holding exactly the old values get the new ones, and
-//     temp HP is capped at the new maximum;
-//   - the changed class features take their text and rules from the compendium.
-// NPCs in the world are left alone: re-import them to get the new stat blocks.
+// The kinetic shield went to half size and half recharge, a handful of class features
+// changed, and the module's NPCs were lifted by the enemy rule (see docs/power-level-review.md,
+// "The tiered design", and scripts/apply-enemy-rule.mjs). Items and actors already in a world
+// are copies, so they keep the old numbers until refreshed. This runs once per world (GM only):
+//   - Player characters: shield items take the compendium's current values (temp HP is capped
+//     at the new maximum), and the changed class features take their text and rules from the
+//     compendium.
+//   - NPCs that came from this module's compendium (version 6) are made to match their entry
+//     there: its stat block, and its items matched by ID (see matchCompendium). An item still
+//     under a name the module shipped it with is replaced by the compendium's, or deleted if the
+//     module has since dropped it; one the GM renamed or added is kept. Current HP keeps any
+//     damage the NPC had taken. Its name, folder and ownership stay, and so do its portrait and
+//     token art unless they are still the module's own.
+//   - Other NPCs carrying the module's shield items get the shield change only: the items take
+//     the current values and the points the shield lost go into Hit Points (enemyRuleFor). Such an
+//     NPC is then marked (flags.<module>.enemyRule) and never changed again.
+//   - NPC tokens already on scenes that keep their own HP, shield or items are adjusted to match.
+// An item is refreshed from the compendium only while it still has a name the module gave it:
+// one the GM renamed is a deliberate change and is left as it is.
 // Version 2 (2026-11-20): Improved Adept Mastery gained its knockdown. A world already
 // at version 1 runs this once more, for the features changed since then only.
 // Version 3 (2026-11-20): Unity became a focus spell, and its three feats became passive
@@ -1261,14 +1274,11 @@ const ARMOR_FRAME_DEFAULTS = {
 // Version 4 (2026-11-26): Warp counts double against Biotic Barriers and 1.5x against armor,
 // and a critical failure detonates the barrier; its text says so. Incinerate counts 1.5x
 // against armor, as its text already said.
-const BALANCE_VERSION = 4;
-const SHIELD_REBALANCE = {
-  'Kinetic Shield':         { shieldMax: [30, 15], shieldRegen: [10, 5] },
-  'Shield HP Mod - Tier 1': { shieldHpBonus: [10, 5] },
-  'Shield HP Mod - Tier 2': { shieldHpBonus: [20, 10] },
-  'Shield HP Mod - Tier 3': { shieldHpBonus: [40, 20] },
-  'Shield HP Mod - Tier 4': { shieldHpBonus: [70, 35] },
-};
+// Version 5 (2026-11-30, never released): world NPCs got the enemy rule on top of their old stat
+// blocks, and a shield item is matched by its name, whatever values it holds.
+// Version 6 (2026-11-30): world NPCs from the compendium are made to match it instead (a world
+// that ran version 5 has its NPCs matched now, which corrects them).
+const BALANCE_VERSION = 6;
 // slug → the balance version that last changed it. (A power's text on a character is rewritten
 // for its level, so "differs from the compendium" cannot tell which features are out of date.)
 const REBALANCED_SLUGS = new Map([
@@ -1278,59 +1288,471 @@ const REBALANCED_SLUGS = new Map([
     'me-engineer-apex-engineer', 'me-tech-tactical-cloak', 'me-biotic-nova'].map((slug) => [slug, 1]),
   ['me-adept-mastery-improved', 2],
   ['unity', 3], ['unity-improved', 3], ['unity-superior', 3],
-  ['me-biotic-warp', 4], ['me-tech-incinerate', 4],
+  ['me-biotic-warp', 4], ['me-tech-incinerate', 4], ['me-npc-biotic-warp', 4], ['me-npc-tech-incinerate', 4],
 ]);
 // These changed in more than text and rules: action cost, level, traits and prerequisites too.
 const REBUILT_SLUGS = new Set(['unity', 'unity-improved', 'unity-superior']);
+// The shared DC formula of the level-scaling NPC powers, before and after the enemy rule's +2.
+const NPC_DC_OLD = 'resolve(13+@actor.system.details.level.value+floor(@actor.system.details.level.value/3))';
+const NPC_DC_NEW = 'resolve(13+@actor.system.details.level.value+floor(@actor.system.details.level.value/3)+2*floor((@actor.system.details.level.value+97)/100))';
+const SHIELD_KEYS = ['shieldMax', 'shieldRegen', 'shieldHpBonus', 'regenMult'];
+
+const isShieldPart = (item) => SHIELD_KEYS.some((k) => item.flags?.[MODULE_ID]?.[k] != null) && (item.type === 'equipment' || item.type === 'effect');
+/**
+ * The kinetic shield maximum damage routing uses: one shield plus one capacity mod (a Shield HP
+ * Mod or a Shield Capacitor installed in armor). Spare shields and mods an actor carries add nothing.
+ */
+const shieldMaxOf = (actor) => (getShieldEffect(actor)?.getFlag(MODULE_ID, 'shieldMax') ?? 0)
+  + (getShieldHpMod(actor)?.getFlag(MODULE_ID, 'shieldHpBonus') ?? 0);
+
+/** name → the compendium's current Kinetic Shield, Shield HP Mod or Shield Regen Mod. */
+async function shieldSources() {
+  const pack = game.packs.get(`${MODULE_ID}.sf2e-me-shields`);
+  const byName = new Map();
+  for (const doc of (await pack?.getDocuments()) ?? []) if (isShieldPart(doc)) byName.set(doc.name, doc);
+  return byName;
+}
+
+/**
+ * Give an actor's shield items (worn, carried or installed in armor) the compendium's current
+ * values and text. An item matches by name; one with a name of its own is left alone.
+ * Returns a line for each item it changed.
+ */
+async function refreshShieldItems(actor, sources) {
+  const installed = (actor.inventory?.contents ?? []).flatMap((i) => i.subitems?.contents ?? []);
+  const lines = [];
+  for (const item of [...actor.items.contents, ...installed]) {
+    const src = isShieldPart(item) ? sources.get(item.name) : null;
+    if (!src) continue;
+    const now = src.flags[MODULE_ID], was = item.flags[MODULE_ID];
+    const keys = SHIELD_KEYS.filter((k) => now[k] != null && was[k] !== now[k]);
+    if (!keys.length) continue;
+    await item.update({
+      ...Object.fromEntries(keys.map((k) => [`flags.${MODULE_ID}.${k}`, now[k]])),
+      'system.description.value': src.system.description.value,
+    });
+    lines.push(`${item.name}: ${keys.map((k) => `${k} ${was[k] ?? '—'} → ${now[k]}`).join(', ')}`);
+  }
+  return lines;
+}
+
+// Ported from scripts/apply-enemy-rule.mjs: keep the two in step.
+const enemyHpFactor = (level) => (level >= 16 ? 1.25 : level >= 8 ? 1.1 : 1);
+const averageDamage = (formula) => {
+  let t = 0;
+  for (const m of String(formula).matchAll(/(\d+)d(\d+)/g)) t += m[1] * (+m[2] + 1) / 2;
+  const flat = String(formula).replace(/\d+d\d+/g, '').replace(/\s/g, '');
+  if (flat) t += Number(flat) || 0;
+  return t;
+};
+const addFlatDamage = (formula, n) => {
+  const m = String(formula).replace(/\s/g, '').match(/^(\d+d\d+)([+-]\d+)?$/);
+  if (!m) return null;
+  const flat = Number(m[2] || 0) + n;
+  return m[1] + (flat > 0 ? `+${flat}` : flat < 0 ? String(flat) : '');
+};
+
+/**
+ * The enemy rule for one world NPC. Returns the lines for the report (empty if nothing changed)
+ * and the Hit Point maximum before and after, for the NPC's tokens already on scenes.
+ */
+async function enemyRuleFor(actor, { shields, refreshed, index }) {
+  const level = actor.system.details?.level?.value ?? actor.level ?? 0;
+  const source = actor._stats?.compendiumSource ?? actor.flags?.core?.sourceId ?? '';
+  const fromModule = source.startsWith(`Compendium.${MODULE_ID}.`);
+  if (!fromModule && !actor.items.some(isShieldPart)) return { lines: [] };
+  const lines = [];
+
+  // layers before: shields, combat frames, a biotic barrier (as the enemy rule counts them)
+  let frame = 0, barrier = 0;
+  for (const i of actor.items) {
+    const f = i.flags?.[MODULE_ID] ?? {};
+    if (f.armorMax != null) frame += f.armorMax;
+    if (f.barrierMax != null) barrier += f.barrierMax;
+    else if (f.barrier === true && i.type !== 'action') barrier += 5 * Math.max(1, Math.ceil(level / 2));
+  }
+  // the shield as damage routing counts it, so only points that protected the NPC are made up
+  const shieldOld = shieldMaxOf(actor);
+  lines.push(...await refreshShieldItems(actor, shields));
+  const shieldNew = shieldMaxOf(actor);
+
+  // Hit Points: the shield's lost points, and from 8th level the toughness increase
+  const hp = actor.system.attributes.hp;
+  const hpOld = hp.max;
+  const hpNew = Math.round((hpOld + shieldOld + frame + barrier) * (fromModule ? enemyHpFactor(level) : 1) - shieldNew - frame - barrier);
+  if (hpNew !== hpOld || shieldNew !== shieldOld) {
+    const value = hp.value >= hpOld ? hpNew : Math.max(0, Math.min(hpNew, hp.value + hpNew - hpOld));
+    const max = shieldMaxOf(actor);
+    // not damage: tell the routing hook to leave these changes alone. The maximum goes first and
+    // on its own: in one update with it, the system caps current HP at the old maximum.
+    const quiet = { [MODULE_ID]: { shieldRemoval: true } };
+    await actor.update({ 'system.attributes.hp.max': hpNew }, quiet);
+    const update = { 'system.attributes.hp.value': value };
+    if ((actor.system.attributes.hp.temp ?? 0) > max) update['system.attributes.hp.temp'] = max;
+    await actor.update(update, quiet);
+    lines.push(`Hit Points ${hpOld} → ${hpNew}${shieldOld !== shieldNew ? ` (shield ${shieldOld} → ${shieldNew})` : ''}`);
+  }
+
+  lines.push(...await liftItems(actor, { fromModule, level, refreshed }));
+  if (index) lines.push(...await refreshAddedItems(actor, index));
+
+  await actor.setFlag(MODULE_ID, 'enemyRule', 1);
+  return { lines, hpOld, hpNew, fromModule, level };
+}
+
+/**
+ * The enemy rule's item changes: the changed NPC powers from the compendium (while they keep its
+ * name), and for the module's own stat blocks from 3rd level, +2 to hit and 25% more damage on
+ * Strikes and +2 to the fixed DCs in its abilities. Returns the lines for the report.
+ */
+async function liftItems(actor, { fromModule, level, refreshed }) {
+  const lines = [];
+  // the changed NPC powers, from the compendium (only while they keep its name)
+  for (const item of actor.items) {
+    const ref = refreshed.get(item.system?.slug ?? item.slug);
+    if (!ref || item.name !== ref.name) continue;
+    const src = await fromUuid(ref.uuid);
+    if (!src) continue;
+    await item.update({ 'system.rules': src.toObject().system.rules ?? [], 'system.description.value': src.system.description.value });
+    lines.push(`${item.name}: updated to the current rules`);
+  }
+
+  // Strikes and DCs, from 3rd level, for the module's own stat blocks
+  if (fromModule && level >= 3) {
+    for (const item of actor.itemTypes.melee ?? []) {
+      const entries = Object.entries(item.system.damageRolls ?? {}).filter(([, r]) => r.category !== 'persistent');
+      const extra = Math.round(entries.reduce((s, [, r]) => s + averageDamage(r.damage), 0) * 0.25);
+      const update = {};
+      if (item.system.bonus?.value != null) update['system.bonus.value'] = item.system.bonus.value + 2;
+      const [key, first] = entries[0] ?? [];
+      const now = first && extra > 0 ? addFlatDamage(first.damage, extra) : null;
+      if (now) update[`system.damageRolls.${key}.damage`] = now;
+      if (!Object.keys(update).length) continue;
+      await item.update(update);
+      lines.push(`${item.name}: +${update['system.bonus.value'] ?? item.system.bonus?.value} to hit${now ? `, ${first.damage} → ${now}` : ''}${first && extra > 0 && !now ? ` (could not read "${first.damage}": add ${extra} damage by hand)` : ''}`);
+    }
+  }
+  for (const item of actor.items) {
+    const text = item.system?.description?.value;
+    if (!text) continue;
+    let next = text.split(NPC_DC_OLD).join(NPC_DC_NEW);
+    if (fromModule && level >= 3) {
+      const bumped = new Set();
+      next = next.replace(/@Check\[(fortitude|reflex|will)\|dc:(\d+)/g, (m, save, dc) => { bumped.add(dc); return `@Check[${save}|dc:${+dc + 2}`; });
+      for (const dc of bumped) next = next.replace(new RegExp(`\\bDC ${dc}\\b`, 'g'), `DC ${+dc + 2}`);
+    }
+    if (next === text) continue;
+    await item.update({ 'system.description.value': next });
+    lines.push(`${item.name}: save DC +2`);
+  }
+
+  return lines;
+}
+
+// ── MATCHING WORLD NPCS TO THE COMPENDIUM ─────────────────────────────────────
+
+/** Actor id → its entry in this module's actor compendiums (NPCs, creatures, vehicles, ships). */
+async function compendiumActors() {
+  const byId = new Map();
+  for (const pack of game.packs.filter((p) => p.metadata.packageName === MODULE_ID && p.documentName === 'Actor')) {
+    for (const e of await pack.getIndex()) byId.set(e._id, { pack, id: e._id });
+  }
+  return byId;
+}
+
+/** The compendium entry a world actor was imported from, if it came from this module. */
+async function compendiumEntryOf(actor, entries) {
+  const source = actor._stats?.compendiumSource ?? actor.flags?.core?.sourceId ?? '';
+  if (!source.startsWith(`Compendium.${MODULE_ID}.`)) return null;
+  const ref = entries.get(source.split('.').at(-1));
+  return ref ? ref.pack.getDocument(ref.id) : null;
+}
+
+/** Art the module supplied (or a stand-in), as opposed to art the GM chose: only this is replaced. */
+const isStockArt = (path) => !path || path.startsWith(`modules/${MODULE_ID}/`) || path.startsWith('systems/')
+  || path === 'icons/svg/mystery-man.svg';
+
+/**
+ * A flat update that makes `current` (under `prefix`) equal `target`: every value set, and every
+ * key `target` lacks deleted. Used instead of a `recursive: false` update, which replaces the
+ * object but also drops the document's _stats.compendiumSource (its link to the compendium).
+ */
+function replacementUpdate(current, target, prefix) {
+  const out = {};
+  const isObject = (v) => foundry.utils.getType(v) === 'Object';
+  const walk = (cur, tgt, path) => {
+    for (const [k, v] of Object.entries(tgt ?? {})) {
+      if (isObject(v) && isObject(cur?.[k])) walk(cur[k], v, `${path}.${k}`);
+      else out[`${path}.${k}`] = foundry.utils.deepClone(v);
+    }
+    for (const k of Object.keys(cur ?? {})) if (!(k in (tgt ?? {}))) out[`${path}.-=${k}`] = null;
+  };
+  walk(current, target, prefix);
+  return out;
+}
+
+/** Item id → its entry in this module's item compendiums, and name|type → the entries of that name. */
+async function moduleItemIndex() {
+  const byId = new Map(), byName = new Map();
+  for (const pack of game.packs.filter((p) => p.metadata.packageName === MODULE_ID && p.documentName === 'Item')) {
+    for (const e of await pack.getIndex()) {
+      const ref = { pack, id: e._id, name: e.name, type: e.type };
+      byId.set(e._id, ref);
+      const key = `${e.name}|${e.type}`;
+      byName.set(key, [...(byName.get(key) ?? []), ref]);
+    }
+  }
+  return { byId, byName, docs: new Map() };
+}
+
+// What belongs to the copy on the actor rather than to the item: it survives a refresh.
+const ITEM_STATE = ['equipped', 'quantity', 'containerId', 'subitems', 'selectedAmmoId', 'location', 'uses'];
+// Items that are a state of the actor rather than something it has: never refreshed.
+const TRANSIENT_TYPES = new Set(['effect', 'condition', 'lore', 'spellcastingEntry']);
+
+/**
+ * Items added to an actor (by the GM, or carried by a token) that are this module's own, brought
+ * to the module's current version where they differ from it. An item is the module's when its
+ * source is one of the module's item compendiums, or, without a source, when exactly one module
+ * item has its name and type. A renamed item is the GM's and is kept. The copy keeps its own state
+ * (equipped, quantity, container, installed mods, ammo, uses). Items in `skipIds` are left to the
+ * caller. Returns the report lines.
+ */
+async function refreshAddedItems(actor, index, { skipIds = new Set() } = {}) {
+  const updates = [], names = [];
+  for (const item of actor.items) {
+    if (skipIds.has(item.id) || TRANSIENT_TYPES.has(item.type)) continue;
+    const source = item._stats?.compendiumSource ?? item.flags?.core?.sourceId ?? '';
+    let ref = source.startsWith(`Compendium.${MODULE_ID}.`) ? index.byId.get(source.split('.').at(-1)) : null;
+    if (!ref && !source) { const same = index.byName.get(`${item.name}|${item.type}`); if (same?.length === 1) ref = same[0]; }
+    if (!ref || ref.name !== item.name || ref.type !== item.type) continue;
+    if (!index.docs.has(ref.id)) index.docs.set(ref.id, (await ref.pack.getDocument(ref.id))?.toObject() ?? null);
+    const current = index.docs.get(ref.id);
+    if (!current) continue;
+    const mine = item.toObject();
+    const system = foundry.utils.deepClone(current.system);
+    for (const key of ITEM_STATE) if (key in (mine.system ?? {})) system[key] = foundry.utils.deepClone(mine.system[key]);
+    const flags = foundry.utils.mergeObject(mine.flags ?? {}, current.flags ?? {}, { inplace: false });
+    if (mine.img === current.img && JSON.stringify(mine.system) === JSON.stringify(system)
+      && JSON.stringify(mine.flags?.[MODULE_ID] ?? {}) === JSON.stringify(current.flags?.[MODULE_ID] ?? {})) continue;
+    updates.push({ _id: item.id, img: current.img, ...replacementUpdate(mine.system, system, 'system'), flags });
+    names.push(item.name);
+  }
+  if (!updates.length) return [];
+  await actor.updateEmbeddedDocuments('Item', updates);
+  return [`Brought to the module's current version: ${names.join(', ')}`];
+}
+
+/**
+ * Make an actor's items match a compendium entry's. Items are matched by ID. One whose ID and
+ * name the module has shipped (the entry's items, and flags.<module>.itemHistory on the entry,
+ * written by scripts/generate-npc-item-history.mjs) is the module's: it is replaced by the entry's
+ * version, or deleted if the entry no longer has it. Any other item was added or renamed by the GM
+ * and is kept.
+ * An item the entry has and the actor lacks is added only if the module first had it after the actor
+ * was created in the world (itemHistory's first-commit date against the actor's creation time): an
+ * older one was on the actor once, so the GM deleted it, and it stays deleted. With no creation
+ * time to go by, only items new in this release are added. With `onlyIds` (a
+ * token's own item list), only those items are added: the ones its NPC has just gained.
+ * Returns the report lines and the IDs of the items it added.
+ */
+async function matchItems(actor, entry, { onlyIds = null } = {}) {
+  const comp = entry.toObject();
+  const history = comp.flags?.[MODULE_ID]?.itemHistory ?? {};
+  const shipped = new Map(Object.entries(history).map(([id, h]) => [id, new Set(Array.isArray(h) ? h : h.names ?? [])]));
+  for (const i of comp.items) {
+    if (!shipped.has(i._id)) shipped.set(i._id, new Set());
+    shipped.get(i._id).add(i.name);
+  }
+  const created = actor._stats?.createdTime ?? null;
+  // whether the module first had the entry's item after this actor was created (so it never had it)
+  const newSince = (id) => {
+    const since = Array.isArray(history[id]) ? undefined : history[id]?.since;
+    if (!since) return true;                           // not committed when this release was made: new in it
+    return created != null && Date.parse(since) > created;
+  };
+  const byId = new Map(comp.items.map((i) => [i._id, i]));
+  const same = (item, c) => item.type === c.type && item.name === c.name && item.img === c.img
+    && JSON.stringify(item.toObject().system) === JSON.stringify(c.system)
+    && JSON.stringify(item.flags?.[MODULE_ID] ?? {}) === JSON.stringify(c.flags?.[MODULE_ID] ?? {});
+  const updates = [], replaced = [], removed = [], kept = [];
+  for (const item of actor.items) {
+    const c = byId.get(item.id);
+    if (!shipped.get(item.id)?.has(item.name)) { if (shipped.has(item.id)) kept.push(item.name); continue; }
+    if (!c) { removed.push(item); continue; }
+    if (same(item, c)) continue;
+    if (item.type !== c.type) { removed.push(item); continue; }   // recreated below, under the same ID
+    const mine = item.toObject();
+    updates.push({ _id: item.id, name: c.name, img: c.img, ...replacementUpdate(mine.system, c.system, 'system'), flags: foundry.utils.mergeObject(mine.flags ?? {}, c.flags ?? {}, { inplace: false }) });
+    replaced.push(c.name);
+  }
+  const lines = [];
+  if (removed.length) {
+    await actor.deleteEmbeddedDocuments('Item', removed.map((i) => i.id));
+    const dropped = removed.filter((i) => !byId.has(i.id)).map((i) => i.name);
+    if (dropped.length) lines.push(`Removed (no longer in the compendium): ${dropped.join(', ')}`);
+  }
+  if (updates.length) {
+    await actor.updateEmbeddedDocuments('Item', updates);
+    lines.push(`Updated to the compendium: ${replaced.join(', ')}`);
+  }
+  const retyped = new Set(removed.filter((i) => byId.has(i.id)).map((i) => i.id));   // recreated under a new type
+  const missing = comp.items.filter((c) => !actor.items.has(c._id) && !actor.items.some((i) => i.name === c.name && i.type === c.type));
+  const create = missing.filter((c) => retyped.has(c._id) || (onlyIds ? onlyIds.has(c._id) : newSince(c._id)));
+  const deleted = missing.filter((c) => !create.includes(c));
+  if (create.length) {
+    await actor.createEmbeddedDocuments('Item', create, { keepId: true });
+    const added = create.filter((c) => !retyped.has(c._id)).map((c) => c.name);
+    if (added.length) lines.push(`Added from the compendium: ${added.join(', ')}`);
+  }
+  if (deleted.length && !onlyIds) lines.push(`Left deleted: ${deleted.map((c) => c.name).join(', ')}`);
+  if (kept.length) lines.push(`Kept as you named them: ${kept.join(', ')}`);
+  return { lines, added: new Set(create.filter((c) => !retyped.has(c._id)).map((c) => c._id)), shippedIds: new Set(shipped.keys()) };
+}
+
+/**
+ * Make a world NPC match its compendium entry: its items (matchItems), its stat block, the
+ * module's flags, and its art where it is still the module's. Returns the report lines and the
+ * Hit Point maximum before and after, for its tokens on scenes.
+ */
+async function matchCompendium(actor, entry, index) {
+  const comp = entry.toObject();
+  const hp = actor.system.attributes.hp;
+  const hpOld = hp.max, valueOld = hp.value, tempOld = hp.temp ?? 0, shieldOld = shieldMaxOf(actor);
+  const watch = [['level', 'system.details.level.value'], ['AC', 'system.attributes.ac.value'], ['HP', 'system.attributes.hp.max'],
+    ['Perception', 'system.perception.mod'], ['Fortitude', 'system.saves.fortitude.value'], ['Reflex', 'system.saves.reflex.value'], ['Will', 'system.saves.will.value']];
+  const before = Object.fromEntries(watch.map(([k, p]) => [k, foundry.utils.getProperty(actor.toObject(), p)]));
+
+  const { lines, added, shippedIds } = await matchItems(actor, entry);
+  lines.push(...await refreshAddedItems(actor, index, { skipIds: shippedIds }));
+
+  // the stat block. Current HP keeps any damage taken; in the update that changes the maximum,
+  // the system caps current HP at the old maximum, so it is set again afterwards.
+  const quiet = { [MODULE_ID]: { shieldRemoval: true } };
+  const system = foundry.utils.deepClone(comp.system);
+  const hpNew = system.attributes.hp.max;
+  const value = valueOld >= hpOld ? hpNew : Math.max(0, Math.min(hpNew, valueOld + hpNew - hpOld));
+  system.attributes.hp.value = Math.min(value, hpOld);
+  system.attributes.hp.temp = tempOld;
+  // the whole stat block, so nothing from the old one lingers
+  await actor.update(replacementUpdate(actor.toObject().system, system, 'system'), quiet);
+  const update = { flags: { [MODULE_ID]: comp.flags?.[MODULE_ID] ?? {} } };
+  if (isStockArt(actor.img) && comp.img && actor.img !== comp.img) update.img = comp.img;
+  const tokenArt = actor.prototypeToken?.texture?.src;
+  if (isStockArt(tokenArt) && comp.prototypeToken?.texture?.src && tokenArt !== comp.prototypeToken.texture.src) update['prototypeToken.texture.src'] = comp.prototypeToken.texture.src;
+  await actor.update(update, quiet);
+  const shieldNew = shieldMaxOf(actor);
+  const finish = { 'system.attributes.hp.value': value };
+  finish['system.attributes.hp.temp'] = tempOld >= shieldOld ? shieldNew : Math.min(tempOld, shieldNew);
+  await actor.update(finish, quiet);
+
+  const after = Object.fromEntries(watch.map(([k, p]) => [k, foundry.utils.getProperty(actor.toObject(), p)]));
+  const changed = watch.filter(([k]) => before[k] !== after[k] && after[k] != null).map(([k]) => `${k} ${before[k] ?? '—'} → ${after[k]}`);
+  if (shieldOld !== shieldNew) changed.push(`shield ${shieldOld} → ${shieldNew}`);
+  if (changed.length) lines.unshift(`Stat block matched to the compendium: ${changed.join(', ')}`);
+  if (update.img || update['prototypeToken.texture.src']) lines.push('Art updated to the compendium\'s');
+  return { lines, hpOld, hpNew, entry, added };
+}
+
+/**
+ * An unlinked token keeps its own current Hit Points and shield once anything on the scene changed
+ * them, so after its NPC is updated it can hold numbers from the old stat block. Its current HP
+ * moves as the NPC's did (a token at its old maximum goes to the new one, a damaged one keeps
+ * what it was missing), its shield is capped at the new maximum, and a token holding its own
+ * copies of the items gets the same item changes as the NPC. Returns a line for the report, or null.
+ */
+async function updatePlacedToken(token, { hpOld, hpNew, fromModule, level, entry, added }, shields, refreshed, index) {
+  const actor = token.actor;
+  if (!actor) return null;
+  const lines = [];
+  // a token holding its own copies of the items: they need the NPC's item changes too
+  const ownItems = !!token.delta?._source?.items?.length;
+  // its own additions stay, its own deletions stay deleted, and it gains only what its NPC just gained
+  if (entry) {
+    if (ownItems) {
+      const result = await matchItems(actor, entry, { onlyIds: added ?? new Set() });
+      lines.push(...result.lines, ...await refreshAddedItems(actor, index, { skipIds: result.shippedIds }));
+    }
+  }
+  else {
+    lines.push(...await refreshShieldItems(actor, shields));
+    if (ownItems) lines.push(...await liftItems(actor, { fromModule, level, refreshed }), ...await refreshAddedItems(actor, index));
+  }
+  const hp = actor.system.attributes.hp;
+  const update = {};
+  if (hpOld != null && hpNew !== hpOld) {
+    const value = hp.value >= hpOld ? hpNew : Math.max(0, Math.min(hpNew, hp.value + hpNew - hpOld));
+    if (value !== hp.value) update['system.attributes.hp.value'] = value;
+  }
+  const max = shieldMaxOf(actor);
+  if ((hp.temp ?? 0) > max) update['system.attributes.hp.temp'] = max;
+  if (Object.keys(update).length) await actor.update(update, { [MODULE_ID]: { shieldRemoval: true } });
+  if (!lines.length && !Object.keys(update).length) return null;
+  const now = actor.system.attributes.hp;
+  return `${token.name} on ${token.parent.name}: HP ${now.value}/${now.max}, shield ${now.temp ?? 0}/${max}`;
+}
 
 async function migrateBalance() {
   if (!game.user.isGM) return;
   const from = game.settings.get(MODULE_ID, 'balanceVersion') ?? 0;
   if (from >= BALANCE_VERSION) return;
-  const log = new Map();
-  const note = (actor, msg) => { if (!log.has(actor.name)) log.set(actor.name, []); log.get(actor.name).push(msg); };
+  const characters = new Map(), npcs = new Map(), placed = [];
+  const note = (log, actor, lines) => { if (lines.length) log.set(actor.name, [...(log.get(actor.name) ?? []), ...lines]); };
   try {
-    // slug or name → compendium document, from this module's item packs
-    const bySlug = new Map(), byName = new Map();
+    // slug → the changed compendium item (its uuid, name and the version that changed it)
+    const bySlug = new Map();
     for (const pack of game.packs.filter((p) => p.metadata.packageName === MODULE_ID && p.documentName === 'Item')) {
       const index = await pack.getIndex({ fields: ['system.slug'] });
       for (const e of index) {
-        if (e.system?.slug && (REBALANCED_SLUGS.get(e.system.slug) ?? 0) > from) bySlug.set(e.system.slug, e.uuid);
-        if (SHIELD_REBALANCE[e.name]) byName.set(e.name, e.uuid);
+        const version = e.system?.slug && REBALANCED_SLUGS.get(e.system.slug);
+        if (version) bySlug.set(e.system.slug, { uuid: e.uuid, name: e.name, version });
       }
     }
+    const shields = await shieldSources();
+    const entries = await compendiumActors();
+    const index = await moduleItemIndex();
+    const updated = new Map();   // NPC id → its Hit Point maximum before and after (and its compendium entry)
     for (const actor of game.actors.contents) {
-      if (actor.type !== 'character') continue;
-      let shieldChanged = false;
-      for (const item of (actor.itemTypes?.equipment ?? [])) {
-        const map = SHIELD_REBALANCE[item.name]; if (!map) continue;
-        const updates = {};
-        for (const [key, [was, now]] of Object.entries(map)) if (item.getFlag(MODULE_ID, key) === was) updates[`flags.${MODULE_ID}.${key}`] = now;
-        if (!Object.keys(updates).length) continue;
-        const src = byName.has(item.name) ? await fromUuid(byName.get(item.name)) : null;
-        if (src) updates['system.description.value'] = src.system.description.value;
-        await item.update(updates);
-        note(actor, `${item.name}: ${Object.entries(map).map(([k, [was, now]]) => `${k} ${was} → ${now}`).join(', ')}`);
-        shieldChanged = true;
-      }
-      if (shieldChanged) {
-        const max = (getShieldEffect(actor)?.getFlag(MODULE_ID, 'shieldMax') ?? 0) + (getShieldHpMod(actor)?.getFlag(MODULE_ID, 'shieldHpBonus') ?? 0);
-        // not damage: tell the routing hook to leave this change alone
-        if (max > 0 && (actor.system.attributes.hp.temp ?? 0) > max) await actor.update({ 'system.attributes.hp.temp': max }, { [MODULE_ID]: { shieldRemoval: true } });
-      }
-      for (const item of actor.items) {
-        const slug = item.system?.slug ?? item.slug; if (!slug || !bySlug.has(slug)) continue;
-        const src = await fromUuid(bySlug.get(slug)); if (!src) continue;
-        const data = src.toObject();
-        const update = { 'system.rules': data.system.rules ?? [], 'system.description.value': data.system.description.value };
-        if (REBUILT_SLUGS.has(slug)) {
-          Object.assign(update, {
-            'system.actionType': data.system.actionType, 'system.actions': data.system.actions, 'system.level.value': data.system.level.value,
-            'system.traits.value': data.system.traits.value, 'system.prerequisites': data.system.prerequisites,
-          });
+      if (actor.type === 'character') {
+        if (from < 6) {
+          const lines = await refreshShieldItems(actor, shields);
+          note(characters, actor, lines);
+          const max = shieldMaxOf(actor);
+          // not damage: tell the routing hook to leave this change alone
+          if (lines.length && max > 0 && (actor.system.attributes.hp.temp ?? 0) > max) await actor.update({ 'system.attributes.hp.temp': max }, { [MODULE_ID]: { shieldRemoval: true } });
         }
-        await item.update(update);
-        note(actor, `${item.name}: updated to the current rules`);
+        for (const item of actor.items) {
+          const ref = bySlug.get(item.system?.slug ?? item.slug);
+          if (!ref || ref.version <= from) continue;
+          const src = await fromUuid(ref.uuid);
+          if (!src) continue;
+          const data = src.toObject();
+          const update = { 'system.rules': data.system.rules ?? [], 'system.description.value': data.system.description.value };
+          if (REBUILT_SLUGS.has(item.system?.slug ?? item.slug)) {
+            Object.assign(update, {
+              'system.actionType': data.system.actionType, 'system.actions': data.system.actions, 'system.level.value': data.system.level.value,
+              'system.traits.value': data.system.traits.value, 'system.prerequisites': data.system.prerequisites,
+            });
+          }
+          await item.update(update);
+          note(characters, actor, [`${item.name}: updated to the current rules`]);
+        }
+      } else if (actor.type === 'npc' && from < 6) {
+        const entry = await compendiumEntryOf(actor, entries);
+        const result = entry ? await matchCompendium(actor, entry, index)
+          : actor.flags?.[MODULE_ID]?.enemyRule ? { lines: await refreshAddedItems(actor, index) }
+          : await enemyRuleFor(actor, { shields, refreshed: bySlug, index });
+        note(npcs, actor, result.lines);
+        if (result.lines.length) updated.set(actor.id, result);
+      }
+    }
+    // the updated NPCs' unlinked tokens already on scenes
+    for (const scene of game.scenes.contents) {
+      for (const token of scene.tokens.contents) {
+        const result = !token.actorLink && updated.get(token.actorId);
+        if (!result) continue;
+        const line = await updatePlacedToken(token, result, shields, bySlug, index);
+        if (line) placed.push(line);
       }
     }
     await game.settings.set(MODULE_ID, 'balanceVersion', BALANCE_VERSION);
@@ -1338,18 +1760,56 @@ async function migrateBalance() {
     console.error('ME Shields | Rebalance update failed; it will run again next time the world loads.', err);
     return;
   }
-  if (!log.size) { console.log('ME Shields | Rebalance update: no characters needed changes.'); return; }
-  console.log(`ME Shields | Rebalance update: ${log.size} character(s) brought up to date.`);
-  const rows = [...log.entries()].map(([name, fixes]) => `<li><strong>${name}</strong><ul>${fixes.map((x) => `<li>${x}</li>`).join('')}</ul></li>`).join('');
-  const what = from < 1 ? 'Kinetic shields are now half the size, and some class features changed.' : 'Some class features changed.';
-  const content = `<p>${what} Updated <strong>${log.size}</strong> character(s):</p><ul>${rows}</ul>${from < 1 ? '<p>NPCs already in this world keep their old numbers. Re-import them from the compendium for the new stat blocks.</p>' : ''}`;
+  const total = characters.size + npcs.size;
+  if (!total) { console.log('ME Shields | Rebalance update: no characters or NPCs needed changes.'); return; }
+  console.log(`ME Shields | Rebalance update: ${characters.size} character(s), ${npcs.size} NPC(s) and ${placed.length} placed token(s) brought up to date.`, { characters, npcs, placed });
+  const list = (log) => [...log.entries()].map(([name, fixes]) => `<li><strong>${name}</strong><ul>${fixes.map((x) => `<li>${x}</li>`).join('')}</ul></li>`).join('');
+  const what = from < 1 ? 'Kinetic shields are now half the size, some class features changed, and NPCs are tougher.'
+    : from < 6 ? 'NPCs in this world are now brought up to date too, and some features changed.' : 'Some class features changed.';
+  const content = `<p>${what}</p>`
+    + (characters.size ? `<p>Updated <strong>${characters.size}</strong> character(s):</p><ul>${list(characters)}</ul>` : '')
+    + (npcs.size ? `<p>Updated <strong>${npcs.size}</strong> NPC(s). NPCs from this module's compendium now match their compendium entry (their names stay, and any damage they had taken); other NPCs' shields take the new values, with the points they lost going into Hit Points.</p><ul>${list(npcs)}</ul>` : '')
+    + (placed.length ? `<p>Adjusted <strong>${placed.length}</strong> NPC token(s) already on scenes, so their current Hit Points and shields fit the new numbers:</p><ul>${placed.map((x) => `<li>${x}</li>`).join('')}</ul>` : '')
+    + '<p>Items whose names were changed were left as they are.</p>';
   try {
     const DialogV2 = foundry.applications?.api?.DialogV2;
-    if (DialogV2?.prompt) DialogV2.prompt({ window: { title: 'Mass Effect: rebalance update' }, content, rejectClose: false, ok: { label: 'OK' } }).catch(() => {});
-    else new Dialog({ title: 'Mass Effect: rebalance update', content, buttons: { ok: { label: 'OK' } }, default: 'ok' }).render(true);
+    // the report can be long (every NPC and token it changed): it scrolls inside the dialog
+    const scrolling = `<div style="max-height:60vh;overflow-y:auto;padding-right:6px">${content}</div>`;
+    if (DialogV2?.prompt) DialogV2.prompt({ window: { title: 'Mass Effect: rebalance update', resizable: true }, position: { width: 520 }, content: scrolling, rejectClose: false, ok: { label: 'OK' } }).catch(() => {});
+    else new Dialog({ title: 'Mass Effect: rebalance update', content: scrolling, buttons: { ok: { label: 'OK' } }, default: 'ok' }, { resizable: true, width: 520 }).render(true);
   } catch (err) {
-    ui.notifications.info(`Mass Effect: rebalance update applied to ${log.size} character(s). The console lists them.`);
+    ui.notifications.info(`Mass Effect: rebalance update applied to ${total} actor(s). The console lists them.`);
   }
+}
+
+/**
+ * Reset every world actor's Kinetic Shield, Shield HP Mod and Shield Regen Mod to the
+ * compendium's current values and text, and refill each shield. An item with a name of its own
+ * is left alone. With { tokens: true }, unlinked tokens on every scene are reset too. Hit Points
+ * are not changed: the once-per-world update above already moved NPCs' lost shield points there.
+ * GM only. Run from a macro or the console: MassEffectShields.resetShields()
+ */
+async function resetShields({ tokens = false } = {}) {
+  if (!game.user.isGM) return ui.notifications.warn('Mass Effect: only a Gamemaster can reset shields.');
+  const shields = await shieldSources();
+  const report = [];
+  const reset = async (actor, label) => {
+    if (!actor.items.some(isShieldPart)) return;
+    const lines = await refreshShieldItems(actor, shields);
+    const max = shieldMaxOf(actor);
+    if (max > 0) await actor.update({ 'system.attributes.hp.temp': max }, { [MODULE_ID]: { shieldRemoval: true } });
+    if (actor.getFlag(MODULE_ID, 'shieldDamageRound') != null) await actor.unsetFlag(MODULE_ID, 'shieldDamageRound');
+    report.push(`${label}: ${max > 0 ? `shield ${max}/${max}` : 'no shield worn'}${lines.length ? `; ${lines.join('; ')}` : ''}`);
+  };
+  for (const actor of game.actors.contents) await reset(actor, actor.name);
+  if (tokens) {
+    for (const scene of game.scenes.contents) {
+      for (const token of scene.tokens.contents) if (!token.actorLink && token.actor) await reset(token.actor, `${token.name} (${scene.name})`);
+    }
+  }
+  console.log(`ME Shields | Reset shields: ${report.length} actor(s)\n${report.join('\n')}`);
+  ui.notifications.info(`Mass Effect: reset the shields of ${report.length} actor(s). The console lists them.`);
+  return report;
 }
 
 // ── FIRST-RUN ICON CLEANUP ───────────────────────────────────────────────────
@@ -1489,7 +1949,7 @@ async function migrateActorItems() {
       const bonus   = hpMod?.getFlag(MODULE_ID, 'shieldHpBonus') ?? 0;
       const correct = baseMax + bonus;
       if (correct > 0 && actor.system.attributes.hp.temp !== correct) {
-        await actor.update({ 'system.attributes.hp.temp': correct });
+        await actor.update({ 'system.attributes.hp.temp': correct }, { [MODULE_ID]: { shieldRemoval: true } });
         note(actor, `Shield HP reset to ${correct}`);
       }
     }
@@ -1669,6 +2129,8 @@ globalThis.MassEffectShields = {
   debug:            debugShields,
   refreshTokenBars: refreshMETokenBars,
   cleanAmmoFeats,
+  /** Reset every world actor's shield items to the compendium and refill them: resetShields({ tokens: true }) for unlinked tokens too. */
+  resetShields,
   /** The actor's kinetic shield maximum (0 without a shield), as damage routing counts it. */
   shieldMax: (actor) => {
     const shield = getShieldEffect(actor);

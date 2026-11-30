@@ -616,7 +616,40 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "36a13c3f92ac123f": {
+          "names": [
+            "Predator Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "4q2FOmA2XRln8A6B": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "63b4ec90d98ccd84": {
+          "names": [
+            "Phaeston"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "cvp3fs70OcI9m7tA": {
+          "names": [
+            "Combat Knife"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "sGKWI2WCejbuuFMN": {
+          "names": [
+            "Assault Rifle",
+            "Phaeston"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

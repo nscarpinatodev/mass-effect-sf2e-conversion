@@ -3,7 +3,30 @@
   "type": "npc",
   "img": "modules/mass-effect-sf2e-conversion/assets/img/ships/Mass_Effect_Normandy_SR2.png",
   "folder": null,
-  "flags": {},
+  "flags": {
+    "mass-effect-sf2e-conversion": {
+      "itemHistory": {
+        "6f85f929c2f88abb": {
+          "names": [
+            "Mass Accelerator Broadside"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "d4593eb0a70e32b5": {
+          "names": [
+            "Stealth Systems"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "ea83726333628d77": {
+          "names": [
+            "Thanix Cannon"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
+    }
+  },
   "ownership": {
     "default": 0
   },

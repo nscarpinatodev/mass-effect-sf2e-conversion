@@ -615,7 +615,40 @@
   "folder": "menpcfoldr000005",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "22d13a565637e0cd": {
+          "names": [
+            "Mercenary Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "2e37901bfc2381f3": {
+          "names": [
+            "M-8 Avenger"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "iyh1EDzBZJBC06y8": {
+          "names": [
+            "Combat Knife"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "WSC57HK2JU5ufXiN": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "YSatUxJjklxXadhx": {
+          "names": [
+            "Assault Rifle",
+            "M-8 Avenger"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

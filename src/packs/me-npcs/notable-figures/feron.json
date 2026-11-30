@@ -776,7 +776,51 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "feronbroker00001": {
+          "names": [
+            "M-4 Shuriken"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "feronbroker00002": {
+          "names": [
+            "M-4 Shuriken"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "feronbroker00003": {
+          "names": [
+            "Assassin Armor (L)"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "feronbroker00004": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "feronbroker00005": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "feronbroker00006": {
+          "names": [
+            "Throw (NPC)"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "feronbroker00007": {
+          "names": [
+            "Broker's Agent"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        }
+      }
     }
   },
   "ownership": {

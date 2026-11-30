@@ -945,7 +945,63 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "fistchorasde0001": {
+          "names": [
+            "M-27 Scimitar"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "fistchorasde0002": {
+          "names": [
+            "M-27 Scimitar"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "fistchorasde0003": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "fistchorasde0004": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "fistchorasde0005": {
+          "names": [
+            "Mercenary Armor (M)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "fistchorasde0006": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "fistchorasde0007": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "fistchorasde0008": {
+          "names": [
+            "Turret Cover"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "fistchorasde0009": {
+          "names": [
+            "Issue Orders"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

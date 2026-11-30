@@ -922,7 +922,59 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "3KdN3S4pok7081A8": {
+          "names": [
+            "Light Machine Gun",
+            "M-76 Revenant"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "58232de38c1260ed": {
+          "names": [
+            "Predator Armor (H)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "8hfX7nXAX2j8j7c0": {
+          "names": [
+            "Suppressing Fire"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "bc6f869f3a69ce85": {
+          "names": [
+            "M-9 Tempest"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "bhVInTT750shld00": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "bhVInTT750wpn000": {
+          "names": [
+            "M-76 Revenant"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "pDfgQH8kvRmlyTo7": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "zLn3Kz8CHxMQNE1Z": {
+          "names": [
+            "M-9 Tempest",
+            "Sidearm"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

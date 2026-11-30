@@ -1116,7 +1116,81 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "balakbataria0001": {
+          "names": [
+            "M-8 Avenger"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "balakbataria0002": {
+          "names": [
+            "M-8 Avenger"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "balakbataria0003": {
+          "names": [
+            "M-6 Carnifex"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "balakbataria0004": {
+          "names": [
+            "M-6 Carnifex"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "balakbataria0005": {
+          "names": [
+            "Mercenary Armor (H)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "balakbataria0006": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "balakbataria0007": {
+          "names": [
+            "Shield HP Mod - Tier 3"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "balakbataria0008": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "balakbataria0009": {
+          "names": [
+            "Frag Grenade"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "balakbataria0010": {
+          "names": [
+            "Fanatic's Resolve"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "balakbataria0011": {
+          "names": [
+            "Dead Man's Switch"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "balakbataria0012": {
+          "names": [
+            "Issue Orders"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

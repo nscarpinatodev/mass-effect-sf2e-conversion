@@ -901,7 +901,69 @@
   "folder": "menpcfoldr000004",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "henrylawson00001": {
+          "names": [
+            "M-6 Carnifex"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "henrylawson00002": {
+          "names": [
+            "M-6 Carnifex"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "henrylawson00003": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "henrylawson00004": {
+          "names": [
+            "Shield HP Mod - Tier 4"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "henrylawson00005": {
+          "names": [
+            "Shield Regen Mod - Tier 3"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "henrylawson00006": {
+          "names": [
+            "Combat Drone (NPC)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "henrylawson00007": {
+          "names": [
+            "Overload (NPC)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "henrylawson00008": {
+          "names": [
+            "Sanctuary Security"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "henrylawson00009": {
+          "names": [
+            "Indoctrination Research"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "henrylawson00010": {
+          "names": [
+            "Issue Orders"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

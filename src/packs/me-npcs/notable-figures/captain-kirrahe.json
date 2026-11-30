@@ -5,7 +5,46 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "4e2b6f5ac4610900": {
+          "names": [
+            "M-5 Phalanx"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "9879356595c6b41c": {
+          "names": [
+            "Predator Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "kirra00000000001": {
+          "names": [
+            "STG Training"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "kirra00000000002": {
+          "names": [
+            "Hold the Line"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "kirrsh0000000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "kirrw00000000001": {
+          "names": [
+            "M-5 Phalanx",
+            "M-9 Tempest"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        }
+      }
     }
   },
   "ownership": {

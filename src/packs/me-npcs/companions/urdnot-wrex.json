@@ -5,7 +5,71 @@
   "folder": "menpcfoldr000009",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "a00baf62bb2641e0": {
+          "names": [
+            "Predator Armor (H)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "f2dfcd7e62a3c92a": {
+          "names": [
+            "N7 Crusader"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "g1h2i3j4k5bbar00": {
+          "names": [
+            "Activate Biotic Barrier (NPC)"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "wrexa00000000001": {
+          "names": [
+            "Krogan Regeneration"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "wrexa00000000002": {
+          "names": [
+            "Biotic Charge",
+            "Biotic Charge (NPC)"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "wrexhm0000000001": {
+          "names": [
+            "Shield HP Mod - Tier 3"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "wrexrm0000000001": {
+          "names": [
+            "Shield Regen Mod - Tier 2"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "wrexsh0000000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "wrexw00000000001": {
+          "names": [
+            "M-300 Claymore",
+            "N7 Crusader"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "wrexw00000000002": {
+          "names": [
+            "Headbutt"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        }
+      }
     }
   },
   "ownership": {

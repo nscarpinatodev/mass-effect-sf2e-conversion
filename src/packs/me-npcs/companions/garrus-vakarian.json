@@ -5,7 +5,64 @@
   "folder": "menpcfoldr000009",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "aea6bcc4a729df4e": {
+          "names": [
+            "Predator Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "c4841cd4c67b2489": {
+          "names": [
+            "N7 Valiant"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "g1h2i3j4k5wpn000": {
+          "names": [
+            "M-6 Carnifex"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "garrsa0000000001": {
+          "names": [
+            "Calibrations"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "garrshm000000001": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "garrsrm000000001": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "garrssh000000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "garrsw0000000001": {
+          "names": [
+            "Black Widow Sniper Rifle",
+            "N7 Valiant"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "garrsw0000000002": {
+          "names": [
+            "M-6 Carnifex"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        }
+      }
     }
   },
   "ownership": {

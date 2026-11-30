@@ -744,7 +744,63 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "matriarchben0001": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "matriarchben0002": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "matriarchben0003": {
+          "names": [
+            "Activate Biotic Barrier (NPC)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "matriarchben0004": {
+          "names": [
+            "Warp (NPC)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "matriarchben0005": {
+          "names": [
+            "Singularity (NPC)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "matriarchben0006": {
+          "names": [
+            "Stasis (NPC)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "matriarchben0007": {
+          "names": [
+            "Lift (NPC)"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "matriarchben0008": {
+          "names": [
+            "Matriarch's Command"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "matriarchben0009": {
+          "names": [
+            "Issue Orders"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

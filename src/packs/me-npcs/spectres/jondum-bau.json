@@ -911,7 +911,64 @@
   "folder": "menpcfoldr000003",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "67zwAdmuiE7EIy2r": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "6Io2HtY99gyLJK2U": {
+          "names": [
+            "Neural Shock"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "945e26703afe8e22": {
+          "names": [
+            "Colossus Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "d544a50333ca8257": {
+          "names": [
+            "Scorpion"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "jZuBASIeU1shld00": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "jZuBASIeU1shld01": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "ryYTiuRbdyRW7cZC": {
+          "names": [
+            "Omni-Blade"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "w0n8yzrEzVNE6HmB": {
+          "names": [
+            "Scorpion",
+            "Scorpion Pistol"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "XvluzIyD7COm10To": {
+          "names": [
+            "Tactical Cloak"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

@@ -737,7 +737,45 @@
   "folder": "menpcfoldr000008",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "04ecc0b7ffe8ba9e": {
+          "names": [
+            "M-8 Avenger"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "2eade1f4ce531b7b": {
+          "names": [
+            "Liberator Armor (M)"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "MENPC00000shld00": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "NPCMelee0000001A": {
+          "names": [
+            "Omni-Blade"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "NPCRanged000001A": {
+          "names": [
+            "M-8 Avenger"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "NPCShield000001A": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        }
+      }
     }
   },
   "ownership": {

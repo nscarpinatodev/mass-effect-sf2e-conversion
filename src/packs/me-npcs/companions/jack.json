@@ -5,7 +5,66 @@
   "folder": "menpcfoldr000009",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "ec865863b3ed248d": {
+          "names": [
+            "N7 Crusader"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "fe811f0fff1cbf01": {
+          "names": [
+            "Predator Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "jacka00000000001": {
+          "names": [
+            "Biotic Superiority"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "jacka00000000002": {
+          "names": [
+            "Pull",
+            "Pull (NPC)"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "jacka00000000003": {
+          "names": [
+            "Shockwave",
+            "Shockwave (NPC)"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "jacka00000000004": {
+          "names": [
+            "Biotic Explosion"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "jackhm0000000001": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "jacksh0000000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "jackw00000000001": {
+          "names": [
+            "M-22 Eviscerator",
+            "N7 Crusader"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        }
+      }
     }
   },
   "ownership": {

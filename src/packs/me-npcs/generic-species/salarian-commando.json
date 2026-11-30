@@ -752,7 +752,52 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "400a168f5cc18638": {
+          "names": [
+            "Predator Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "7446f1465fa19410": {
+          "names": [
+            "M-9 Tempest"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "8nqi16ERRUgXhTlY": {
+          "names": [
+            "Incinerate"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "EWCdi6IbdmSb3T3K": {
+          "names": [
+            "M-9 Tempest",
+            "Machine Pistol"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "G2QRPBMUNXJjcEfp": {
+          "names": [
+            "Omni-Blade"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "mbjeFHEjD0VlFc54": {
+          "names": [
+            "Tactical Cloak"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "xvfTspkWukxvsHWP": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

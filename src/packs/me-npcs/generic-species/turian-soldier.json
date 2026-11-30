@@ -651,7 +651,40 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "1556ddc93b1616c0": {
+          "names": [
+            "Mercenary Armor (H)"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "3d2a1cf645058f03": {
+          "names": [
+            "M-15 Vindicator"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCMelee0000001A": {
+          "names": [
+            "Combat Knife"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCRanged000001A": {
+          "names": [
+            "Assault Rifle",
+            "M-15 Vindicator"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCShield000001A": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

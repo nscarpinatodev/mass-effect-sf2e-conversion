@@ -759,7 +759,52 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "b2174d7eaa050efd": {
+          "names": [
+            "Assassin Armor (L)"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "f0a477ffae1db2cd": {
+          "names": [
+            "M-92 Mantis"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "MENPC00000shld00": {
+          "names": [
+            "Shield HP Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "NPCAction000001A": {
+          "names": [
+            "Vanish"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCMelee0000001A": {
+          "names": [
+            "Venomous Touch"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCRanged000001A": {
+          "names": [
+            "M-92 Mantis",
+            "Sniper Rifle"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCShield000001A": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

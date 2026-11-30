@@ -424,7 +424,33 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "NPCAction000001A": {
+          "names": [
+            "Acid Spew"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCAction000002A": {
+          "names": [
+            "Burrow Surge"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCMelee0000001A": {
+          "names": [
+            "Bite"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "NPCMelee0000002A": {
+          "names": [
+            "Tentacle Lash"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

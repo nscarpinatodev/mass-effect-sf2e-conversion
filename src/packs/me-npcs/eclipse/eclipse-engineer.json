@@ -688,7 +688,46 @@
   "folder": "menpcfoldr000006",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "7QeGDVKzuuxwylgk": {
+          "names": [
+            "Overload"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "9f4053bcc717690c": {
+          "names": [
+            "Duelist Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "Byh0FIIeHNwrCXTW": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "ecb905b51627ef02": {
+          "names": [
+            "M-9 Tempest"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "Eqp5QAf9tVBnLtj8": {
+          "names": [
+            "Deploy Combat Drone"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "oRKyS0VNu00p5MTH": {
+          "names": [
+            "M-9 Tempest",
+            "Sidearm"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

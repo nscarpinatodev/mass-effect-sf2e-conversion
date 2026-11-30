@@ -907,7 +907,64 @@
   "folder": "menpcfoldr000005",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "0bcb76bed152eaae": {
+          "names": [
+            "M-96 Mattock"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "9e2cb30683966d3a": {
+          "names": [
+            "Mercenary Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "BWlZzaDxYYA34C8e": {
+          "names": [
+            "Gunship Strafe"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "CEKDJ8LCPGshld00": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "CEKDJ8LCPGshld01": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "HaA8DQY4iXwVuEkd": {
+          "names": [
+            "Vibro-Blade"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "hcZ2naOYwgjUEoWf": {
+          "names": [
+            "Custom Assault Rifle",
+            "M-96 Mattock"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "HGrV2thGzEp1kYxY": {
+          "names": [
+            "Slaver's Cruelty"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "RtmjHQcYLkGDEcUE": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

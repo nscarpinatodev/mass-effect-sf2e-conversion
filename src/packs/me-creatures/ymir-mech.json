@@ -5,7 +5,21 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "ym1rmecha0000001": {
+          "names": [
+            "Rocket Salvo"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "ym1rmechw0000001": {
+          "names": [
+            "Minigun"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        }
+      }
     }
   },
   "ownership": {

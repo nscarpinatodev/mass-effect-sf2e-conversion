@@ -1077,7 +1077,75 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "primarchvict0001": {
+          "names": [
+            "Phaeston"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "primarchvict0002": {
+          "names": [
+            "Phaeston"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "primarchvict0003": {
+          "names": [
+            "M-6 Carnifex"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "primarchvict0004": {
+          "names": [
+            "M-6 Carnifex"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "primarchvict0005": {
+          "names": [
+            "Guardian Armor (H)"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "primarchvict0006": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "primarchvict0007": {
+          "names": [
+            "Shield HP Mod - Tier 4"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "primarchvict0008": {
+          "names": [
+            "Shield Regen Mod - Tier 2"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "primarchvict0009": {
+          "names": [
+            "Unconventional Tactics"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "primarchvict0010": {
+          "names": [
+            "Inspire the Hierarchy"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "primarchvict0011": {
+          "names": [
+            "Issue Orders"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        }
+      }
     }
   },
   "ownership": {

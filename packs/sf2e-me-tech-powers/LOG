@@ -1,5 +1,5 @@
-2026/11/26-22:41:06.361 af30 Delete type=3 #1
-2026/11/26-22:41:06.364 a4f0 Level-0 table #5: started
-2026/11/26-22:41:06.369 a4f0 Level-0 table #5: 36885 bytes OK
-2026/11/26-22:41:06.374 a4f0 Delete type=0 #3
-2026/11/26-22:41:06.374 a4f0 Manual compaction at level-0 from '!folders!metechnpcfolder0' @ 72057594037927935 : 1 .. '!items!npctechtecharmor' @ 0 : 0; will stop at (end)
+2026/11/30-01:09:27.782 4678 Delete type=3 #1
+2026/11/30-01:09:27.784 27f8 Level-0 table #5: started
+2026/11/30-01:09:27.788 27f8 Level-0 table #5: 36885 bytes OK
+2026/11/30-01:09:27.790 27f8 Delete type=0 #3
+2026/11/30-01:09:27.790 27f8 Manual compaction at level-0 from '!folders!metechnpcfolder0' @ 72057594037927935 : 1 .. '!items!npctechtecharmor' @ 0 : 0; will stop at (end)

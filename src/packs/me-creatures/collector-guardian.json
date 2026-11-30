@@ -5,7 +5,47 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "00667b7596e15387": {
+          "names": [
+            "Shield Regen Mod - Tier 3",
+            "Shield Regen Mod — Tier 3"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "034bfc8d06cb7de0": {
+          "names": [
+            "Shield HP Mod - Tier 3",
+            "Shield HP Mod — Tier 3"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "068142ddb1670ea6": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "1e96936e3d897625": {
+          "names": [
+            "Collector Assault Rifle"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "3bac2b8336wpn000": {
+          "names": [
+            "Collector Assault Rifle"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "831557778d3581d8": {
+          "names": [
+            "Kinetic Barrier"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

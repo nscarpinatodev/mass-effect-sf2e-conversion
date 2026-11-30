@@ -5,7 +5,33 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "3a83257ff8c61db9": {
+          "names": [
+            "Reaper Armor"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "77f8b6f3b5430a3c": {
+          "names": [
+            "Slam"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "a0c87d6b0bad89ec": {
+          "names": [
+            "Berserker Charge"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "f1ec4536ffee4dbd": {
+          "names": [
+            "Heavy Combat Frame"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        }
+      }
     }
   },
   "ownership": {

@@ -5,7 +5,53 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "57cecc7262d26a75": {
+          "names": [
+            "Shield Regen Mod - Tier 3",
+            "Shield Regen Mod — Tier 3"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "a07a0eeab4574324": {
+          "names": [
+            "Shield HP Mod - Tier 3",
+            "Shield HP Mod — Tier 3"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "bc43204008793759": {
+          "names": [
+            "Heavy Weapon"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "d1bf92b8f9e6f964": {
+          "names": [
+            "Geth Armor Plating"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "dc47d9b70dda25ee": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "e611bd01521600b1": {
+          "names": [
+            "Heavy Combat Frame"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "ebb3ba79ad6d5749": {
+          "names": [
+            "Kinetic Barrier"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

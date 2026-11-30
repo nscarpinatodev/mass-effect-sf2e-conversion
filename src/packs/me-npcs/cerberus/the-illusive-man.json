@@ -5,7 +5,46 @@
   "folder": "menpcfoldr000004",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "0bdcfa81ff1dc64a": {
+          "names": [
+            "Phoenix Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "1llus1v3m4nm0001": {
+          "names": [
+            "Shield HP Mod - Tier 3"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "1llus1v3m4nr0001": {
+          "names": [
+            "Shield Regen Mod - Tier 2",
+            "Shield Regen Mod - Tier 3"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "1llus1v3m4ns0001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "1llus1v3m4nw0001": {
+          "names": [
+            "Reaper Touch"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "f1stillusiveman0": {
+          "names": [
+            "Fist"
+          ],
+          "since": "2026-07-01T03:29:52.000Z"
+        }
+      }
     }
   },
   "ownership": {

@@ -708,7 +708,51 @@
   "folder": "menpcfoldr000007",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "2a99c5f0e07e94f4": {
+          "names": [
+            "M-23 Eviscerator"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "AUY2wksoxKYf8clO": {
+          "names": [
+            "Krogan Charge"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "c828a6a79eb5a8d9": {
+          "names": [
+            "Gladiator Armor (H)"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "ibrjEdRpkj7Lm9zL": {
+          "names": [
+            "Krogan Headbutt"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "Jo0E8vBIvWYWY8wl": {
+          "names": [
+            "M-23 Eviscerator"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "mby8epgd9aBq5P2b": {
+          "names": [
+            "Redundant Physiology"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        },
+        "S8UWa5T6dT461wZc": {
+          "names": [
+            "Blood Rage"
+          ],
+          "since": "2026-10-21T16:22:30.000Z"
+        }
+      }
     }
   },
   "ownership": {

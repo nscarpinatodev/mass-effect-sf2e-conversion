@@ -810,7 +810,53 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "53uO0DzOuGwpn000": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "70537b2a5775e227": {
+          "names": [
+            "Predator Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "bf8435a846d2b010": {
+          "names": [
+            "M-97 Viper"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "knTaC8JKD3RfSMPx": {
+          "names": [
+            "M-3 Predator",
+            "Sidearm"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "njd2MQreen3VUGmy": {
+          "names": [
+            "M-97 Viper",
+            "Sniper Rifle"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "OKdyIYx05fESCloW": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "Q7zztHjxMRwCgjZZ": {
+          "names": [
+            "Take Aim"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

@@ -5,7 +5,69 @@
   "folder": "menpcfoldr000004",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "d138aca596a70715": {
+          "names": [
+            "Phoenix Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "e1f2a3b4c5wpn000": {
+          "names": [
+            "M-25 Hornet"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "mys3cl0000000001": {
+          "names": [
+            "Phantom Cloak"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "mys3hm0000000001": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "mys3mb0000000001": {
+          "names": [
+            "Monofilament Blade"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "mys3ni0000000001": {
+          "names": [
+            "Neural Interface"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "mys3rm0000000001": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "mys3sa0000000001": {
+          "names": [
+            "Sneak Attack"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "mys3sh0000000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        },
+        "mys3smg000000001": {
+          "names": [
+            "M-25 Hornet"
+          ],
+          "since": "2026-06-02T07:18:15.000Z"
+        }
+      }
     }
   },
   "ownership": {

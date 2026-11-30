@@ -5,7 +5,33 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "meEngDroneAuraOG": {
+          "names": [
+            "Harassing Presence"
+          ],
+          "since": "2026-11-19T15:44:36.000Z"
+        },
+        "meEngDroneExplod": {
+          "names": [
+            "Overload Core"
+          ],
+          "since": "2026-11-19T15:44:36.000Z"
+        },
+        "meEngDroneOrders": {
+          "names": [
+            "Engineer's Drone"
+          ],
+          "since": "2026-11-19T15:44:36.000Z"
+        },
+        "meEngDroneStrike": {
+          "names": [
+            "Shock"
+          ],
+          "since": "2026-11-19T15:44:36.000Z"
+        }
+      }
     }
   },
   "ownership": {

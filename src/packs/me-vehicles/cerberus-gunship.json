@@ -5,7 +5,47 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "56607f17171dd81c": {
+          "names": [
+            "Mass Accelerator Cannon"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "a195b7885db5e55f": {
+          "names": [
+            "Shield Regen Mod - Tier 4",
+            "Shield Regen Mod — Tier 4"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "c2e028ce976ad2a1": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "d0a43f5a6e7bea1b": {
+          "names": [
+            "Rocket Barrage"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "f31685717b4680db": {
+          "names": [
+            "Shield HP Mod - Tier 4",
+            "Shield HP Mod — Tier 4"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "f4fb0c82d18d08f1": {
+          "names": [
+            "Kinetic Barrier"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

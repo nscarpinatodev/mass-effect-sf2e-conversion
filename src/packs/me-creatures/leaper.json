@@ -5,7 +5,21 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "070063e57a20ecad": {
+          "names": [
+            "Claw Slash"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "eadba012c73df2be": {
+          "names": [
+            "Pounce"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

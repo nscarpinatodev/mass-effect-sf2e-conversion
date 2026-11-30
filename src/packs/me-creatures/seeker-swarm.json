@@ -5,7 +5,21 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "5dbb22fb403e6326": {
+          "names": [
+            "Paralytic Sting"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "719e0fd8ec902f3b": {
+          "names": [
+            "Envelop"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

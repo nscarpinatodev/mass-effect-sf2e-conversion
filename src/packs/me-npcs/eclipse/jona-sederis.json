@@ -910,7 +910,64 @@
   "folder": "menpcfoldr000006",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "1896fe444fff83be": {
+          "names": [
+            "M-5 Phalanx"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "2jCRw9pzTwshld00": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "2jCRw9pzTwshld01": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "7cc946fc245475b1": {
+          "names": [
+            "Duelist Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "GB2FRuT0ouxZihMe": {
+          "names": [
+            "Execute"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "imA9Vuduo1G1lDaO": {
+          "names": [
+            "Biotic Lash"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "PZpYNzhXeSsdt3UR": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "RRBzIKymxqbGGmPX": {
+          "names": [
+            "M-5 Phalanx",
+            "Prototype SMG"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "ZAfWYMz0hFIUhNJ2": {
+          "names": [
+            "Biotic Detonation"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

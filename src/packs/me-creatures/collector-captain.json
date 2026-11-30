@@ -5,7 +5,59 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "18b0ab87aa02d5e6": {
+          "names": [
+            "Shield HP Mod - Tier 3",
+            "Shield HP Mod — Tier 3"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "29117ca58e105e5d": {
+          "names": [
+            "Shield Regen Mod - Tier 3",
+            "Shield Regen Mod — Tier 3"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "9fd61b540d682f4a": {
+          "names": [
+            "Heavy Combat Frame"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "a42a318a4a2dbe5b": {
+          "names": [
+            "Collector Assault Rifle"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "a6e109db3cwpn000": {
+          "names": [
+            "Collector Assault Rifle"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "a9dc39761e2bab22": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "e658d99a7af94485": {
+          "names": [
+            "Kinetic Barrier"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "f3b3ca52610fbde6": {
+          "names": [
+            "Collector Armor Plating"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

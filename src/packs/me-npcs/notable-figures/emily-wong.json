@@ -432,7 +432,27 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "emilywong0000001": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "emilywong0000002": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        },
+        "emilywong0000003": {
+          "names": [
+            "Investigative Reporter"
+          ],
+          "since": "2026-10-21T16:39:47.000Z"
+        }
+      }
     }
   },
   "ownership": {

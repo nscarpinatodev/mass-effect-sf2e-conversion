@@ -5,7 +5,61 @@
   "folder": "menpcfoldr000004",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "5ea70b774a801680": {
+          "names": [
+            "Phoenix Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "6dd776c23d4caa04": {
+          "names": [
+            "N7 Hurricane"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "m1r4nd4l4wsa0001": {
+          "names": [
+            "Warp",
+            "Warp (NPC)"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "m1r4nd4l4wsa0002": {
+          "names": [
+            "Throw",
+            "Throw (NPC)"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "m1r4nd4l4wsm0001": {
+          "names": [
+            "Shield HP Mod - Tier 3"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "m1r4nd4l4wsr0001": {
+          "names": [
+            "Shield Regen Mod - Tier 2",
+            "Shield Regen Mod - Tier 3"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "m1r4nd4l4wss0001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "m1r4nd4l4wsw0001": {
+          "names": [
+            "N7 Hurricane",
+            "Submachine Gun"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        }
+      }
     }
   },
   "ownership": {

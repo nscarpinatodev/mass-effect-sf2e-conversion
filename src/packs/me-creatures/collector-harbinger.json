@@ -5,7 +5,33 @@
   "folder": null,
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "3f3f4f93fec52d01": {
+          "names": [
+            "Biotic Detonation"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "4cfdebb4ac4693eb": {
+          "names": [
+            "Assume Direct Control"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "da1200d50c167fe0": {
+          "names": [
+            "Biotic Barrier"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "f0239482549d41b1": {
+          "names": [
+            "Biotic Blast"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
     }
   },
   "ownership": {

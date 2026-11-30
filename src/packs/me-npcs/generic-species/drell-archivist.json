@@ -273,7 +273,15 @@
   "folder": "menpcfoldr000011",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "f1stdrellarchivi": {
+          "names": [
+            "Fist"
+          ],
+          "since": "2026-07-01T03:29:52.000Z"
+        }
+      }
     }
   },
   "ownership": {

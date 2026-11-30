@@ -746,7 +746,63 @@
   "folder": "menpcfoldr000010",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "shadowbroker0001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "shadowbroker0002": {
+          "names": [
+            "Shield HP Mod - Tier 4"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "shadowbroker0003": {
+          "names": [
+            "Shield Regen Mod - Tier 4"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "shadowbroker0004": {
+          "names": [
+            "Fist"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "shadowbroker0005": {
+          "names": [
+            "Electrical Bolt"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "shadowbroker0006": {
+          "names": [
+            "Shield Projector"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "shadowbroker0007": {
+          "names": [
+            "Lightning Surge"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "shadowbroker0008": {
+          "names": [
+            "Overpowering Charge"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        },
+        "shadowbroker0009": {
+          "names": [
+            "A Thousand Eyes"
+          ],
+          "since": "2026-10-21T16:36:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

@@ -1050,7 +1050,81 @@
   "folder": "menpcfoldr000009",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "javik00000000001": {
+          "names": [
+            "Collector Assault Rifle"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "javik00000000002": {
+          "names": [
+            "Collector Assault Rifle"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "javik00000000003": {
+          "names": [
+            "Predator Armor (H)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "javik00000000004": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "javik00000000005": {
+          "names": [
+            "Shield HP Mod - Tier 3"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "javik00000000006": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "javik00000000007": {
+          "names": [
+            "Dark Channel (NPC)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "javik00000000008": {
+          "names": [
+            "Pull (NPC)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "javik00000000009": {
+          "names": [
+            "Slam (NPC)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "javik00000000010": {
+          "names": [
+            "Lift Grenade (NPC)"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "javik00000000011": {
+          "names": [
+            "Echoes of the Past"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        },
+        "javik00000000012": {
+          "names": [
+            "Last of the Protheans"
+          ],
+          "since": "2026-10-21T16:32:28.000Z"
+        }
+      }
     }
   },
   "ownership": {

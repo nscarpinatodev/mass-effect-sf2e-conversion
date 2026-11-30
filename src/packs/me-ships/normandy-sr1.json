@@ -3,7 +3,24 @@
   "type": "npc",
   "img": "modules/mass-effect-sf2e-conversion/assets/img/ships/Normandy_Render.png",
   "folder": null,
-  "flags": {},
+  "flags": {
+    "mass-effect-sf2e-conversion": {
+      "itemHistory": {
+        "3df6042a93df4492": {
+          "names": [
+            "Stealth Systems"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "ea55b633b9395669": {
+          "names": [
+            "Mass Accelerator Broadside"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        }
+      }
+    }
+  },
   "ownership": {
     "default": 0
   },

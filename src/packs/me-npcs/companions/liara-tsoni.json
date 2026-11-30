@@ -5,7 +5,67 @@
   "folder": "menpcfoldr000009",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "1c8f2ced498c8e33": {
+          "names": [
+            "Predator Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "dd972390f37ca412": {
+          "names": [
+            "N7 Hurricane"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "liaraa0000000001": {
+          "names": [
+            "Warp",
+            "Warp (NPC)"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "liaraa0000000002": {
+          "names": [
+            "Singularity",
+            "Singularity (NPC)"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "liaraa0000000003": {
+          "names": [
+            "Stasis",
+            "Stasis (NPC)"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "liaraarm00000001": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "liarahm000000001": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "liaraph000000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "liaraw0000000001": {
+          "names": [
+            "M-5 Phalanx",
+            "N7 Hurricane"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        }
+      }
     }
   },
   "ownership": {

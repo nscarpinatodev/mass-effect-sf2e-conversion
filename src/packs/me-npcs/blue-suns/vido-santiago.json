@@ -844,7 +844,58 @@
   "folder": "menpcfoldr000005",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "2ef5164c67cce829": {
+          "names": [
+            "Mercenary Armor (M)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "373uHfIZLHshld00": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "373uHfIZLHshld01": {
+          "names": [
+            "Shield Regen Mod - Tier 1"
+          ],
+          "since": "2026-10-08T08:46:30.000Z"
+        },
+        "a568f4ab6a5e3f3f": {
+          "names": [
+            "M-5 Phalanx"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "Cp28QZUOugjBta0m": {
+          "names": [
+            "Custom Pistol",
+            "M-5 Phalanx"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "kWgSy7xn6vlmOfwd": {
+          "names": [
+            "Expendable Assets"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "MMohtAFEejJSMzuP": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "njxrYQhaoqUlAqCT": {
+          "names": [
+            "Coordinate Mercenaries"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

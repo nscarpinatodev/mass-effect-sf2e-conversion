@@ -5,7 +5,59 @@
   "folder": "menpcfoldr000004",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "07e8dca4590215b6": {
+          "names": [
+            "M-9 Tempest"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "1898c41bbdb46970": {
+          "names": [
+            "Shield HP Mod - Tier 1",
+            "Shield HP Mod — Tier 2"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "2f65b9328c6fcaf9": {
+          "names": [
+            "Shield Regen Mod — Tier 2"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "356d789ce4ca06de": {
+          "names": [
+            "Kinetic Barrier"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "4b1fedac97209131": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-06T23:50:46.000Z"
+        },
+        "5d180aa5a1981e20": {
+          "names": [
+            "M-9 Tempest",
+            "Submachine Gun"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "9807fddb5ba25858": {
+          "names": [
+            "Deploy Turret"
+          ],
+          "since": "2026-05-04T01:32:06.000Z"
+        },
+        "e34a7c0035f759b7": {
+          "names": [
+            "Phoenix Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        }
+      }
     }
   },
   "ownership": {

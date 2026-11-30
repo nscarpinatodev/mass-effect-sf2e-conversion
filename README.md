@@ -17,7 +17,15 @@ It also needs the free [Scorpious187's Lib](https://github.com/nscarpinatodev/sc
 
 **Coming from 2.x on Starfinder 2e.** Foundry will not offer you 3.x by itself, for the same reason. Install it once from the manifest URL under Installation below: Foundry replaces the copy you have, and later 3.x updates arrive as usual.
 
-**Updating a world from 2.x.** The first time a Gamemaster opens the world, the module brings existing player characters up to date (halved kinetic shields, the changed class features, Unity, Warp) and replaces item icons that pointed at files that do not exist. It lists what it changed. NPCs already in the world keep their old numbers: re-import them from the compendium. Biotic cooldowns now come from a bio-amp, so give each biotic character one.
+**Updating a world from 2.x.** The first time a Gamemaster opens the world, the module brings it up to date and lists what it changed:
+- **Player characters:** halved kinetic shields, the changed class features, Unity and Warp.
+- **NPCs from this module's compendium** are made to match their compendium entry: the stat block and the items. Each keeps its name, any damage it had taken, and your own portrait or token art. Items you added or renamed stay, items you deleted aren't brought back, and module items you added (a shield, a weapon) are brought to their current version. NPC tokens already on scenes are adjusted to match.
+- **Other NPCs** with the module's shield items get the new shield values, and the points the shield lost go into Hit Points.
+- **Icons:** item icons that pointed at files that do not exist are replaced.
+
+Biotic cooldowns now come from a bio-amp, so give each biotic character one.
+
+To refill every actor's kinetic shield and give its shield items the compendium's current values at any time, run `MassEffectShields.resetShields()` as a Gamemaster (in a script macro or the F12 console); `MassEffectShields.resetShields({ tokens: true })` does unlinked tokens on scenes too.
 
 ---
 

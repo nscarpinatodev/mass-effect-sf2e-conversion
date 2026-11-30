@@ -5,7 +5,70 @@
   "folder": "menpcfoldr000009",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "4615148b6e2a478e": {
+          "names": [
+            "Predator Armor (L)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "9d3213dc8cfdc6c2": {
+          "names": [
+            "N7 Valiant"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "g1h2i3j4k5wpn000": {
+          "names": [
+            "Geth Pulse Rifle"
+          ],
+          "since": "2026-10-21T16:14:50.000Z"
+        },
+        "legina0000000001": {
+          "names": [
+            "Geth Network"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "legina0000000002": {
+          "names": [
+            "AI Hacking"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "legina0000000003": {
+          "names": [
+            "Self-Repair"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "leginhm000000001": {
+          "names": [
+            "Shield HP Mod - Tier 2"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "leginsh000000001": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "leginw0000000001": {
+          "names": [
+            "M-98 Widow",
+            "N7 Valiant"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        },
+        "leginw0000000002": {
+          "names": [
+            "Geth Pulse Rifle"
+          ],
+          "since": "2026-05-22T00:33:25.000Z"
+        }
+      }
     }
   },
   "ownership": {

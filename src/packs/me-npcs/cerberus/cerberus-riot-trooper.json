@@ -694,7 +694,46 @@
   "folder": "menpcfoldr000004",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "604f11ad4d4052e9": {
+          "names": [
+            "M-9 Tempest"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "c6bbc7fdb0e73b4d": {
+          "names": [
+            "Phoenix Armor (H)"
+          ],
+          "since": "2026-09-18T17:47:39.000Z"
+        },
+        "igufW3MG2O6V2Gn4": {
+          "names": [
+            "Kinetic Shield"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "L4WIwx7p7XBV0WkO": {
+          "names": [
+            "Stun Baton"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "LQUvnEVGYEfpmRol": {
+          "names": [
+            "Shield Bash"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        },
+        "vDjeg6DfX2HZRs6A": {
+          "names": [
+            "M-9 Tempest",
+            "Sidearm"
+          ],
+          "since": "2026-07-13T01:25:51.000Z"
+        }
+      }
     }
   },
   "ownership": {

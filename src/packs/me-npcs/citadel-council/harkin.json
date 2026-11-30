@@ -593,7 +593,45 @@
   "folder": "menpcfoldr000002",
   "flags": {
     "mass-effect-sf2e-conversion": {
-      "enemyRule": 1
+      "enemyRule": 1,
+      "itemHistory": {
+        "harkin0000000001": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-09T02:46:37.000Z"
+        },
+        "harkin0000000002": {
+          "names": [
+            "Fist"
+          ],
+          "since": "2026-10-09T02:46:37.000Z"
+        },
+        "harkin0000000003": {
+          "names": [
+            "Old Badge"
+          ],
+          "since": "2026-10-09T02:46:37.000Z"
+        },
+        "harkin0000000004": {
+          "names": [
+            "Liquid Courage"
+          ],
+          "since": "2026-10-09T02:46:37.000Z"
+        },
+        "harkin0000000005": {
+          "names": [
+            "Name Your Price"
+          ],
+          "since": "2026-10-09T02:46:37.000Z"
+        },
+        "harkin0000000006": {
+          "names": [
+            "M-3 Predator"
+          ],
+          "since": "2026-10-09T02:46:37.000Z"
+        }
+      }
     }
   },
   "ownership": {
