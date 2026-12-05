@@ -286,6 +286,13 @@ Hooks.once('ready', async () => {
     `;
     document.head.appendChild(style);
 
+    // Label: the system's own name for the denomination, which it localizes into the wallet's
+    // hover text and the add/remove currency dialog. Display only: actors and items store the
+    // key "upb", and prices are parsed from PF2E.CurrencyAbbreviations, which is left alone.
+    for (const table of [game.i18n.translations, game.i18n._fallback]) {
+      if (table?.PF2E?.Currency?.upb) table.PF2E.Currency.upb = 'Omni-Gel';
+    }
+
     // Text walker: replace "UPB" / "UPBs" text nodes with "Omni-Gel"
     function patchUPBText(root) {
       const el = root instanceof HTMLElement ? root : root[0];
@@ -297,10 +304,11 @@ Hooks.once('ready', async () => {
         if (/\bUPBs?\b/.test(node.textContent))
           node.textContent = node.textContent.replace(/\bUPBs\b/g, 'Omni-Gel').replace(/\bUPB\b/g, 'Omni-Gel');
       }
-      el.querySelectorAll('[title*="UPB"],[placeholder*="UPB"],[aria-label*="UPB"]').forEach(node => {
+      el.querySelectorAll('[title*="UPB"],[placeholder*="UPB"],[aria-label*="UPB"],[data-tooltip*="UPB"]').forEach(node => {
         if (node.title)      node.title      = node.title.replace(/\bUPBs?\b/g, 'Omni-Gel');
         if (node.placeholder) node.placeholder = node.placeholder.replace(/\bUPBs?\b/g, 'Omni-Gel');
         if (node.ariaLabel)  node.ariaLabel  = node.ariaLabel.replace(/\bUPBs?\b/g, 'Omni-Gel');
+        if (node.dataset.tooltip) node.dataset.tooltip = node.dataset.tooltip.replace(/\bUPBs?\b/g, 'Omni-Gel');
       });
     }
 

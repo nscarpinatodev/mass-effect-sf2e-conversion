@@ -1,15 +1,15 @@
-2026/12/01-01:31:01.454 2d64 Recovering log #18
-2026/12/01-01:31:01.461 2d64 Delete type=0 #18
-2026/12/01-01:31:01.461 2d64 Delete type=3 #16
-2026/12/01-01:31:01.463 a160 Level-0 table #24: started
-2026/12/01-01:31:01.466 a160 Level-0 table #24: 7996 bytes OK
-2026/12/01-01:31:01.467 a160 Delete type=0 #22
-2026/12/01-01:31:01.467 a160 Manual compaction at level-0 from '!items!meAmmoAPierceEff' @ 72057594037927935 : 1 .. '!items!meAmmoWarpFeat00' @ 0 : 0; will stop at (end)
-2026/12/01-01:31:01.467 a160 Manual compaction at level-1 from '!items!meAmmoAPierceEff' @ 72057594037927935 : 1 .. '!items!meAmmoWarpFeat00' @ 0 : 0; will stop at '!items!meAmmoWarpFeat00' @ 70 : 1
-2026/12/01-01:31:01.467 a160 Compacting 1@1 + 1@2 files
-2026/12/01-01:31:01.471 a160 Generated table #25@1: 14 keys, 7996 bytes
-2026/12/01-01:31:01.471 a160 Compacted 1@1 + 1@2 files => 7996 bytes
-2026/12/01-01:31:01.472 a160 compacted to: files[ 0 0 1 0 0 0 0 ]
-2026/12/01-01:31:01.472 a160 Delete type=2 #20
-2026/12/01-01:31:01.473 a160 Delete type=2 #24
-2026/12/01-01:31:01.473 a160 Manual compaction at level-1 from '!items!meAmmoWarpFeat00' @ 70 : 1 .. '!items!meAmmoWarpFeat00' @ 0 : 0; will stop at (end)
+2026/12/04-22:17:21.684 6d34 Recovering log #23
+2026/12/04-22:17:21.689 6d34 Delete type=0 #23
+2026/12/04-22:17:21.689 6d34 Delete type=3 #21
+2026/12/04-22:17:21.692 b7f4 Level-0 table #29: started
+2026/12/04-22:17:21.695 b7f4 Level-0 table #29: 7997 bytes OK
+2026/12/04-22:17:21.697 b7f4 Delete type=0 #27
+2026/12/04-22:17:21.697 b7f4 Manual compaction at level-0 from '!items!meAmmoAPierceEff' @ 72057594037927935 : 1 .. '!items!meAmmoWarpFeat00' @ 0 : 0; will stop at (end)
+2026/12/04-22:17:21.697 b7f4 Manual compaction at level-1 from '!items!meAmmoAPierceEff' @ 72057594037927935 : 1 .. '!items!meAmmoWarpFeat00' @ 0 : 0; will stop at '!items!meAmmoWarpFeat00' @ 84 : 1
+2026/12/04-22:17:21.697 b7f4 Compacting 1@1 + 1@2 files
+2026/12/04-22:17:21.700 b7f4 Generated table #30@1: 14 keys, 7997 bytes
+2026/12/04-22:17:21.700 b7f4 Compacted 1@1 + 1@2 files => 7997 bytes
+2026/12/04-22:17:21.701 b7f4 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/04-22:17:21.702 b7f4 Delete type=2 #25
+2026/12/04-22:17:21.702 b7f4 Delete type=2 #29
+2026/12/04-22:17:21.702 b7f4 Manual compaction at level-1 from '!items!meAmmoWarpFeat00' @ 84 : 1 .. '!items!meAmmoWarpFeat00' @ 0 : 0; will stop at (end)

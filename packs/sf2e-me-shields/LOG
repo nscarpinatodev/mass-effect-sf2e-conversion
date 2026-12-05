@@ -1,15 +1,15 @@
-2026/12/01-01:31:01.429 87ec Recovering log #18
-2026/12/01-01:31:01.434 87ec Delete type=0 #18
-2026/12/01-01:31:01.434 87ec Delete type=3 #16
-2026/12/01-01:31:01.436 a160 Level-0 table #24: started
-2026/12/01-01:31:01.440 a160 Level-0 table #24: 7389 bytes OK
-2026/12/01-01:31:01.441 a160 Delete type=0 #22
-2026/12/01-01:31:01.442 a160 Manual compaction at level-0 from '!items!meActivateBbarFt' @ 72057594037927935 : 1 .. '!items!meTitanCombatFrm' @ 0 : 0; will stop at (end)
-2026/12/01-01:31:01.442 a160 Manual compaction at level-1 from '!items!meActivateBbarFt' @ 72057594037927935 : 1 .. '!items!meTitanCombatFrm' @ 0 : 0; will stop at '!items!meTitanCombatFrm' @ 70 : 1
-2026/12/01-01:31:01.442 a160 Compacting 1@1 + 1@2 files
-2026/12/01-01:31:01.445 a160 Generated table #25@1: 16 keys, 7389 bytes
-2026/12/01-01:31:01.445 a160 Compacted 1@1 + 1@2 files => 7389 bytes
-2026/12/01-01:31:01.447 a160 compacted to: files[ 0 0 1 0 0 0 0 ]
-2026/12/01-01:31:01.447 a160 Delete type=2 #20
-2026/12/01-01:31:01.447 a160 Delete type=2 #24
-2026/12/01-01:31:01.447 a160 Manual compaction at level-1 from '!items!meTitanCombatFrm' @ 70 : 1 .. '!items!meTitanCombatFrm' @ 0 : 0; will stop at (end)
+2026/12/04-22:17:21.658 c0ac Recovering log #23
+2026/12/04-22:17:21.664 c0ac Delete type=0 #23
+2026/12/04-22:17:21.664 c0ac Delete type=3 #21
+2026/12/04-22:17:21.667 b7f4 Level-0 table #29: started
+2026/12/04-22:17:21.669 b7f4 Level-0 table #29: 7388 bytes OK
+2026/12/04-22:17:21.672 b7f4 Delete type=0 #27
+2026/12/04-22:17:21.672 b7f4 Manual compaction at level-0 from '!items!meActivateBbarFt' @ 72057594037927935 : 1 .. '!items!meTitanCombatFrm' @ 0 : 0; will stop at (end)
+2026/12/04-22:17:21.672 b7f4 Manual compaction at level-1 from '!items!meActivateBbarFt' @ 72057594037927935 : 1 .. '!items!meTitanCombatFrm' @ 0 : 0; will stop at '!items!meTitanCombatFrm' @ 86 : 1
+2026/12/04-22:17:21.672 b7f4 Compacting 1@1 + 1@2 files
+2026/12/04-22:17:21.675 b7f4 Generated table #30@1: 16 keys, 7388 bytes
+2026/12/04-22:17:21.675 b7f4 Compacted 1@1 + 1@2 files => 7388 bytes
+2026/12/04-22:17:21.677 b7f4 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/04-22:17:21.677 b7f4 Delete type=2 #25
+2026/12/04-22:17:21.677 b7f4 Delete type=2 #29
+2026/12/04-22:17:21.677 b7f4 Manual compaction at level-1 from '!items!meTitanCombatFrm' @ 86 : 1 .. '!items!meTitanCombatFrm' @ 0 : 0; will stop at (end)

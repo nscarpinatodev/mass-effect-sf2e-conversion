@@ -1,15 +1,15 @@
-2026/12/01-01:31:01.687 87ec Recovering log #18
-2026/12/01-01:31:01.692 87ec Delete type=0 #18
-2026/12/01-01:31:01.692 87ec Delete type=3 #16
-2026/12/01-01:31:01.696 a160 Level-0 table #24: started
-2026/12/01-01:31:01.701 a160 Level-0 table #24: 58988 bytes OK
-2026/12/01-01:31:01.703 a160 Delete type=0 #22
-2026/12/01-01:31:01.703 a160 Manual compaction at level-0 from '!items!meAdeptAscenForm' @ 72057594037927935 : 1 .. '!items!meVanguardVngStr' @ 0 : 0; will stop at (end)
-2026/12/01-01:31:01.703 a160 Manual compaction at level-1 from '!items!meAdeptAscenForm' @ 72057594037927935 : 1 .. '!items!meVanguardVngStr' @ 0 : 0; will stop at '!items!meVanguardVngStr' @ 500 : 1
-2026/12/01-01:31:01.703 a160 Compacting 1@1 + 1@2 files
-2026/12/01-01:31:01.708 a160 Generated table #25@1: 101 keys, 58988 bytes
-2026/12/01-01:31:01.708 a160 Compacted 1@1 + 1@2 files => 58988 bytes
-2026/12/01-01:31:01.709 a160 compacted to: files[ 0 0 1 0 0 0 0 ]
-2026/12/01-01:31:01.709 a160 Delete type=2 #20
-2026/12/01-01:31:01.710 a160 Delete type=2 #24
-2026/12/01-01:31:01.710 a160 Manual compaction at level-1 from '!items!meVanguardVngStr' @ 500 : 1 .. '!items!meVanguardVngStr' @ 0 : 0; will stop at (end)
+2026/12/04-22:17:21.899 c0ac Recovering log #23
+2026/12/04-22:17:21.904 c0ac Delete type=0 #23
+2026/12/04-22:17:21.905 c0ac Delete type=3 #21
+2026/12/04-22:17:21.908 b7f4 Level-0 table #29: started
+2026/12/04-22:17:21.912 b7f4 Level-0 table #29: 58991 bytes OK
+2026/12/04-22:17:21.914 b7f4 Delete type=0 #27
+2026/12/04-22:17:21.914 b7f4 Manual compaction at level-0 from '!items!meAdeptAscenForm' @ 72057594037927935 : 1 .. '!items!meVanguardVngStr' @ 0 : 0; will stop at (end)
+2026/12/04-22:17:21.914 b7f4 Manual compaction at level-1 from '!items!meAdeptAscenForm' @ 72057594037927935 : 1 .. '!items!meVanguardVngStr' @ 0 : 0; will stop at '!items!meVanguardVngStr' @ 601 : 1
+2026/12/04-22:17:21.914 b7f4 Compacting 1@1 + 1@2 files
+2026/12/04-22:17:21.919 b7f4 Generated table #30@1: 101 keys, 58991 bytes
+2026/12/04-22:17:21.919 b7f4 Compacted 1@1 + 1@2 files => 58991 bytes
+2026/12/04-22:17:21.920 b7f4 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/04-22:17:21.920 b7f4 Delete type=2 #25
+2026/12/04-22:17:21.921 b7f4 Delete type=2 #29
+2026/12/04-22:17:21.921 b7f4 Manual compaction at level-1 from '!items!meVanguardVngStr' @ 601 : 1 .. '!items!meVanguardVngStr' @ 0 : 0; will stop at (end)

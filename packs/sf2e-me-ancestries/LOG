@@ -1,15 +1,15 @@
-2026/12/01-01:31:00.777 2d64 Recovering log #18
-2026/12/01-01:31:00.782 2d64 Delete type=0 #18
-2026/12/01-01:31:00.782 2d64 Delete type=3 #16
-2026/12/01-01:31:00.787 a160 Level-0 table #24: started
-2026/12/01-01:31:00.794 a160 Level-0 table #24: 46149 bytes OK
-2026/12/01-01:31:00.796 a160 Delete type=0 #22
-2026/12/01-01:31:00.796 a160 Manual compaction at level-0 from '!items!AsariAncestry001' @ 72057594037927935 : 1 .. '!items!VorchaAncestry01' @ 0 : 0; will stop at (end)
-2026/12/01-01:31:00.796 a160 Manual compaction at level-1 from '!items!AsariAncestry001' @ 72057594037927935 : 1 .. '!items!VorchaAncestry01' @ 0 : 0; will stop at '!items!VorchaAncestry01' @ 60 : 1
-2026/12/01-01:31:00.796 a160 Compacting 1@1 + 1@2 files
-2026/12/01-01:31:00.803 a160 Generated table #25@1: 12 keys, 46149 bytes
-2026/12/01-01:31:00.803 a160 Compacted 1@1 + 1@2 files => 46149 bytes
-2026/12/01-01:31:00.805 a160 compacted to: files[ 0 0 1 0 0 0 0 ]
-2026/12/01-01:31:00.805 a160 Delete type=2 #20
-2026/12/01-01:31:00.806 a160 Delete type=2 #24
-2026/12/01-01:31:00.806 a160 Manual compaction at level-1 from '!items!VorchaAncestry01' @ 60 : 1 .. '!items!VorchaAncestry01' @ 0 : 0; will stop at (end)
+2026/12/04-22:17:21.040 6d34 Recovering log #23
+2026/12/04-22:17:21.046 6d34 Delete type=0 #23
+2026/12/04-22:17:21.046 6d34 Delete type=3 #21
+2026/12/04-22:17:21.050 b7f4 Level-0 table #29: started
+2026/12/04-22:17:21.057 b7f4 Level-0 table #29: 46149 bytes OK
+2026/12/04-22:17:21.059 b7f4 Delete type=0 #27
+2026/12/04-22:17:21.059 b7f4 Manual compaction at level-0 from '!items!AsariAncestry001' @ 72057594037927935 : 1 .. '!items!VorchaAncestry01' @ 0 : 0; will stop at (end)
+2026/12/04-22:17:21.059 b7f4 Manual compaction at level-1 from '!items!AsariAncestry001' @ 72057594037927935 : 1 .. '!items!VorchaAncestry01' @ 0 : 0; will stop at '!items!VorchaAncestry01' @ 72 : 1
+2026/12/04-22:17:21.059 b7f4 Compacting 1@1 + 1@2 files
+2026/12/04-22:17:21.065 b7f4 Generated table #30@1: 12 keys, 46149 bytes
+2026/12/04-22:17:21.065 b7f4 Compacted 1@1 + 1@2 files => 46149 bytes
+2026/12/04-22:17:21.068 b7f4 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/04-22:17:21.068 b7f4 Delete type=2 #25
+2026/12/04-22:17:21.069 b7f4 Delete type=2 #29
+2026/12/04-22:17:21.069 b7f4 Manual compaction at level-1 from '!items!VorchaAncestry01' @ 72 : 1 .. '!items!VorchaAncestry01' @ 0 : 0; will stop at (end)

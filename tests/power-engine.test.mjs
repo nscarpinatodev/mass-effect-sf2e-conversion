@@ -1448,5 +1448,22 @@ console.log('The Omni-Gel art replaces only the UPB currency icon');
   assert(!/\bi\s*\]/.test(css), 'no case-insensitive attribute match');
 }
 
+console.log('The UPB label reads Omni-Gel, and the price abbreviation is left alone');
+{
+  // The wallet's hover text is the system's PF2E.Currency.upb string. Prices are parsed from
+  // PF2E.CurrencyAbbreviations, so that table must stay as the system wrote it.
+  const shields = readFileSync(new URL('../scripts/shield-system.js', import.meta.url), 'utf8');
+  const loop = shields.match(/for \(const table of \[game\.i18n\.translations, game\.i18n\._fallback\]\) \{[\s\S]*?\n\s*\}/)?.[0] ?? '';
+  const i18n = { translations: { PF2E: { Currency: { upb: 'UPB', credits: 'Credits' }, CurrencyAbbreviations: { upb: 'upb' } } }, _fallback: {} };
+  assert(loop.length > 0, 'the label override is found');
+  new Function('game', loop)({ i18n });
+  assert(i18n.translations.PF2E.Currency.upb === 'Omni-Gel', 'the denomination label');
+  assert(i18n.translations.PF2E.Currency.credits === 'Credits', 'Credits keep their label');
+  assert(i18n.translations.PF2E.CurrencyAbbreviations.upb === 'upb', 'the abbreviation prices are parsed from');
+  assert(!('PF2E' in i18n._fallback), 'an empty fallback table is left empty');
+  assert(!/CurrencyAbbreviations\.upb\s*=[^=]/.test(shields), 'nothing writes the abbreviation');
+  assert(shields.includes('[data-tooltip*="UPB"]'), 'tooltips are patched with the other attributes');
+}
+
 console.log(failures ? `\n${failures} FAILED` : '\nall passed');
 process.exitCode = failures ? 1 : 0;
