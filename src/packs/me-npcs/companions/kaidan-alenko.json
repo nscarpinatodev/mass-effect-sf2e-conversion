@@ -348,7 +348,7 @@
       "system": {
         "description": {
           "gm": "",
-          "value": "<p>The M-15 Vindicator is a high-end battle rifle favored by mercenaries and private military contractors throughout the Terminus Systems. Its precision burst-fire mechanism channels kinetic rounds with exceptional accuracy at medium range, striking a balance between stopping power and controlled fire discipline that the Avenger sacrifices for capacity.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade (a greater striking rune in Pathfinder) and a second at paragon grade (major striking).</p>"
+          "value": "<p>The M-15 Vindicator is a high-end battle rifle favored by mercenaries and private military contractors throughout the Terminus Systems. Its precision burst-fire mechanism channels kinetic rounds with exceptional accuracy at medium range, striking a balance between stopping power and controlled fire discipline that the Avenger sacrifices for capacity.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade and a second at paragon grade.</p>"
         },
         "rules": [
           {
@@ -491,7 +491,7 @@
       "system": {
         "description": {
           "gm": "",
-          "value": "<p>The M-5 Phalanx is a mid-range combat pistol developed for operatives who must engage threats too distant for a standard sidearm. Its integrated laser targeting system reduces aim drift, allowing accurate fire at distances most pistols cannot reliably reach. A favorite of Spectres and special operations personnel who need a one-handed weapon that punches above its weight class.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade (a greater striking rune in Pathfinder) and a second at paragon grade (major striking).</p>"
+          "value": "<p>The M-5 Phalanx is a mid-range combat pistol developed for operatives who must engage threats too distant for a standard sidearm. Its integrated laser targeting system reduces aim drift, allowing accurate fire at distances most pistols cannot reliably reach. A favorite of Spectres and special operations personnel who need a one-handed weapon that punches above its weight class.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade and a second at paragon grade.</p>"
         },
         "rules": [
           {
@@ -899,7 +899,7 @@
         "slug": "me-shield-regen-mod-t1",
         "description": {
           "gm": "",
-          "value": "<p>Boosts kinetic shield recharge rate by <strong>+50%</strong> (base 10 → 15 HP/turn).</p><p>Only one Shield Regen Mod can be installed at a time.</p>"
+          "value": "<p>Boosts kinetic shield recharge rate by <strong>+50%</strong> (base 5 → 8 HP/turn).</p><p>Only one Shield Regen Mod can be installed at a time.</p>"
         },
         "rules": [],
         "_migration": {

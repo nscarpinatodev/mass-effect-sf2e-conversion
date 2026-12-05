@@ -11,7 +11,7 @@
   "system": {
     "description": {
       "gm": "",
-      "value": "<p>The N7 Valiant is a semi-automatic precision rifle developed for N7 special operations snipers who must engage hardened targets across multiple shots without the vulnerability of a bolt-action reload. Its five-round heat sink allows rapid follow-up fire while maintaining the kinetic impact necessary to defeat heavy armor. Between the Widow's devastating single shot and the Viper's rapid volume, the Valiant occupies the premium tier for operators who need both.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade (a greater striking rune in Pathfinder) and a second at paragon grade (major striking).</p>"
+      "value": "<p>The N7 Valiant is a semi-automatic precision rifle developed for N7 special operations snipers who must engage hardened targets across multiple shots without the vulnerability of a bolt-action reload. Its five-round heat sink allows rapid follow-up fire while maintaining the kinetic impact necessary to defeat heavy armor. Between the Widow's devastating single shot and the Viper's rapid volume, the Valiant occupies the premium tier for operators who need both.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade and a second at paragon grade.</p>"
     },
     "rules": [
       {

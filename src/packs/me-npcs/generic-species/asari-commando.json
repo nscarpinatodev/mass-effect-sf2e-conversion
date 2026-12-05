@@ -398,7 +398,7 @@
         "slug": "me-activate-biotic-barrier-npc",
         "description": {
           "gm": "",
-          "value": "<p>You project a protective mass effect field. You gain a biotic barrier with Hit Points equal to 5 × half your level (rounded up). The barrier absorbs damage before your shields and actual HP.</p><p>The barrier persists until dismissed. It does not recharge automatically - spend 2 actions to reactivate at full strength. Reactivating replaces any remaining barrier HP with a fresh full barrier. When depleted, the barrier remains as an empty field (0 HP) rather than disappearing; certain abilities can restore HP to an empty barrier without a full reactivation.</p><table><tbody><tr><td><strong>Level</strong></td><td><strong>Barrier HP</strong></td></tr><tr><td>1-2</td><td>5</td></tr><tr><td>3-4</td><td>10</td></tr><tr><td>5-6</td><td>15</td></tr><tr><td>7-8</td><td>20</td></tr><tr><td>9-10</td><td>25</td></tr><tr><td>11-12</td><td>30</td></tr><tr><td>13-14</td><td>35</td></tr><tr><td>15-16</td><td>40</td></tr><tr><td>17-18</td><td>45</td></tr><tr><td>19-20</td><td>50</td></tr></tbody></table>"
+          "value": "<p>You project a protective mass effect field. You gain a biotic barrier with Hit Points equal to 5 × half your level (rounded up). The barrier absorbs damage before your shields and actual HP.</p><p>The barrier persists until dismissed. It does not recharge automatically - spend 2 actions to reactivate at full strength. Reactivating replaces any remaining barrier HP with a fresh full barrier. When depleted, the barrier remains as an empty field (0 HP) rather than disappearing; certain abilities can restore HP to an empty barrier without a full reactivation.</p><table><tbody><tr><td><strong>Level</strong></td><td><strong>Barrier HP</strong></td></tr><tr><td>1-2</td><td>5</td></tr><tr><td>3-4</td><td>10</td></tr><tr><td>5-6</td><td>15</td></tr><tr><td>7-8</td><td>20</td></tr><tr><td>9-10</td><td>25</td></tr><tr><td>11-12</td><td>30</td></tr><tr><td>13-14</td><td>35</td></tr><tr><td>15-16</td><td>40</td></tr><tr><td>17-18</td><td>45</td></tr><tr><td>19-20</td><td>50</td></tr></tbody></table><p><em>With the Auto-Apply Biotic Barrier setting, using this action raises the barrier at once, at full HP; the card's Apply Effect button is not needed.</em></p>"
         },
         "rules": [],
         "_migration": {
@@ -447,9 +447,40 @@
       "system": {
         "description": {
           "gm": "",
-          "value": "<p>The M-5 Phalanx is a mid-range combat pistol developed for operatives who must engage threats too distant for a standard sidearm. Its integrated laser targeting system reduces aim drift, allowing accurate fire at distances most pistols cannot reliably reach. A favorite of Spectres and special operations personnel who need a one-handed weapon that punches above its weight class.</p><p><strong>Grades:</strong> This weapon gains damage dice with its grade in the standard way: two dice at advanced grade, three at elite and four at paragon.</p>"
+          "value": "<p>The M-5 Phalanx is a mid-range combat pistol developed for operatives who must engage threats too distant for a standard sidearm. Its integrated laser targeting system reduces aim drift, allowing accurate fire at distances most pistols cannot reliably reach. A favorite of Spectres and special operations personnel who need a one-handed weapon that punches above its weight class.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade and a second at paragon grade.</p>"
         },
-        "rules": [],
+        "rules": [
+          {
+            "key": "DamageDice",
+            "selector": "{item|_id}-damage",
+            "diceNumber": 1,
+            "predicate": [
+              {
+                "gte": [
+                  "item:level",
+                  12
+                ]
+              }
+            ],
+            "label": "Elite grade",
+            "slug": "me-grade-dice-elite"
+          },
+          {
+            "key": "DamageDice",
+            "selector": "{item|_id}-damage",
+            "diceNumber": 1,
+            "predicate": [
+              {
+                "gte": [
+                  "item:level",
+                  19
+                ]
+              }
+            ],
+            "label": "Paragon grade",
+            "slug": "me-grade-dice-paragon"
+          }
+        ],
         "slug": "m-5-phalanx",
         "_migration": {
           "version": 0.955,
@@ -495,8 +526,8 @@
           "value": 0
         },
         "damage": {
-          "dice": 1,
-          "die": "d8",
+          "dice": 2,
+          "die": "d6",
           "damageType": "piercing",
           "persistent": null
         },
@@ -511,12 +542,12 @@
           "builtIn": false
         },
         "reload": {
-          "value": "0"
+          "value": "1"
         },
         "grade": "tactical",
         "runes": {
           "potency": 0,
-          "striking": 0,
+          "striking": 1,
           "property": []
         },
         "bonusDamage": {
@@ -535,7 +566,8 @@
           "strikeConditionValue": null,
           "criticalConditionType": "",
           "criticalConditionValue": null
-        }
+        },
+        "subitems": []
       },
       "effects": [],
       "folder": null,

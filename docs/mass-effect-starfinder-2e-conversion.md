@@ -1353,7 +1353,7 @@ Masters of combat in every environment, Soldiers rely on weapon proficiency, tac
 - **Skills:** Trained in Athletics; Trained in a number of additional skills equal to 3 plus your Intelligence modifier
 - **Attacks:** Trained in simple and martial weapons; Trained in unarmed attacks
 - **Defenses:** Trained in light armor, medium armor, heavy armor, and unarmored defense
-- **Class DC:** Trained in Soldier class DC
+- **Class DC:** Trained in Soldier class DC; your ammo powers use it
 
 #### Advancement
 
@@ -1479,7 +1479,7 @@ Specialists in technical warfare, Engineers control the battlefield through dron
 - **Skills:** Trained in Crafting; Trained in a number of additional skills equal to 4 plus your Intelligence modifier
 - **Attacks:** Trained in simple weapons; Trained in martial pistols and submachine guns; Trained in unarmed attacks
 - **Defenses:** Trained in light armor, medium armor, and unarmored defense
-- **Class DC:** Trained in Engineer class DC
+- **Class DC:** Trained in Engineer class DC; your tech powers use it
 
 #### Advancement
 
@@ -1622,7 +1622,7 @@ The most powerful biotic class in the galaxy, Adepts use mass effect fields to d
 - **Skills:** Trained in Occultism; Trained in a number of additional skills equal to 3 plus your Intelligence modifier
 - **Attacks:** Trained in simple weapons; Trained in martial pistols and submachine guns; Trained in unarmed attacks
 - **Defenses:** Trained in light armor and unarmored defense
-- **Class DC:** Trained in Adept class DC
+- **Class DC:** Trained in Adept class DC; your biotic powers use it
 
 #### Advancement
 
@@ -1808,7 +1808,7 @@ The most aggressive class in the galaxy, Vanguards combine biotic power with clo
 - **Skills:** Trained in Athletics; Trained in a number of additional skills equal to 3 plus your Intelligence modifier
 - **Attacks:** Trained in simple weapons; Trained in martial shotguns, pistols and melee weapons; Trained in unarmed attacks
 - **Defenses:** Trained in light armor, medium armor, heavy armor, and unarmored defense
-- **Class DC:** Trained in Vanguard class DC
+- **Class DC:** Trained in Vanguard class DC; your biotic powers use it. Their cooldowns don't use an attribute: they last 4 rounds, less the Recharge of the bio-amp you wear
 
 #### Advancement
 
@@ -1980,7 +1980,7 @@ Elite marksmen who combine precision weapon skills with just enough tech to gain
 - **Skills:** Trained in Stealth; Trained in a number of additional skills equal to 4 plus your Intelligence modifier
 - **Attacks:** Trained in simple weapons; Trained in martial sniper rifles, pistols, and submachine guns; Trained in unarmed attacks
 - **Defenses:** Trained in light armor, medium armor, and unarmored defense
-- **Class DC:** Trained in Infiltrator class DC
+- **Class DC:** Trained in Infiltrator class DC; your tech powers use it
 
 #### Advancement
 
@@ -2124,7 +2124,7 @@ The most defensively robust class in the game, Sentinels combine Tech Armor with
 - **Skills:** Trained in Occultism and Crafting; Trained in a number of additional skills equal to 3 plus your Intelligence modifier
 - **Attacks:** Trained in simple weapons; Trained in martial assault rifles and shotguns; Trained in unarmed attacks
 - **Defenses:** Trained in light armor, medium armor, heavy armor, and unarmored defense
-- **Class DC:** Trained in Sentinel class DC
+- **Class DC:** Trained in Sentinel class DC; your biotic and tech powers use it
 
 #### Advancement
 
@@ -4394,7 +4394,8 @@ Choose a qualifying creature within **30 feet**. The target must attempt a Forti
 #### Phasic Rounds ◆◆ — Level 1
 
 You have been trained in the use of phasic rounds. Using two actions, you can modify your ammunition to gain the following features:
-Rounds coated in a mass effect field that phases through all defensive layers. Phasic rounds bypass kinetic shields, biotic barriers, and Combat Armor Frames entirely — damage is dealt directly to HP. However, the phasing effect reduces total damage dealt to **40%**.
+Rounds coated in a mass effect field that disrupts ablative plating. Your ranged Strikes deal an additional **1d4 force damage**.
+Phasic rounds bypass Combat Armor Frames entirely — damage goes directly to shields and HP. However, the phasing effect reduces total damage dealt to **60%**.
 Ammo powers change what a gun fires: they do nothing for a melee Strike.
 Remove this effect to return to standard ammunition.
 
@@ -4536,6 +4537,28 @@ Unity also ends **persistent damage** on each creature it reaches, you included.
 
 ---
 
+### Focus Spells
+
+*Spells that feats grant. The feat that grants each one is listed above.*
+
+#### Unity — Focus 1
+
+*Biotic, Concentrate, Focus, Healing*
+
+**Cast** ◆◆; **Area** 30-foot emanation; **Targets** you and each ally in the area
+
+You release a pulse of restorative biotic energy that pulls your whole squad back into the fight at once.
+You and each ally within **30 feet** regain Hit Points equal to **10% of their maximum Hit Points**, and their **kinetic shields recharge to full**.
+A creature at 0 Hit Points is **revived**: it loses the dying condition and wakes up with that healing and a full shield. It becomes wounded as it normally would. Unity cannot raise the dead and does not refill a Biotic Barrier.
+Unity costs **1 Focus Point**, which you regain when you Refocus. It has no cooldown.
+
+---
+**Heightened (+2)** The healing increases by 10% of maximum Hit Points: 20% at 5th level, 30% at 9th, 40% at 13th and 50% at 17th.
+**Improved Unity** Each creature Unity reaches also loses Frightened, Sickened and Stunned 1.
+**Superior Unity** A creature Unity revives does not become wounded (or more wounded) and stands up for free, and Unity ends persistent damage on each creature it reaches.
+
+---
+
 ## EQUIPMENT
 
 ### Weapons
@@ -4581,6 +4604,51 @@ Every weapon can be upgraded through Starfinder's grades. A grade's cost is adde
 | N7 Hurricane | 9 | 2 | 20,000 cr | 4d4 | P | 30 ft | automatic |
 | N7 Eagle | 11 | 1 | 50,000 cr | 3d8 | P | 40 ft | automatic |
 
+**M-3 Predator.** The M-3 Predator is the most common sidearm in Systems Alliance service, carried as a backup weapon by the majority of Alliance personnel. Lightweight, reliable, and requiring minimal maintenance, it offers adequate stopping power for close-range threats. In the hands of an experienced soldier, its fifteen-round heat sink provides plenty of opportunity to resolve a situation that a primary weapon couldn't finish.
+**Grades:** This weapon gains damage dice with its grade in the standard way: two dice at advanced grade, three at elite and four at paragon.
+
+**M-4 Shuriken.** The M-4 Shuriken is a compact submachine gun that fires three-round bursts in rapid succession. Its lightweight frame makes it easy to carry and deploy in confined spaces, though its individual round impact is modest. Mercenaries and gangsters throughout the Terminus Systems favor it for intimidation as much as combat - the distinctive chattering burst is unmistakable and tends to make opponents reconsider their position.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-25 Hornet.** The M-25 Hornet is a compact submachine gun originally developed for Terminus mercenary groups operating in tight urban environments. Its automatic fire delivers a consistent stream of kinetic rounds with enough velocity to defeat light armor, while its single-hand operation leaves the other free for biotics, tech abilities, or cover manipulation. Cerberus assault troopers adopted it during the Reaper War, where its combination of compactness and sustained fire rate proved well-suited to rapid breach operations.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-9 Tempest.** The M-9 Tempest is an Alliance-issue submachine gun optimized for the highest sustained fire rate of any one-handed weapon in service. Its enormous heat sink holds one hundred rounds that it can expend in seconds, filling a volume with kinetic fire that makes individual accuracy less critical than statistical certainty. The Tempest is light enough that experienced users can sprint and fire simultaneously without significant penalty.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Arc Pistol.** The Arc Pistol fires a bolt of concentrated electromagnetic energy that can be charged for a more powerful shot at the cost of a brief delay. Standard fire delivers rapid electrical strikes against shielded targets; a charged shot releases a focused arc that tears through barrier fields and delivers a massive voltage spike to whatever is behind them. Quarian engineers originally developed it for hull cutting work; its adoption as a combat sidearm was an obvious next step.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Blood Pack Punisher.** The Blood Pack Punisher is a dual-barrel submachine gun engineered by Vorcha gunsmiths for the Blood Pack mercenary company. Its secondary barrel fires a stream of pellets simultaneously with the primary, effectively doubling the volume of fire at the cost of ammunition consumption. The design prioritizes offensive aggression over defensive discipline, which suits Blood Pack doctrine perfectly - they rarely needed a weapon that rewards patience.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-11 Suppressor.** The M-11 Suppressor is a lightweight combat pistol designed for operatives who need a reliable sidearm without the bulk and noise signature of heavier options. Its kinetic dampeners reduce acoustic discharge to levels below ambient station noise, making it genuinely difficult to locate by sound alone. Cerberus intelligence operatives and Shadow Broker agents carry it for exactly that reason - in environments where gunfire draws attention, the Suppressor keeps options available. The M-11 comes with a commercial silencer installed; the weapon does not make a loud noise when fired.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-12 Locust.** Developed by Kassa Fabrication for Shadow Broker operatives, the M-12 Locust bridges the gap between submachine gun and assault rifle. Heavier than standard SMGs but still manageable one-handed, it fires a larger round than its competitors with enough precision to engage targets at significantly greater range. Intelligence operatives who expect contact in confined environments but cannot afford to be caught with a full-sized rifle favor the Locust as their primary weapon.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-358 Talon.** The M-358 Talon is a heavy pistol that fires two explosive rounds simultaneously, converting the conventional pistol format into a point-blank scatter weapon. The paired detonations punch through kinetic barriers and spread shrapnel across a wide arc, making precise aim less critical than pointing it in the right direction. Mercenaries who operate in close-quarters corridors favor it for exactly that forgiving quality - in a tight space, the Talon rarely misses anything.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-5 Phalanx.** The M-5 Phalanx is a mid-range combat pistol developed for operatives who must engage threats too distant for a standard sidearm. Its integrated laser targeting system reduces aim drift, allowing accurate fire at distances most pistols cannot reliably reach. A favorite of Spectres and special operations personnel who need a one-handed weapon that punches above its weight class.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-6 Carnifex.** The M-6 Carnifex is a heavy combat pistol that delivers assault-rifle stopping power in a one-handed platform. Its oversized kinetic coils accelerate dense tungsten rounds with considerable force, and the recoil requires a firm grip to manage. Favored by soldiers who trust a single devastating shot over a hail of lighter rounds, the Carnifex earns its name at close range.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Scorpion.** The Scorpion is a pistol that fires sticky explosive rounds that attach to their target before detonating a moment after impact. Enemies who survive the initial hit are forced to choose between standing still while the charge detonates or moving to let it blow - neither is a good option. The blast radius and concussive force makes it particularly effective against clustered infantry who can't scatter before the detonation chain catches them all.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-77 Paladin.** The M-77 Paladin is the heaviest combat pistol available to Alliance operatives, firing anti-armor rounds at velocities that blur the line between handgun and carbine. Its six-round heat sink fires slowly but with authority - each shot delivers enough kinetic force to stagger armored infantry and penetrate the lighter plating of Cerberus combat drones outright. Those who need a pistol that respects no armor class carry the Paladin.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**N7 Hurricane.** The N7 Hurricane is the premier submachine gun in Alliance service, developed specifically for N7 operatives who require sustained fire at the upper limits of what SMG kinetics can deliver. Its enlarged heat sink holds seventy-five rounds and its oversized coil assembly fires them with enough force to threaten light armor - a capability few weapons in this size class can claim. The weapon requires two hands to manage effectively at its peak fire rate, but the volume of fire it produces has ended more than a few engagements before the enemy could mount a counter.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**N7 Eagle.** The N7 Eagle is a fully automatic heavy pistol engineered for operatives who need the mobility of a one-handed weapon without sacrificing fire rate. Its enlarged kinetic coil assembly cycles rounds faster than any other pistol in production, delivering suppressive fire volumes that rival light submachine guns while maintaining the handling profile of a standard sidearm. For N7 operatives who refuse to be outgunned regardless of what weapon hand they have free, the Eagle is the answer.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
 #### Assault Rifles
 
 | Name | Level | Bulk | Credits | Damage | Type | Range | Traits |
@@ -4597,6 +4665,42 @@ Every weapon can be upgraded through Starfinder's grades. A grade's cost is adde
 | Geth Spitfire | 9 | 3 | 20,000 cr | 3d8 | P | 70 ft | automatic, unwieldy |
 | M-99 Saber | 9 | 2 | 20,000 cr | 3d10 | P | 80 ft | — |
 | N7 Typhoon | 11 | 3 | 50,000 cr | 8d4 | P | 120 ft | automatic, unwieldy |
+
+**M-8 Avenger.** The M-8 Avenger is the standard-issue assault rifle of the Systems Alliance military. Reliable, accurate, and easy to maintain, it serves as the backbone of Alliance infantry engagements across the galaxy. Its moderate fire rate and solid kinetic impact make it a dependable choice for soldiers of any experience level.
+**Grades:** This weapon gains damage dice with its grade in the standard way: two dice at advanced grade, three at elite and four at paragon.
+
+**M-15 Vindicator.** The M-15 Vindicator is a high-end battle rifle favored by mercenaries and private military contractors throughout the Terminus Systems. Its precision burst-fire mechanism channels kinetic rounds with exceptional accuracy at medium range, striking a balance between stopping power and controlled fire discipline that the Avenger sacrifices for capacity.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Phaeston.** The Phaeston is a Turian assault rifle designed around their military doctrine of precision automatic fire. Its recoil dampeners and balanced weight distribution allow full-auto fire without significant barrel climb, making it more accurate in sustained bursts than most human-designed equivalents. Alliance soldiers who get their hands on one rarely give it back willingly.
+**Grades:** This weapon gains damage dice with its grade in the standard way: two dice at advanced grade, three at elite and four at paragon.
+
+**Geth Pulse Rifle.** The Geth Pulse Rifle fires streams of superheated plasma slugs generated by an internal mass effect field accelerator. Unlike conventional kinetic weapons, it delivers electricity-based damage that arcs unpredictably on impact and proves particularly effective against shielded targets. Recovered units require adaptation for organic use but reward the effort with exceptional range and fire rate.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-55 Argus.** The M-55 Argus is a battle rifle that fires three-round bursts with enough force to stagger heavily armored targets. Alliance R&amp;D designed it to bridge the gap between the Avenger's volume of fire and the Mattock's raw stopping power. Its burst pattern keeps shots tightly grouped at medium range, and the combination of mass and velocity makes each cluster capable of punching through armor that individual rounds would merely dent.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-96 Mattock.** The M-96 Mattock is a hybrid weapon bridging the gap between assault rifle and sniper rifle. Its semi-automatic fire mechanism delivers high-impact rounds with precision that fully automatic platforms cannot match. Demanding of the user's discipline, the Mattock rewards careful aim with exceptional damage output and minimal recoil per shot.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Collector Assault Rifle.** The Collector Assault Rifle is a weapon of Reaper-derived design, grown rather than manufactured. Its organic components generate kinetic mass effect fields through biological processes that no conventional engineering can replicate. The weapon's internal structure self-repairs minor damage over time and its ammunition capacity far exceeds any human-built equivalent, making it a prized and deeply unsettling battlefield acquisition.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-7 Lancer.** The M-7 Lancer is a legendary assault rifle from the First Contact War era, restored and reissued during the Reaper War when conventional ammunition supplies became unreliable. Unlike modern mass effect weapons, it draws power directly from the wielder's own bio-electric potential rather than consuming heat sink clips. Each attack expends 1 Temporary Hit Point from the wielder. If the wielder has no Temporary Hit Points, the weapon cannot fire. The Lancer never requires reloading and carries no external ammunition.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-76 Revenant.** The M-76 Revenant is a heavy machine gun designed to provide overwhelming suppressive fire. Its enormous heat sink capacity enables sustained bursts that shred through enemy cover and armor alike. The weapon's considerable mass and recoil make precise movement difficult while firing, but its sheer volume of fire compensates with devastating effect.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Geth Spitfire.** The Geth Spitfire is a heavy infantry weapon fielded by Geth Primes during the Reaper War, offering the sustained fire rate of a machine gun with the stopping power of a heavy weapon. Its enormous heat sink capacity sustains two hundred and fifty rounds of high-velocity kinetic fire without interruption. The weapon was designed for Geth platforms that do not fatigue; organic users who attempt to match that fire discipline typically find their arms giving out before the heat sink does.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-99 Saber.** The M-99 Saber is a semi-automatic assault rifle built for N7 operatives who prioritize controlled precision over suppressive volume. Its reinforced kinetic coil assembly fires larger rounds than standard battle rifles with enough velocity to defeat medium armor at full combat range. Where the Mattock trades capacity for power, the Saber achieves both - at a price that reflects the engineering investment.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**N7 Typhoon.** The N7 Typhoon is a light machine gun developed for N7 operatives who require sustained suppressive fire without fire support teams. Its three hundred round capacity allows continuous fire long past the point where conventional assault rifles would have overheated, and its oversized kinetic coils deliver heavy round impacts that can stop advancing Brutes and Atlases alike. The weapon's mass makes precise movement during sustained fire impossible, but the wall of lead it produces tends to make movement unnecessary.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
 
 #### Shotguns
 
@@ -4623,6 +4727,66 @@ Every weapon can be upgraded through Starfinder's grades. A grade's cost is adde
 | Hydra | 11 | 2 | 50,000 cr | 4d10 | P | 15 ft | scatter-5, fatal-d12 |
 | Reegar Carbine | 11 | 2 | 50,000 cr | 5d8 | E | 10 ft | scatter-5 |
 
+**M-23 Katana.** The M-23 Katana is the shotgun most of the galaxy learned on. Ariake Technologies built it for military police and ship security, and decades of surplus have put it in the hands of colonists, mercenaries and pirates alike. It throws a tighter pattern than the Scimitar and reaches a little further, at the cost of a slower rate of fire and a five-shell load.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-27 Scimitar.** The M-27 Scimitar is an entry-level combat shotgun designed for rapid room-clearing engagements. Its lightweight construction and generous heat sink capacity allow it to cycle faster than most competitors in its class, trading raw stopping power per shot for a higher volume of scatter fire. A common choice for soldiers who prefer to keep enemies off balance rather than down in a single blast.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**AT-12 Raider.** The AT-12 Raider is a compact shotgun favored by Cerberus assault troopers for its reliability and ease of use in close-quarters combat. Its dual-fire mechanism releases two shells per trigger pull in rapid succession, trading ammunition efficiency for a burst of kinetic scatter that overwhelms point-defense systems before they can cycle. Fast, aggressive, and designed for attackers who intend to win the first second of an engagement.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Disciple.** The Disciple is a lightweight Quarian-designed shotgun built for use in confined ship corridors where a full-sized combat shotgun would be unwieldy. It fires a wide scatter pattern at low weight cost, making it popular among crew members who need close-range stopping power without sacrificing mobility. Its modest round-per-round damage is compensated by its rapid cycling and the simply overwhelming number of pellets it puts into a small area.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-23 Eviscerator.** The M-23 Eviscerator fires razor-edged ceramic frags that shred organic matter with brutal efficiency. Produced by Hahne-Kedar for police and security markets, its jagged scatter pattern is specifically designed to maximize tissue damage in close-quarters engagements. Alliance command has expressed concerns about the weapon's use against prisoners of war - a complaint largely ignored by those carrying it.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Enkindler.** A licensed tie-in to the Blasto films, sold with the tagline "Enkindle this." Under the garish casing is a perfectly serviceable incendiary scattergun: it sprays superheated shot from a battery-fed chamber and sets fire to most of what it hits. Serious operators file the logo off. Most of them keep the gun.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Geth Plasma Shotgun.** The Geth Plasma Shotgun charges a sphere of superheated plasma before releasing it in a wide burst of scorching fire. Unlike kinetic scatter weapons, its plasma dispersal can penetrate barrier fields before detonating against the target beneath. The charge time between shots is longer than conventional shotguns, but the incendiary devastation it delivers makes the wait worthwhile.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-11 Wraith.** The M-11 Wraith is a single-shot combat shotgun that sacrifices fire rate for kinetic devastation. Each round must be manually cycled, but the single shell it chambers carries enough mass-accelerated shot to drop a Phantom through their kinetic barrier in one blast. Originally designed for breach-and-clear operations, Cerberus tacticians found its two-shell capacity insufficient for sustained combat - the operatives using it countered that if two shots aren't enough, the problem was aim, not capacity.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Armax Calibrator.** Armax Arsenal built this slug-firing shotgun for turian marksmen who distrust anything that scatters. It fires a single stabilized slug, holds its accuracy well past normal shotgun range, and ships with more adjustment points than most sniper rifles. Owners are known for being unavailable while they tune it.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Venom Shotgun.** The Venom Shotgun is a Cerberus-developed weapon that fires charged explosive rounds rather than conventional scatter shot. The rounds detonate on impact in a concussive blast that knocks enemies off their feet regardless of their armor rating. Users who miss a direct hit still benefit from the blast radius. With only five rounds before requiring a heat sink swap, each shot must count - but the Venom rewards the patience to make them do exactly that.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Graal Spike Thrower.** The Graal is a krogan weapon made for hunting thresher maws. It fires clusters of barbed spikes meant to lodge in a target far larger than the shooter and keep it bleeding. Against anything smaller than a maw the effect is excessive. A creature hit by the Graal also takes **1d6 persistent bleed** damage.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-300 Claymore.** The M-300 Claymore is the most powerful shotgun available to ground troops in Cerberus's arsenal. A single-shot weapon of staggering lethality, it fires a dense kinetic slug capable of piercing vehicle-grade armor at point-blank range. The recoil is severe enough to require Krogan physiology or specialized shock-absorbing harnesses - for everyone else, it is a weapon of last resort and absolute commitment.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**N7 Crusader.** The N7 Crusader is a precision combat shotgun designed for N7 operatives who must engage heavily armored targets in confined environments where a sniper rifle is impractical. Its single large-bore round does not scatter - it penetrates. The kinetic payload is sufficient to punch through heavy armor, and at the ranges where a shotgun is fired, there is nowhere to dodge. Slow to cycle but absolutely decisive when it connects.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**N7 Piranha.** The N7 Piranha trades the single heavy blast of most shotguns for a fully automatic stream of light shot. Each pull does less than a Claymore shell, but the Piranha keeps firing, and at close range it can sweep a whole doorway. Alliance special forces issue it for boarding actions.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Savage.** Jormangund Technology never sold the Savage openly; the few that exist left its workshops through private contracts. It is a two-shot slug gun with a heavy barrel and a brutal recoil, built to put one round through a hardened target at ranges no scattergun can manage.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Armageddon.** Kassa Fabrication sells only to buyers who can afford the best, and the Armageddon is its shotgun. It is an older design than the Alliance's current issue, heavier and harder to control, but it carries six shells, holds a tight pattern at longer range, and was machined to tolerances few manufacturers attempt.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Executioner.** Batarian State Arms built the Executioner for the Hegemony's enforcers, and its name describes its use. It fires a heavy slug with no spread and a recoil that punishes a weak grip. Hegemony export law keeps it out of most markets, which has done nothing to keep it out of the Terminus Systems.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**HMWSG Master.** The HMWSG is the shotgun of the Spectre Master Gear line, made to Council specification and released only through Spectre requisitions. It does everything a combat shotgun should do slightly better than anything on the open market: tighter pattern, longer reach, six shells and no recoil to speak of. Owning one without Spectre authority invites questions.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Hydra.** The Hydra came out of Cerberus Skunkworks, a design cell that was never meant to have a public catalog. It is a compact four-shell combat shotgun with a dense, hard-hitting pattern and none of the recoil problems of the heavier single-shot guns. Examples outside Cerberus hands are salvage, and expensive salvage.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Reegar Carbine.** Named for the quarian Reegar family, who have served as marines for generations, this carbine is less a shotgun than a short-range lightning projector. It discharges a continuous electrical arc that overloads shields and cooks anything standing behind them. Its reach is very short, and inside that reach little survives it.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
 #### Sniper Rifles
 
 | Name | Level | Bulk | Credits | Damage | Type | Range | Traits |
@@ -4639,6 +4803,39 @@ Every weapon can be upgraded through Starfinder's grades. A grade's cost is adde
 | N7 Valiant | 9 | 2 | 20,000 cr | 3d10 | P | 180 ft | volley-30 |
 | Black Widow | 11 | 3 | 50,000 cr | 4d12 | P | 200 ft | fatal-d12, kickback, volley-30 |
 
+**M-92 Mantis.** The M-92 Mantis is a bolt-action sniper rifle chambered for the heaviest kinetic rounds that a single operator can carry. Each shot must be manually cycled, limiting rate of fire while ensuring maximum acceleration of the projectile down the barrel. At extreme range, the Mantis punches through cover and armor with equal contempt. A standard-issue precision weapon for Alliance snipers who prefer certainty over speed.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-13 Raptor.** The M-13 Raptor is a semi-automatic sniper rifle built around a combat scope rather than a long-range optic, trading the punch of heavier rifles for a light frame and a fast follow-up. Cerberus issued it to augmented operatives who needed to shoot at range and still move like infantry; the ten-round heat sink lets a shooter stay on target through a whole engagement.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-97 Viper.** The M-97 Viper is a semi-automatic sniper rifle built for sustained precision fire. Where bolt-action rifles demand patience between shots, the Viper allows follow-up strikes without breaking scope alignment. Its heat sink holds twelve rounds before requiring a swap, enabling snipers to handle multiple targets at range without repositioning. The trade-off is a somewhat lighter kinetic impact per shot compared to the Mantis.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-90 Indra.** The M-90 Indra is the only fully automatic sniper rifle in standard production, a design compromise that sacrifices per-shot stopping power to give snipers the ability to engage multiple targets without repositioning. Its twenty-round heat sink allows sustained precision fire at extreme range, making it particularly effective against lightly armored enemies that conventional snipers would waste a full-cycle reload on. Unusual enough in principle to be genuinely surprising in action.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Collector Sniper Rifle.** The Collector Sniper Rifle projects a sustained beam of superheated particle energy rather than discrete kinetic rounds. Recovered from Collector casualties during the Suicide Mission, its biological ammunition reservoir requires no conventional heat sinks. The beam burns through barriers and scorches everything behind them, delivering incendiary damage at extreme range with a precision that implies the weapon was designed to assassinate specific targets rather than engage formations.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Kishock Harpoon Gun.** The Kishock is a Batarian harpoon gun that fires a mass-accelerated barbed spike at extreme velocity. Originally designed for hunting the armored fauna of Khar'shan's southern continent, it translates to combat with lethal efficiency. The harpoon penetrates kinetic barriers and embeds in the target rather than passing through, ensuring the full kinetic transfer occurs internally. Against unarmored targets the results are immediate and final; against armored ones, the penetration capabilities still prove decisive.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-29 Incisor.** The M-29 Incisor fires three-round bursts synchronized to fire simultaneously, sending a tight cluster of kinetic rounds down range with each trigger pull. The result is devastating at any range the scope can reach: all three rounds arrive before a target's kinetic barrier can begin cycling against the first hit. Alliance Special Forces units favor it precisely for this reason - a single squeeze can strip a shield and land all follow-through damage in one instant.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Javelin.** The Javelin is a Cerberus electromagnetic sniper rifle that charges and fires a bolt of arc energy capable of penetrating solid cover before detonating against the target on the other side. Enemies hidden behind walls, crates, or wreckage offer no protection against it - the bolt passes through non-conductive barriers entirely. Against shielded and synthetic targets the electrical devastation is unparalleled, and at maximum range its arc expands to catch clustered enemies in the discharge.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-98 Widow.** The M-98 Widow is an anti-materiel rifle designed to destroy vehicles, not people - its use against personnel is technically prohibited by several Citadel treaties. Its single-round heat sink fires a kinetic slug at velocities sufficient to punch through the lightest starship hull plating at close range. The recoil is violent enough to shatter bones in unaugmented users. Those capable of wielding it treat it as a statement as much as a weapon.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**N7 Valiant.** The N7 Valiant is a semi-automatic precision rifle developed for N7 special operations snipers who must engage hardened targets across multiple shots without the vulnerability of a bolt-action reload. Its five-round heat sink allows rapid follow-up fire while maintaining the kinetic impact necessary to defeat heavy armor. Between the Widow's devastating single shot and the Viper's rapid volume, the Valiant occupies the premium tier for operators who need both.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Black Widow.** The Black Widow is a semi-automatic refinement of the M-98 Widow, trading a fraction of its predecessor's per-shot devastation for a three-round heat sink that allows follow-up shots without a full heat sink swap. It retains the Widow's anti-materiel velocity and its ability to end most living things with a single correctly placed round - the added capacity simply means a miss need not be fatal to the shooter.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
 #### Heavy Weapons
 
 | Name | Level | Bulk | Credits | Damage | Type | Range | Traits |
@@ -4650,6 +4847,27 @@ Every weapon can be upgraded through Starfinder's grades. A grade's cost is adde
 | Collector Particle Beam | 9 | 3 | 30,000 cr | 4d8 | Fire | 80 ft | — |
 | M-490 Blackstorm | 9 | 3 | 25,000 cr | 4d8 | Force | 20 ft | unwieldy |
 | M-920 Cain | 11 | 3 | 50,000 cr | 8d8 | Fire | 50 ft | kickback, unwieldy |
+
+**M-100 Grenade Launcher.** The M-100 Grenade Launcher fires mass effect-accelerated explosive rounds that detonate on impact, scattering kinetic fragments across a wide area. Its six-round capacity makes it one of the most sustained area-denial weapons available to infantry. Alliance heavy weapons teams use it to flush entrenched enemies from cover positions where direct fire would take too long. The concussive blast is as useful for disruption as it is for casualties.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-451 Firestorm.** The M-451 Firestorm projects a sustained stream of superheated incendiary gel across a short range cone. Originally designed for burning through bulkheads in derelict station salvage operations, it was repurposed as a combat weapon when salvagers discovered its effectiveness against Husks and other Reaper-derived infantry. The fuel tank limits engagement duration, but within those constraints it is capable of clearing a room faster than any conventional weapon.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Arc Projector.** The Arc Projector fires a bolt of concentrated electromagnetic energy that ionizes the air between weapon and target, creating a conductive channel through which subsequent lightning arcs jump from enemy to enemy. A single shot can incapacitate an entire cluster of targets in rapid succession, bypassing their kinetic barriers entirely. Cerberus developed it for anti-Geth operations, where its chain lightning effect is most visible - and most lethal.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-622 Avalanche.** The M-622 Avalanche fires cryogenic containment pods that detonate on contact, flash-freezing everything within the blast radius. Targets that survive the initial cold damage are slowed dramatically as their kinetic barriers and armor systems seize in the sudden temperature drop. Originally developed for crowd control in dangerous environments, it has since proven devastatingly effective against organic and synthetic targets alike.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**Collector Particle Beam.** The Collector Particle Beam is a heavy weapon of Reaper origin that projects a sustained stream of accelerated particles capable of burning through vehicle armor. Its internal biological reservoir generates ammunition through processes no human engineer fully understands, allowing continuous fire without conventional heat sinks. When wielded against organic enemies it produces results that Cerberus researchers describe clinically as "total thermal cascade." Everyone else calls it something less professional.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-490 Blackstorm.** The M-490 Blackstorm - colloquially called the Singularity Launcher - generates a localized mass effect field that compresses into a sphere of extreme gravitational distortion. Enemies caught within its radius are crushed by the collapsing field, then flung outward when it releases. The weapon requires several seconds to charge between shots and the force damage it deals ignores conventional kinetic barriers, punishing targets that rely on them entirely.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
+
+**M-920 Cain.** The M-920 Cain is a man-portable nuclear weapon. It fires a microscale nuclear warhead that detonates in a thermobaric burst capable of vaporizing anything within the blast radius and incinerating everything on its periphery. Alliance High Command classifies its use under battlefield nuclear doctrine despite the manufacturer's insistence that the yield technically falls below treaty thresholds. Anyone who has seen what it does to a Geth armature disagrees.
+**Grades:** This weapon rolls one more damage die at elite grade and a second at paragon grade.
 
 ### Armor
 
@@ -4678,6 +4896,42 @@ Every weapon can be upgraded through Starfinder's grades. A grade's cost is adde
 | Colossus Armor (L) | 2 | 1 | 1,200 cr | +4 | 3 | -1 | 0 | 1 |
 | Predator L Armor | 2 | 1 | 1,400 cr | +4 | 4 | -1 | 0 | 1 |
 
+**Assassin Armor (L).** Elkoss Combine produces the Assassin series from reverse-engineered combat hardsuit technology. The results are serviceable but efficiency losses in the manufacturing process result in lower shield and damage protection than comparable Alliance or Hahne-Kedar designs.
+
+**Duelist Armor (L).** Elanus Risk Control produces the Duelist series using kinetic plastite weave - a cheaper alternative to armalite. Barrier output and damage absorption are both below Hahne-Kedar standards at equivalent levels, making these suits a budget option for less well-funded operators.
+
+**Explorer Armor (L).** Devlon Industries built the Explorer series for survey teams operating in hazardous planetary environments. Internal atmospheric seals and radiation dampeners reduce barrier efficiency compared to combat-focused designs, but the suit allows operations in environments that would otherwise be deadly.
+
+**Gladiator Armor (L).** Elkoss Combine's Gladiator line uses mass-produced polymer composites to keep costs low. While barrier output and impact absorption fall short of premium competitors, the armor offers reliable protection for mercenaries and contractors operating on tight budgets.
+
+**Guardian Armor (L).** Elanus Risk Control designed the Guardian series as a protective option for security personnel and corporate bodyguards. Reinforced plating and standard barrier generators provide solid protection at a price point accessible to private security operations.
+
+**Hydra Armor (L).** Aldrin Labs' Hydra series offers a step up from basic commercial protection. Improved kinetic barriers and impact-resistant composite panels make the Hydra a popular choice for operators who need reliable combat performance without the expense of premium military hardware.
+
+**Liberator Armor (L).** Devlon Industries' Liberator series balances mobility with protection for operators who require flexibility in varied environments. Standard kinetic barriers and impact-rated composite construction deliver dependable performance at a commercial price point.
+
+**Mantis Armor (L).** Hahne-Kedar's Mantis series represents the entry point into the manufacturer's tactical-grade lineup. Armalite construction and precision-tuned barrier emitters provide noticeably superior protection compared to commercial alternatives, making it a staple among Alliance special operations units.
+
+**Mercenary Armor (L).** Ariake Technologies' Mercenary series is built for professional soldiers who demand high performance without the premium price of Hahne-Kedar hardware. Advanced kinetic barrier emitters and impact-dampening armalite composites provide exceptional protection relative to cost.
+
+**Onyx Armor (L).** Aldrin Labs' Onyx series is a reliable entry-level commercial suit produced in high volumes for colonial security forces and private contractors. Standard kinetic barrier output and basic impact plating offer adequate protection for operators without access to military-grade hardware.
+
+**Phoenix Armor (L).** The Sirta Foundation's Phoenix series incorporates medical-grade biosensors and VI-assisted trauma management alongside standard kinetic barriers. Originally developed for combat medics, the suit sees wide use among biotic-capable operatives who prioritize survivability in sustained engagements.
+
+**Predator Armor (L).** Hahne-Kedar's Predator series leverages the manufacturer's proven armalite fabrication to deliver reliable tactical-grade protection. Enhanced barrier efficiency and high-density plating make this suit a preferred choice for experienced soldiers who need performance they can count on.
+
+**Scorpion Armor (L).** Hahne-Kedar's Scorpion series is engineered for close-quarters specialists who need maximum agility with reliable barrier support. Articulated armalite panels flex with movement while onboard emitters maintain consistent shield coverage across all threat vectors.
+
+**Survivor Armor (L).** Devlon Industries' Survivor series is optimized for extended field operations in remote or hostile environments. Reinforced stress joints and redundant barrier cells allow the suit to keep functioning under sustained damage that would compromise lesser designs.
+
+**Titan Armor (L).** Rosenkov Materials' Titan series is engineered to the exacting tolerances of the Systems Alliance military procurement program. Hardened plating and high-output kinetic barriers provide tactical-grade protection suited to the most demanding combat operations.
+
+**Ursa Armor (L).** Hahne-Kedar's Ursa series blends tactical-grade barrier output with heavier physical plating than the manufacturer's other lines. The result is a suit that absorbs punishment while maintaining the agility needed for sustained combat operations.
+
+**Colossus Armor (L).** Kassa Fabrication's Colossus hardsuit is built around a triple-layer ceramic ablative shell reinforced with woven durasteel. Onboard micro-generators boost shield efficiency while the suit's distinctive red-and-black plating provides the highest raw damage protection available to a soldier in the field.
+
+**Predator L Armor.** Armax Arsenal's Predator series represents the pinnacle of light armor engineering. Nano-weave armalite and a next-generation barrier emitter array deliver maximum agility without sacrificing protection - the preferred choice of N7 operatives and elite special forces.
+
 #### Medium Armor
 
 | Name | Level | Bulk | Credits | AC | Dex Cap | Check | Speed | Str |
@@ -4700,6 +4954,42 @@ Every weapon can be upgraded through Starfinder's grades. A grade's cost is adde
 | Mercenary Armor (M) | 2 | 2 | 1,200 cr | +5 | 2 | -2 | -5 | 2 |
 | Colossus Armor (M) | 3 | 2 | 2,500 cr | +6 | 2 | -2 | -5 | 3 |
 | Predator M Armor | 3 | 2 | 2,800 cr | +6 | 3 | -2 | -5 | 3 |
+
+**Assassin Armor (M).** Elkoss Combine produces the Assassin series from reverse-engineered combat hardsuit technology. The results are serviceable but efficiency losses in the manufacturing process result in lower shield and damage protection than comparable Alliance or Hahne-Kedar designs.
+
+**Duelist Armor (M).** Elanus Risk Control produces the Duelist series using kinetic plastite weave - a cheaper alternative to armalite. Barrier output and damage absorption are both below Hahne-Kedar standards at equivalent levels, making these suits a budget option for less well-funded operators.
+
+**Explorer Armor (M).** Devlon Industries built the Explorer series for survey teams operating in hazardous planetary environments. Internal atmospheric seals and radiation dampeners reduce barrier efficiency compared to combat-focused designs, but the suit allows operations in environments that would otherwise be deadly.
+
+**Gladiator Armor (M).** Elkoss Combine's Gladiator line uses mass-produced polymer composites to keep costs low. While barrier output and impact absorption fall short of premium competitors, the armor offers reliable protection for mercenaries and contractors operating on tight budgets.
+
+**Guardian Armor (M).** Elanus Risk Control designed the Guardian series as a protective option for security personnel and corporate bodyguards. Reinforced plating and standard barrier generators provide solid protection at a price point accessible to private security operations.
+
+**Hydra Armor (M).** Aldrin Labs' Hydra series offers a step up from basic commercial protection. Improved kinetic barriers and impact-resistant composite panels make the Hydra a popular choice for operators who need reliable combat performance without the expense of premium military hardware.
+
+**Liberator Armor (M).** Devlon Industries' Liberator series balances mobility with protection for operators who require flexibility in varied environments. Standard kinetic barriers and impact-rated composite construction deliver dependable performance at a commercial price point.
+
+**Mantis Armor (M).** Hahne-Kedar's Mantis series represents the entry point into the manufacturer's tactical-grade lineup. Armalite construction and precision-tuned barrier emitters provide noticeably superior protection compared to commercial alternatives, making it a staple among Alliance special operations units.
+
+**Onyx Armor (M).** Aldrin Labs' Onyx series is a reliable entry-level commercial suit produced in high volumes for colonial security forces and private contractors. Standard kinetic barrier output and basic impact plating offer adequate protection for operators without access to military-grade hardware.
+
+**Phoenix Armor (M).** The Sirta Foundation's Phoenix series incorporates medical-grade biosensors and VI-assisted trauma management alongside standard kinetic barriers. Originally developed for combat medics, the suit sees wide use among biotic-capable operatives who prioritize survivability in sustained engagements.
+
+**Predator Armor (M).** Hahne-Kedar's Predator series leverages the manufacturer's proven armalite fabrication to deliver reliable tactical-grade protection. Enhanced barrier efficiency and high-density plating make this suit a preferred choice for experienced soldiers who need performance they can count on.
+
+**Scorpion Armor (M).** Hahne-Kedar's Scorpion series is engineered for close-quarters specialists who need maximum agility with reliable barrier support. Articulated armalite panels flex with movement while onboard emitters maintain consistent shield coverage across all threat vectors.
+
+**Survivor Armor (M).** Devlon Industries' Survivor series is optimized for extended field operations in remote or hostile environments. Reinforced stress joints and redundant barrier cells allow the suit to keep functioning under sustained damage that would compromise lesser designs.
+
+**Titan Armor (M).** Rosenkov Materials' Titan series is engineered to the exacting tolerances of the Systems Alliance military procurement program. Hardened plating and high-output kinetic barriers provide tactical-grade protection suited to the most demanding combat operations.
+
+**Ursa Armor (M).** Hahne-Kedar's Ursa series blends tactical-grade barrier output with heavier physical plating than the manufacturer's other lines. The result is a suit that absorbs punishment while maintaining the agility needed for sustained combat operations.
+
+**Mercenary Armor (M).** Ariake Technologies' Mercenary series is built for professional soldiers who demand high performance without the premium price of Hahne-Kedar hardware. Advanced kinetic barrier emitters and impact-dampening armalite composites provide exceptional protection relative to cost.
+
+**Colossus Armor (M).** Kassa Fabrication's Colossus hardsuit is built around a triple-layer ceramic ablative shell reinforced with woven durasteel. Onboard micro-generators boost shield efficiency while the suit's distinctive red-and-black plating provides the highest raw damage protection available to a soldier in the field.
+
+**Predator M Armor.** Armax Arsenal's Predator series represents the pinnacle of medium armor engineering. Advanced barrier resonance tuning and reinforced armalite construction deliver exceptional protection while maintaining the mobility needed for combined-arms operations.
 
 #### Heavy Armor
 
@@ -4725,6 +5015,44 @@ Every weapon can be upgraded through Starfinder's grades. A grade's cost is adde
 | Colossus Armor (H) | 5 | 3 | 6,000 cr | +6 | 1 | -2 | -5 | 4 |
 | Predator H Armor | 5 | 3 | 6,500 cr | +6 | 2 | -2 | -5 | 4 |
 
+**Assassin Armor (H).** Elkoss Combine produces the Assassin series from reverse-engineered combat hardsuit technology. The results are serviceable but efficiency losses in the manufacturing process result in lower shield and damage protection than comparable Alliance or Hahne-Kedar designs. The Heavy variant is human-only.
+
+**Duelist Armor (H).** Elanus Risk Control produces the Duelist series using kinetic plastite weave - a cheaper alternative to armalite. Barrier output and damage absorption are both below Hahne-Kedar standards at equivalent levels, making these suits a budget option for less well-funded operators.
+
+**Explorer Armor (H).** Devlon Industries built the Explorer series for survey teams operating in hazardous planetary environments. Internal atmospheric seals and radiation dampeners reduce barrier efficiency compared to combat-focused designs, but the suit allows operations in environments that would otherwise be deadly.
+
+**Gladiator Armor (H).** Elkoss Combine's Gladiator line uses mass-produced polymer composites to keep costs low. While barrier output and impact absorption fall short of premium competitors, the armor offers reliable protection for mercenaries and contractors operating on tight budgets.
+
+**Guardian Armor (H).** Elanus Risk Control designed the Guardian series as a protective option for security personnel and corporate bodyguards. Reinforced plating and standard barrier generators provide solid protection at a price point accessible to private security operations.
+
+**Hydra Armor (H).** Aldrin Labs' Hydra series offers a step up from basic commercial protection. Improved kinetic barriers and impact-resistant composite panels make the Hydra a popular choice for operators who need reliable combat performance without the expense of premium military hardware.
+
+**Liberator Armor (H).** Devlon Industries' Liberator series balances mobility with protection for operators who require flexibility in varied environments. Standard kinetic barriers and impact-rated composite construction deliver dependable performance at a commercial price point.
+
+**Onyx Armor (H).** Aldrin Labs' Onyx series is a reliable entry-level commercial suit produced in high volumes for colonial security forces and private contractors. Standard kinetic barrier output and basic impact plating offer adequate protection for operators without access to military-grade hardware.
+
+**Phoenix Armor (H).** The Sirta Foundation's Phoenix series incorporates medical-grade biosensors and VI-assisted trauma management alongside standard kinetic barriers. Originally developed for combat medics, the suit sees wide use among biotic-capable operatives who prioritize survivability in sustained engagements.
+
+**Survivor Armor (H).** Devlon Industries' Survivor series is optimized for extended field operations in remote or hostile environments. Reinforced stress joints and redundant barrier cells allow the suit to keep functioning under sustained damage that would compromise lesser designs.
+
+**Mantis Armor (H).** Hahne-Kedar's Mantis series represents the entry point into the manufacturer's tactical-grade lineup. Armalite construction and precision-tuned barrier emitters provide noticeably superior protection compared to commercial alternatives, making it a staple among Alliance special operations units.
+
+**Predator Armor (H).** Hahne-Kedar's Predator series leverages the manufacturer's proven armalite fabrication to deliver reliable tactical-grade protection. Enhanced barrier efficiency and high-density plating make this suit a preferred choice for experienced soldiers who need performance they can count on.
+
+**Scorpion Armor (H).** Hahne-Kedar's Scorpion series is engineered for close-quarters specialists who need maximum agility with reliable barrier support. Articulated armalite panels flex with movement while onboard emitters maintain consistent shield coverage across all threat vectors.
+
+**Titan Armor (H).** Rosenkov Materials' Titan series is engineered to the exacting tolerances of the Systems Alliance military procurement program. Hardened plating and high-output kinetic barriers provide tactical-grade protection suited to the most demanding combat operations.
+
+**Ursa Armor (H).** Hahne-Kedar's Ursa series blends tactical-grade barrier output with heavier physical plating than the manufacturer's other lines. The result is a suit that absorbs punishment while maintaining the agility needed for sustained combat operations.
+
+**Kestrel Armor.** The Kestrel is an advanced hardsuit developed as part of Cerberus's Aegis Pack program. Its integrated combat systems and reinforced barrier projectors represent a significant leap over standard Alliance hardware, designed for operatives expected to operate alone against overwhelming odds.
+
+**Mercenary Armor (H).** Ariake Technologies' Mercenary series is built for professional soldiers who demand high performance without the premium price of Hahne-Kedar hardware. Advanced kinetic barrier emitters and impact-dampening armalite composites provide exceptional protection relative to cost.
+
+**Colossus Armor (H).** Kassa Fabrication's Colossus hardsuit is built around a triple-layer ceramic ablative shell reinforced with woven durasteel. Onboard micro-generators boost shield efficiency while the suit's distinctive red-and-black plating provides the highest raw damage protection available to a soldier in the field. Standard issue for front-line Alliance marines on the most dangerous postings.
+
+**Predator H Armor.** Armax Arsenal's Predator H is the definitive heavy hardsuit of its era. Dual-layer ceramic ablative plating, woven durasteel underlining, and Armax's proprietary shield amplification system combine to produce one of the best-protected suits available to any Alliance operative.
+
 ### Kinetic Shields & Combat Frames
 
 Kinetic shields are worn equipment that provide Shield HP — temporary protection that regenerates at the start of each turn. Combat frames absorb damage after shields, before actual HP.
@@ -4743,6 +5071,33 @@ Kinetic shields are worn equipment that provide Shield HP — temporary protecti
 
 *Only one HP Mod and one Regen Mod can be installed at a time.*
 
+**Kinetic Shield.** A personal kinetic barrier providing **15 Shield HP**. Recharges **5 HP per turn**.
+Equip **Shield HP** and **Regen** mods to upgrade your barrier. If fully depleted, the wearer must **Take Cover** before the shield will begin recharging.
+
+**Shield HP Mod - Tier 1.** Increases kinetic shield capacity by **+5 HP** (base 15 → 20).
+Only one Shield HP Mod can be installed at a time.
+
+**Shield Regen Mod - Tier 1.** Boosts kinetic shield recharge rate by **+50%** (base 5 → 8 HP/turn).
+Only one Shield Regen Mod can be installed at a time.
+
+**Shield HP Mod - Tier 2.** Increases kinetic shield capacity by **+10 HP** (base 15 → 25).
+Only one Shield HP Mod can be installed at a time.
+
+**Shield Regen Mod - Tier 2.** Boosts kinetic shield recharge rate by **+100%** (base 5 → 10 HP/turn).
+Only one Shield Regen Mod can be installed at a time.
+
+**Shield HP Mod - Tier 3.** Increases kinetic shield capacity by **+20 HP** (base 15 → 35).
+Only one Shield HP Mod can be installed at a time.
+
+**Shield Regen Mod - Tier 3.** Boosts kinetic shield recharge rate by **+150%** (base 5 → 13 HP/turn).
+Only one Shield Regen Mod can be installed at a time.
+
+**Shield HP Mod - Tier 4.** Increases kinetic shield capacity by **+35 HP** (base 15 → 50).
+Only one Shield HP Mod can be installed at a time.
+
+**Shield Regen Mod - Tier 4.** Boosts kinetic shield recharge rate by **+200%** (base 5 → 15 HP/turn).
+Only one Shield Regen Mod can be installed at a time.
+
 #### Combat Frames
 
 | Frame | Armor Points |
@@ -4751,6 +5106,22 @@ Kinetic shields are worn equipment that provide Shield HP — temporary protecti
 | Standard Combat Frame | 50 |
 | Heavy Combat Frame | 100 |
 | Titan Combat Frame | 200 |
+
+**Heavy Combat Frame.** An ablative combat armor frame providing **100 Armor Points**.
+Armor Points absorb damage that gets through shields, before it reaches your HP. The frame is destroyed when all Armor Points are depleted.
+**Incendiary Rounds** burn through armor 50% faster. **Phasic Rounds** bypass the armor frame entirely. **Armor-Piercing Rounds** allow 50% of damage to bleed through to shields/HP.
+
+**Light Combat Frame.** An ablative combat armor frame providing **20 Armor Points**.
+Armor Points absorb damage that gets through shields, before it reaches your HP. The frame is destroyed when all Armor Points are depleted.
+**Incendiary Rounds** burn through armor 50% faster. **Phasic Rounds** bypass the armor frame entirely. **Armor-Piercing Rounds** allow 50% of damage to bleed through to shields/HP.
+
+**Standard Combat Frame.** An ablative combat armor frame providing **50 Armor Points**.
+Armor Points absorb damage that gets through shields, before it reaches your HP. The frame is destroyed when all Armor Points are depleted.
+**Incendiary Rounds** burn through armor 50% faster. **Phasic Rounds** bypass the armor frame entirely. **Armor-Piercing Rounds** allow 50% of damage to bleed through to shields/HP.
+
+**Titan Combat Frame.** An ablative combat armor frame providing **200 Armor Points**.
+Armor Points absorb damage that gets through shields, before it reaches your HP. The frame is destroyed when all Armor Points are depleted.
+**Incendiary Rounds** burn through armor 50% faster. **Phasic Rounds** bypass the armor frame entirely. **Armor-Piercing Rounds** allow 50% of damage to bleed through to shields/HP.
 
 #### Biotic Barrier
 
@@ -4778,6 +5149,144 @@ A bio-amp plugs into a biotic's implant. Biotic powers cool down for **4 rounds,
 | Prodigy Bio-Amp II *(uncommon)* | 16 | 100,000 cr | −3 | 1 round (first power each turn), then 2 | — |
 | HMBA Master Bio-Amp *(uncommon)* | 18 | 240,000 cr | −3 | 1 round (first power each turn), then 2 | +2 damage, +1 class DC, +10 barrier HP |
 | Savant Bio-Amp II *(rare)* | 19 | 400,000 cr | −3 | 1 round (first power each turn), then 2 | +3 damage, +2 class DC, +15 barrier HP |
+
+**Solaris Bio-Amp I.** Aldrin Labs' entry-level amp, the one most Alliance biotics are issued out of training. Dependable, inexpensive and unremarkable: a little faster recharge, and in its later revision a little more push behind every field.
+*Aldrin Labs · I*
+- **Recharge −1:** your biotic powers' cooldowns are **3 rounds** (4 − 1, minimum 1). Powers with a fixed cooldown of their own, such as Biotic Charge, keep it.
+A bio-amp plugs into a biotic implant (or rests against the nervous system of a naturally biotic species, like the asari). Amps don't stack: if you wear more than one, you get only the highest of each bonus.
+
+---
+*Wear it to gain its bonuses. Item bonuses from amps don't stack with other item bonuses to the same thing, such as a Power Amplifier's damage or a Biotic Feedback Generator's class DC. Using a biotic power puts its cooldown on your sheet as an effect, with the amp's Recharge counted; the barrier bonus is added when you raise a Biotic Barrier.*
+
+**Gemini Bio-Amp I.** Armax Arsenal builds the Gemini for one thing: cycling the user's element zero nodes back to readiness as fast as the nervous system will tolerate. It adds no strength to a biotic's fields, only tempo.
+*Armax Arsenal · I*
+- **Recharge −1:** your biotic powers' cooldowns are **3 rounds** (4 − 1, minimum 1). Powers with a fixed cooldown of their own, such as Biotic Charge, keep it.
+A bio-amp plugs into a biotic implant (or rests against the nervous system of a naturally biotic species, like the asari). Amps don't stack: if you wear more than one, you get only the highest of each bonus.
+
+---
+*Wear it to gain its bonuses. Item bonuses from amps don't stack with other item bonuses to the same thing, such as a Power Amplifier's damage or a Biotic Feedback Generator's class DC. Using a biotic power puts its cooldown on your sheet as an effect, with the amp's Recharge counted; the barrier bonus is added when you raise a Biotic Barrier.*
+
+**Solaris Bio-Amp II.** Aldrin Labs' entry-level amp, the one most Alliance biotics are issued out of training. Dependable, inexpensive and unremarkable: a little faster recharge, and in its later revision a little more push behind every field.
+*Aldrin Labs · II*
+- **Recharge −1:** your biotic powers' cooldowns are **3 rounds** (4 − 1, minimum 1). Powers with a fixed cooldown of their own, such as Biotic Charge, keep it.
+- **Power 1:** +1 item bonus to the damage your biotic powers deal, and +5 Hit Points to your Biotic Barrier when you raise it.
+A bio-amp plugs into a biotic implant (or rests against the nervous system of a naturally biotic species, like the asari). Amps don't stack: if you wear more than one, you get only the highest of each bonus.
+
+---
+*Wear it to gain its bonuses. Item bonuses from amps don't stack with other item bonuses to the same thing, such as a Power Amplifier's damage or a Biotic Feedback Generator's class DC. Using a biotic power puts its cooldown on your sheet as an effect, with the amp's Recharge counted; the barrier bonus is added when you raise a Biotic Barrier.*
+
+**Unity Bio-Amp I.** The Sirta Foundation's Unity amp balances recharge against output, a field medic's choice that does nothing brilliantly and nothing badly.
+*Sirta Foundation · I*
+- **Recharge −1:** your biotic powers' cooldowns are **3 rounds** (4 − 1, minimum 1). Powers with a fixed cooldown of their own, such as Biotic Charge, keep it.
+- **Power 1:** +1 item bonus to the damage your biotic powers deal, and +5 Hit Points to your Biotic Barrier when you raise it.
+A bio-amp plugs into a biotic implant (or rests against the nervous system of a naturally biotic species, like the asari). Amps don't stack: if you wear more than one, you get only the highest of each bonus.
+
+---
+*Wear it to gain its bonuses. Item bonuses from amps don't stack with other item bonuses to the same thing, such as a Power Amplifier's damage or a Biotic Feedback Generator's class DC. Using a biotic power puts its cooldown on your sheet as an effect, with the amp's Recharge counted; the barrier bonus is added when you raise a Biotic Barrier.*
+
+**Polaris Bio-Amp I.** Kassa Fabrication tunes the Polaris for sustained fields rather than sharp ones. Its users hold a thicker biotic barrier, favored by Vanguards who spend that barrier as a weapon.
+*Kassa Fabrication · I*
+- **Recharge −1:** your biotic powers' cooldowns are **3 rounds** (4 − 1, minimum 1). Powers with a fixed cooldown of their own, such as Biotic Charge, keep it.
+- **Barrier:** your Biotic Barrier has +10 Hit Points when you raise it.
+A bio-amp plugs into a biotic implant (or rests against the nervous system of a naturally biotic species, like the asari). Amps don't stack: if you wear more than one, you get only the highest of each bonus.
+
+---
+*Wear it to gain its bonuses. Item bonuses from amps don't stack with other item bonuses to the same thing, such as a Power Amplifier's damage or a Biotic Feedback Generator's class DC. Using a biotic power puts its cooldown on your sheet as an effect, with the amp's Recharge counted; the barrier bonus is added when you raise a Biotic Barrier.*
+
+**Prodigy Bio-Amp I.** An asari design from the Armali Council, built for commandos who expect to fight for centuries. The Prodigy recovers a biotic's focus remarkably quickly but adds no raw power.
+*Armali Council · I*
+- **Recharge −2:** your biotic powers' cooldowns are **2 rounds** (4 − 2, minimum 1). Powers with a fixed cooldown of their own, such as Biotic Charge, keep it.
+A bio-amp plugs into a biotic implant (or rests against the nervous system of a naturally biotic species, like the asari). Amps don't stack: if you wear more than one, you get only the highest of each bonus.
+
+---
+*Wear it to gain its bonuses. Item bonuses from amps don't stack with other item bonuses to the same thing, such as a Power Amplifier's damage or a Biotic Feedback Generator's class DC. Using a biotic power puts its cooldown on your sheet as an effect, with the amp's Recharge counted; the barrier bonus is added when you raise a Biotic Barrier.*
+
+**Gemini Bio-Amp II.** Armax Arsenal builds the Gemini for one thing: cycling the user's element zero nodes back to readiness as fast as the nervous system will tolerate. It adds no strength to a biotic's fields, only tempo.
+*Armax Arsenal · II*
+- **Recharge −2:** your biotic powers' cooldowns are **2 rounds** (4 − 2, minimum 1). Powers with a fixed cooldown of their own, such as Biotic Charge, keep it.
+A bio-amp plugs into a biotic implant (or rests against the nervous system of a naturally biotic species, like the asari). Amps don't stack: if you wear more than one, you get only the highest of each bonus.
+
+---
+*Wear it to gain its bonuses. Item bonuses from amps don't stack with other item bonuses to the same thing, such as a Power Amplifier's damage or a Biotic Feedback Generator's class DC. Using a biotic power puts its cooldown on your sheet as an effect, with the amp's Recharge counted; the barrier bonus is added when you raise a Biotic Barrier.*
+
+**HMBA Basic Bio-Amp.** The HMBA is Spectre-issue gear, available only through Spectre requisitions: a balanced, battlefield-proven amp whose later revisions recover faster than the first.
+*Spectre requisitions · Basic*
+- **Recharge −2:** your biotic powers' cooldowns are **2 rounds** (4 − 2, minimum 1). Powers with a fixed cooldown of their own, such as Biotic Charge, keep it.
+- **Power 2:** +2 item bonus to the damage your biotic powers deal, +1 item bonus to your class DC, and +10 Hit Points to your Biotic Barrier when you raise it.
+A bio-amp plugs into a biotic implant (or rests against the nervous system of a naturally biotic species, like the asari). Amps don't stack: if you wear more than one, you get only the highest of each bonus.
+
+---
+*Wear it to gain its bonuses. Item bonuses from amps don't stack with other item bonuses to the same thing, such as a Power Amplifier's damage or a Biotic Feedback Generator's class DC. Using a biotic power puts its cooldown on your sheet as an effect, with the amp's Recharge counted; the barrier bonus is added when you raise a Biotic Barrier.*
+
+**Unity Bio-Amp II.** The Sirta Foundation's Unity amp balances recharge against output, a field medic's choice that does nothing brilliantly and nothing badly.
+*Sirta Foundation · II*
+- **Recharge −2:** your biotic powers' cooldowns are **2 rounds** (4 − 2, minimum 1). Powers with a fixed cooldown of their own, such as Biotic Charge, keep it.
+- **Power 2:** +2 item bonus to the damage your biotic powers deal, +1 item bonus to your class DC, and +10 Hit Points to your Biotic Barrier when you raise it.
+A bio-amp plugs into a biotic implant (or rests against the nervous system of a naturally biotic species, like the asari). Amps don't stack: if you wear more than one, you get only the highest of each bonus.
+
+---
+*Wear it to gain its bonuses. Item bonuses from amps don't stack with other item bonuses to the same thing, such as a Power Amplifier's damage or a Biotic Feedback Generator's class DC. Using a biotic power puts its cooldown on your sheet as an effect, with the amp's Recharge counted; the barrier bonus is added when you raise a Biotic Barrier.*
+
+**Polaris Bio-Amp II.** Kassa Fabrication tunes the Polaris for sustained fields rather than sharp ones. Its users hold a thicker biotic barrier, favored by Vanguards who spend that barrier as a weapon.
+*Kassa Fabrication · II*
+- **Recharge −2:** your biotic powers' cooldowns are **2 rounds** (4 − 2, minimum 1). Powers with a fixed cooldown of their own, such as Biotic Charge, keep it.
+- **Barrier:** your Biotic Barrier has +20 Hit Points when you raise it.
+A bio-amp plugs into a biotic implant (or rests against the nervous system of a naturally biotic species, like the asari). Amps don't stack: if you wear more than one, you get only the highest of each bonus.
+
+---
+*Wear it to gain its bonuses. Item bonuses from amps don't stack with other item bonuses to the same thing, such as a Power Amplifier's damage or a Biotic Feedback Generator's class DC. Using a biotic power puts its cooldown on your sheet as an effect, with the amp's Recharge counted; the barrier bonus is added when you raise a Biotic Barrier.*
+
+**Savant Bio-Amp I.** The Serrice Council's Savant is the finest amp available to anyone outside an asari matriarch's inner circle: fast recharge and fields of startling strength. Few humans ever handle one.
+*Serrice Council · I*
+- **Recharge −2:** your biotic powers' cooldowns are **2 rounds** (4 − 2, minimum 1). Powers with a fixed cooldown of their own, such as Biotic Charge, keep it.
+- **Power 3:** +3 item bonus to the damage your biotic powers deal, +2 item bonus to your class DC, and +15 Hit Points to your Biotic Barrier when you raise it.
+A bio-amp plugs into a biotic implant (or rests against the nervous system of a naturally biotic species, like the asari). Amps don't stack: if you wear more than one, you get only the highest of each bonus.
+
+---
+*Wear it to gain its bonuses. Item bonuses from amps don't stack with other item bonuses to the same thing, such as a Power Amplifier's damage or a Biotic Feedback Generator's class DC. Using a biotic power puts its cooldown on your sheet as an effect, with the amp's Recharge counted; the barrier bonus is added when you raise a Biotic Barrier.*
+
+**HMBA Advanced Bio-Amp.** The HMBA is Spectre-issue gear, available only through Spectre requisitions: a balanced, battlefield-proven amp whose later revisions recover faster than the first.
+*Spectre requisitions · Advanced*
+- **Recharge −2:** your biotic powers' cooldowns are **2 rounds** (4 − 2, minimum 1). Powers with a fixed cooldown of their own, such as Biotic Charge, keep it.
+- **Power 2:** +2 item bonus to the damage your biotic powers deal, +1 item bonus to your class DC, and +10 Hit Points to your Biotic Barrier when you raise it.
+A bio-amp plugs into a biotic implant (or rests against the nervous system of a naturally biotic species, like the asari). Amps don't stack: if you wear more than one, you get only the highest of each bonus.
+
+---
+*Wear it to gain its bonuses. Item bonuses from amps don't stack with other item bonuses to the same thing, such as a Power Amplifier's damage or a Biotic Feedback Generator's class DC. Using a biotic power puts its cooldown on your sheet as an effect, with the amp's Recharge counted; the barrier bonus is added when you raise a Biotic Barrier.*
+
+**Gemini Bio-Amp III.** Armax Arsenal builds the Gemini for one thing: cycling the user's element zero nodes back to readiness as fast as the nervous system will tolerate. It adds no strength to a biotic's fields, only tempo.
+*Armax Arsenal · III*
+- **Recharge −3:** the first biotic power you use each turn cools down in **1 round** (4 − 3, minimum 1); any others that turn cool down in **2 rounds**. Nova is not counted and always cools down in 1 round. Powers with a fixed cooldown of their own, such as Biotic Charge, keep it.
+A bio-amp plugs into a biotic implant (or rests against the nervous system of a naturally biotic species, like the asari). Amps don't stack: if you wear more than one, you get only the highest of each bonus.
+
+---
+*Wear it to gain its bonuses. Item bonuses from amps don't stack with other item bonuses to the same thing, such as a Power Amplifier's damage or a Biotic Feedback Generator's class DC. Using a biotic power puts its cooldown on your sheet as an effect, with the amp's Recharge counted; the barrier bonus is added when you raise a Biotic Barrier.*
+
+**Prodigy Bio-Amp II.** An asari design from the Armali Council, built for commandos who expect to fight for centuries. The Prodigy recovers a biotic's focus remarkably quickly but adds no raw power.
+*Armali Council · II*
+- **Recharge −3:** the first biotic power you use each turn cools down in **1 round** (4 − 3, minimum 1); any others that turn cool down in **2 rounds**. Nova is not counted and always cools down in 1 round. Powers with a fixed cooldown of their own, such as Biotic Charge, keep it.
+A bio-amp plugs into a biotic implant (or rests against the nervous system of a naturally biotic species, like the asari). Amps don't stack: if you wear more than one, you get only the highest of each bonus.
+
+---
+*Wear it to gain its bonuses. Item bonuses from amps don't stack with other item bonuses to the same thing, such as a Power Amplifier's damage or a Biotic Feedback Generator's class DC. Using a biotic power puts its cooldown on your sheet as an effect, with the amp's Recharge counted; the barrier bonus is added when you raise a Biotic Barrier.*
+
+**HMBA Master Bio-Amp.** The HMBA is Spectre-issue gear, available only through Spectre requisitions: a balanced, battlefield-proven amp whose later revisions recover faster than the first.
+*Spectre requisitions · Master*
+- **Recharge −3:** the first biotic power you use each turn cools down in **1 round** (4 − 3, minimum 1); any others that turn cool down in **2 rounds**. Nova is not counted and always cools down in 1 round. Powers with a fixed cooldown of their own, such as Biotic Charge, keep it.
+- **Power 2:** +2 item bonus to the damage your biotic powers deal, +1 item bonus to your class DC, and +10 Hit Points to your Biotic Barrier when you raise it.
+A bio-amp plugs into a biotic implant (or rests against the nervous system of a naturally biotic species, like the asari). Amps don't stack: if you wear more than one, you get only the highest of each bonus.
+
+---
+*Wear it to gain its bonuses. Item bonuses from amps don't stack with other item bonuses to the same thing, such as a Power Amplifier's damage or a Biotic Feedback Generator's class DC. Using a biotic power puts its cooldown on your sheet as an effect, with the amp's Recharge counted; the barrier bonus is added when you raise a Biotic Barrier.*
+
+**Savant Bio-Amp II.** The Serrice Council's Savant is the finest amp available to anyone outside an asari matriarch's inner circle: fast recharge and fields of startling strength. Few humans ever handle one.
+*Serrice Council · II*
+- **Recharge −3:** the first biotic power you use each turn cools down in **1 round** (4 − 3, minimum 1); any others that turn cool down in **2 rounds**. Nova is not counted and always cools down in 1 round. Powers with a fixed cooldown of their own, such as Biotic Charge, keep it.
+- **Power 3:** +3 item bonus to the damage your biotic powers deal, +2 item bonus to your class DC, and +15 Hit Points to your Biotic Barrier when you raise it.
+A bio-amp plugs into a biotic implant (or rests against the nervous system of a naturally biotic species, like the asari). Amps don't stack: if you wear more than one, you get only the highest of each bonus.
+
+---
+*Wear it to gain its bonuses. Item bonuses from amps don't stack with other item bonuses to the same thing, such as a Power Amplifier's damage or a Biotic Feedback Generator's class DC. Using a biotic power puts its cooldown on your sheet as an effect, with the amp's Recharge counted; the barrier bonus is added when you raise a Biotic Barrier.*
 
 ### Weapon Modifications
 
@@ -5922,6 +6431,8 @@ The barrier persists until dismissed. It does not recharge automatically - spend
 | 15-16 | 40 |
 | 17-18 | 45 |
 | 19-20 | 50 |
+
+*With the Auto-Apply Biotic Barrier setting, using this action raises the barrier at once, at full HP; the card's Apply Effect button is not needed.*
 **Warp (NPC)** ◆◆ You suffuse a creature with destabilizing dark energy that tears apart molecular bonds and prevents regeneration.
 Choose a creature within **60 feet**. The target must attempt a DC 23 Fortitude save against the creature's power DC.
 **Critical Success** Unaffected.
@@ -6030,9 +6541,10 @@ Ruthless asari Spectre and biotic powerhouse.
 **Ranged** ◆ Scorpion +22 (range increment 25 ft, tech, scatter-5), **Damage** 3d6+16 bludgeoning
 **Melee** ◆ Biotic Slam +20 (agile, finesse, force, unarmed), **Damage** 2d10+16 bludgeoning plus 1d6 force
 **Biotic Charge (NPC)** ◆◆ You surround yourself with a biotic field and launch forward in a devastating dash, crashing into enemies with tremendous impact force. You move up to **60 feet** in a straight line towards an enemy you can see, so long as that enemy does not have total cover, phasing through any obstacles in your path. That target must attempt a DC 25 Reflex save against the creature's power DC.
+Whatever the target rolls, your Biotic Barrier recharges **half** its maximum HP.
 **Critical Success** Unaffected.
 **Success** The target takes 3d6 bludgeoning damage.
-**Failure** The target takes 9d6 bludgeoning damage and is knocked **prone**. Your Biotic Barrier recharges half of its maximum barrier HP.
+**Failure** The target takes 9d6 bludgeoning damage and is knocked **prone**.
 **Critical Failure** As failure, but 18d6 bludgeoning damage and pushed **5 feet** away from you. Your Biotic Barrier recharges to full.
 **Recharge** The creature can't use this power again for 1d4 rounds.
 
@@ -6040,12 +6552,12 @@ Ruthless asari Spectre and biotic powerhouse.
 *NPC version. Its DC is 13 + level + a third of level (the moderate DC for the creature's level), and its damage dice multiply every 4 levels. When a creature rolls the save, the result is applied automatically (see the Auto-Apply Power Effects setting).*
 **Nova (NPC)** ◆ You discharge all of your biotic barrier energy in a devastating point-blank explosion, obliterating everything around you at the cost of your defenses.
 **Requirements** You have an active Biotic Barrier with at least 1 HP remaining.
-You expend your entire Biotic Barrier in a 10-foot emanation. The damage equals the barrier's current HP at the time of detonation. All creatures in the area must attempt a DC 25 basic Fortitude save against the creature's power DC.
+You expend your entire Biotic Barrier in a 10-foot emanation. Nova deals **2d6 force** damage, plus **1d6** for every 10 HP your barrier holds when it detonates. All creatures in the area must attempt a DC 25 basic Fortitude save against the creature's power DC.
 **Critical Success** Unaffected.
 **Success** Half damage.
 **Failure** Full damage and pushed **5 feet** away from you.
 **Critical Failure** Double damage, pushed **10 feet** away, and knocked **prone**.
-Your Biotic Barrier is immediately depleted after using this power. Using Nova records the barrier's HP as this detonation's **force** damage and empties the barrier.
+Your Biotic Barrier is immediately depleted after using this power. Using Nova records the barrier's HP to set this detonation's dice, then empties the barrier.
 **Recharge** The creature can't use this power again for 1d4 rounds.
 
 ---
@@ -6065,6 +6577,8 @@ The barrier persists until dismissed. It does not recharge automatically - spend
 | 15-16 | 40 |
 | 17-18 | 45 |
 | 19-20 | 50 |
+
+*With the Auto-Apply Biotic Barrier setting, using this action raises the barrier at once, at full HP; the card's Apply Effect button is not needed.*
 
 ---
 
@@ -6816,9 +7330,10 @@ Biotic shock trooper of Eclipse.
 **Ranged** ◆ M-23 Eviscerator +16 (range increment 15 ft, tech, scatter-5), **Damage** 4d8+10 piercing
 **Melee** ◆ Biotic Strike +15 (agile, finesse, force, unarmed), **Damage** 2d6+7 bludgeoning plus 1d4 force
 **Biotic Charge (NPC)** ◆◆ You surround yourself with a biotic field and launch forward in a devastating dash, crashing into enemies with tremendous impact force. You move up to **60 feet** in a straight line towards an enemy you can see, so long as that enemy does not have total cover, phasing through any obstacles in your path. That target must attempt a DC 20 Reflex save against the creature's power DC.
+Whatever the target rolls, your Biotic Barrier recharges **half** its maximum HP.
 **Critical Success** Unaffected.
 **Success** The target takes 2d6 bludgeoning damage.
-**Failure** The target takes 6d6 bludgeoning damage and is knocked **prone**. Your Biotic Barrier recharges half of its maximum barrier HP.
+**Failure** The target takes 6d6 bludgeoning damage and is knocked **prone**.
 **Critical Failure** As failure, but 12d6 bludgeoning damage and pushed **5 feet** away from you. Your Biotic Barrier recharges to full.
 **Recharge** The creature can't use this power again for 1d4 rounds.
 
@@ -6839,6 +7354,8 @@ The barrier persists until dismissed. It does not recharge automatically - spend
 | 15-16 | 40 |
 | 17-18 | 45 |
 | 19-20 | 50 |
+
+*With the Auto-Apply Biotic Barrier setting, using this action raises the barrier at once, at full HP; the card's Apply Effect button is not needed.*
 
 ---
 
@@ -6900,6 +7417,8 @@ The barrier persists until dismissed. It does not recharge automatically - spend
 | 15-16 | 40 |
 | 17-18 | 45 |
 | 19-20 | 50 |
+
+*With the Auto-Apply Biotic Barrier setting, using this action raises the barrier at once, at full HP; the card's Apply Effect button is not needed.*
 
 ---
 
@@ -7444,6 +7963,8 @@ The barrier persists until dismissed. It does not recharge automatically - spend
 | 15-16 | 40 |
 | 17-18 | 45 |
 | 19-20 | 50 |
+
+*With the Auto-Apply Biotic Barrier setting, using this action raises the barrier at once, at full HP; the card's Apply Effect button is not needed.*
 **Pull (NPC)** ◆ You project a focused mass effect field that seizes a single target and yanks them toward you.
 Choose a creature within **30 feet**. The target must attempt a DC 27 Reflex save against the creature's power DC.
 **Critical Success** Unaffected.
@@ -7474,7 +7995,7 @@ The galaxy's most notorious master thief: hooded, cloaked, and never where you a
 **Ranged** ◆ M-12 Locust +23 (range increment 30 ft, tech, automatic), **Damage** 4d6+19 piercing
 **Melee** ◆ Omni-Blade +23 (agile, finesse), **Damage** 5d6+19 slashing
 **Tactical Cloak (NPC)** ◆◆ You activate a personal light-bending cloaking device, becoming completely invisible to enemies while setting up a devastating ambush strike.
-You become **Undetected** by all creatures until the start of your next turn or until you make a Strike, whichever comes first. You gain the Tactical Cloak effect, which adds **+2d6 precision damage** to your first Strike made while Undetected and makes its target off-guard to it. The dice are multiplied as the creature's other powers are: doubled at 4th level, tripled at 8th, and multiplied by 4 at 12th, by 5 at 16th and by 6 at 20th. The effect comes off by itself after that Strike.
+You become **Undetected** by all creatures until the start of your next turn or until you make a Strike, whichever comes first. You gain the Tactical Cloak effect, which adds **+3d6 precision damage** to your first Strike made while Undetected and makes its target off-guard to it. The dice are multiplied as the creature's other powers are: doubled at 4th level, tripled at 8th, and multiplied by 4 at 12th, by 5 at 16th and by 6 at 20th. The effect comes off by itself after that Strike.
 **Recharge** The creature can't use this power again for 1d4 rounds.
 
 ---
@@ -7867,9 +8388,10 @@ Ancient krogan battlemaster and clan chief; centuries of war made flesh, with bi
 **Melee** ◆ Headbutt +30 (shove), **Damage** 4d8+21 bludgeoning
 **Krogan Regeneration** Wrex recovers **20 HP** at the start of each of his turns. This regeneration continues even while downed, and only stops when Wrex is dead.
 **Biotic Charge (NPC)** ◆◆ You surround yourself with a biotic field and launch forward in a devastating dash, crashing into enemies with tremendous impact force. You move up to **60 feet** in a straight line towards an enemy you can see, so long as that enemy does not have total cover, phasing through any obstacles in your path. That target must attempt a DC 31 Reflex save against the creature's power DC.
+Whatever the target rolls, your Biotic Barrier recharges **half** its maximum HP.
 **Critical Success** Unaffected.
 **Success** The target takes 4d6 bludgeoning damage.
-**Failure** The target takes 12d6 bludgeoning damage and is knocked **prone**. Your Biotic Barrier recharges half of its maximum barrier HP.
+**Failure** The target takes 12d6 bludgeoning damage and is knocked **prone**.
 **Critical Failure** As failure, but 24d6 bludgeoning damage and pushed **5 feet** away from you. Your Biotic Barrier recharges to full.
 **Recharge** The creature can't use this power again for 1d4 rounds.
 
@@ -7890,6 +8412,8 @@ The barrier persists until dismissed. It does not recharge automatically - spend
 | 15-16 | 40 |
 | 17-18 | 45 |
 | 19-20 | 50 |
+
+*With the Auto-Apply Biotic Barrier setting, using this action raises the barrier at once, at full HP; the card's Apply Effect button is not needed.*
 
 ---
 
@@ -8378,6 +8902,8 @@ The barrier persists until dismissed. It does not recharge automatically - spend
 | 15-16 | 40 |
 | 17-18 | 45 |
 | 19-20 | 50 |
+
+*With the Auto-Apply Biotic Barrier setting, using this action raises the barrier at once, at full HP; the card's Apply Effect button is not needed.*
 **Warp (NPC)** ◆◆ You suffuse a creature with destabilizing dark energy that tears apart molecular bonds and prevents regeneration.
 Choose a creature within **60 feet**. The target must attempt a DC 29 Fortitude save against the creature's power DC.
 **Critical Success** Unaffected.
@@ -8456,6 +8982,8 @@ The barrier persists until dismissed. It does not recharge automatically - spend
 | 15-16 | 40 |
 | 17-18 | 45 |
 | 19-20 | 50 |
+
+*With the Auto-Apply Biotic Barrier setting, using this action raises the barrier at once, at full HP; the card's Apply Effect button is not needed.*
 **Dominate (NPC)** ◆◆◆ You reach into an organic creature's nervous system with a mass effect field and seize direct control of their actions, turning them against their own allies.
 **Requirements** The target must be an organic creature.
 Choose a creature within **30 feet**. The target must attempt a DC 29 Will save against the creature's power DC.
@@ -8522,6 +9050,8 @@ The barrier persists until dismissed. It does not recharge automatically - spend
 | 15-16 | 40 |
 | 17-18 | 45 |
 | 19-20 | 50 |
+
+*With the Auto-Apply Biotic Barrier setting, using this action raises the barrier at once, at full HP; the card's Apply Effect button is not needed.*
 **Shockwave (NPC)** ◆◆ You slam biotic energy into the ground, sending a rolling kinetic shockwave along the surface that topples everything in its path.
 All creatures in a 60-foot line must attempt a DC 29 Reflex save against the creature's power DC.
 **Critical Success** Unaffected.
@@ -8699,6 +9229,8 @@ The barrier persists until dismissed. It does not recharge automatically - spend
 | 15-16 | 40 |
 | 17-18 | 45 |
 | 19-20 | 50 |
+
+*With the Auto-Apply Biotic Barrier setting, using this action raises the barrier at once, at full HP; the card's Apply Effect button is not needed.*
 
 ---
 
@@ -9213,6 +9745,8 @@ The barrier persists until dismissed. It does not recharge automatically - spend
 | 15-16 | 40 |
 | 17-18 | 45 |
 | 19-20 | 50 |
+
+*With the Auto-Apply Biotic Barrier setting, using this action raises the barrier at once, at full HP; the card's Apply Effect button is not needed.*
 
 ---
 

@@ -423,7 +423,7 @@
       "system": {
         "description": {
           "gm": "",
-          "value": "<p>The M-27 Scimitar is an entry-level combat shotgun designed for rapid room-clearing engagements. Its lightweight construction and generous heat sink capacity allow it to cycle faster than most competitors in its class, trading raw stopping power per shot for a higher volume of scatter fire. A common choice for soldiers who prefer to keep enemies off balance rather than down in a single blast.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade (a greater striking rune in Pathfinder) and a second at paragon grade (major striking).</p>"
+          "value": "<p>The M-27 Scimitar is an entry-level combat shotgun designed for rapid room-clearing engagements. Its lightweight construction and generous heat sink capacity allow it to cycle faster than most competitors in its class, trading raw stopping power per shot for a higher volume of scatter fire. A common choice for soldiers who prefer to keep enemies off balance rather than down in a single blast.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade and a second at paragon grade.</p>"
         },
         "rules": [
           {
@@ -831,7 +831,7 @@
         "slug": "me-shield-regen-mod-t1",
         "description": {
           "gm": "",
-          "value": "<p>Boosts kinetic shield recharge rate by <strong>+50%</strong> (base 10 → 15 HP/turn).</p><p>Only one Shield Regen Mod can be installed at a time.</p>"
+          "value": "<p>Boosts kinetic shield recharge rate by <strong>+50%</strong> (base 5 → 8 HP/turn).</p><p>Only one Shield Regen Mod can be installed at a time.</p>"
         },
         "rules": [],
         "_migration": {

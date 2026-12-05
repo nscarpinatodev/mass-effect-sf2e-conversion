@@ -270,14 +270,18 @@ Hooks.once('ready', async () => {
   if (game.system.id === 'sf2e') {
     const OMNI_GEL_ICON = `modules/${MODULE_ID}/assets/img/items/omni-gel.webp`;
 
-    // CSS: swap the UPB icon everywhere it appears as an <img>
+    // CSS: swap the system's UPB icon, and nothing else. Match its exact file: a looser
+    // src*="upb" also caught every image whose path held those letters (Foundry's random
+    // 16-character file IDs, "popupbanner"…) and showed Omni-Gel art in their place.
+    // The wallet draws its coins as backgrounds on .denomination.<unit> .currency-image.
     const style = document.createElement('style');
     style.id = 'me-upb-omni-gel';
     style.textContent = `
-      img[src*="upb" i], img[src*="UPB"],
-      .currency-item[data-denomination="upb"] img,
-      [data-denomination="upb"] img {
+      img[src*="/currency/upb.webp"] {
         content: url('${OMNI_GEL_ICON}') !important;
+      }
+      .denomination.upb .currency-image {
+        background-image: url('${OMNI_GEL_ICON}') !important;
       }
     `;
     document.head.appendChild(style);

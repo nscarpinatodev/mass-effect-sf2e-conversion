@@ -343,6 +343,39 @@ function list(words) {
   return words.length < 3 ? words.join(' and ') : `${words.slice(0, -1).join(', ')}, and ${words.at(-1)}`;
 }
 
+/**
+ * What the class item says after "Class DC: Trained" (which powers use it, and for the Vanguard
+ * how its cooldowns work), so the docs print the class's own words. Empty when it says nothing more.
+ */
+function classDcNote(html) {
+  const text = (html ?? '').match(/Class DC:<\/strong>\s*Trained;?\s*(.*?)<\/(?:p|li)>/)?.[1]
+    ?.replace(/<[^>]+>/g, '').trim();
+  return text ? `; ${text.replace(/\.$/, '')}` : '';
+}
+
+/**
+ * Items in table order, grouped where their Foundry text is identical (an armor's L, M and H
+ * versions), so the docs print each item's own description once under its table.
+ * Returns [{ label, html }]: "Assassin Armor (L, M, H)" for a family, the item's name otherwise.
+ */
+export function itemNoteGroups(items) {
+  const sorted = [...items].sort((a, b) => (a.system.level?.value ?? 0) - (b.system.level?.value ?? 0) || a.name.localeCompare(b.name));
+  const groups = new Map();
+  for (const item of sorted) {
+    const html = (item.system.description?.value ?? '').trim();
+    if (!html) continue;
+    if (!groups.has(html)) groups.set(html, []);
+    groups.get(html).push(item.name);
+  }
+  return [...groups].map(([html, names]) => {
+    const family = names.map((n) => n.match(/^(.*) \(([^)]+)\)$/));
+    const label = names.length > 1 && family.every((m) => m && m[1] === family[0][1])
+      ? `${family[0][1]} (${family.map((m) => m[2]).sort((a, b) => 'LMH'.indexOf(a) - 'LMH'.indexOf(b)).join(', ')})`
+      : names.join(' / ');
+    return { label, html };
+  });
+}
+
 /** Everything the docs print about a class, read from its class item. */
 export function summarizeClass(classItem, index) {
   const s = classItem.system;
@@ -378,7 +411,7 @@ export function summarizeClass(classItem, index) {
     ] },
     { group: 'Attacks', items: attacks },
     { group: 'Defenses', items: [`Trained in ${list([...armor.map((a) => `${a} armor`), 'unarmored defense'])}`] },
-    { group: 'Class DC', items: [`Trained in ${classItem.name} class DC`] },
+    { group: 'Class DC', items: [`Trained in ${classItem.name} class DC${classDcNote(s.description?.value)}`] },
   ];
 
   const grants = Object.values(s.items)

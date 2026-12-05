@@ -317,7 +317,7 @@
       "system": {
         "description": {
           "gm": "",
-          "value": "<p>The M-451 Firestorm projects a sustained stream of superheated incendiary gel across a short range cone. Originally designed for burning through bulkheads in derelict station salvage operations, it was repurposed as a combat weapon when salvagers discovered its effectiveness against Husks and other Reaper-derived infantry. The fuel tank limits engagement duration, but within those constraints it is capable of clearing a room faster than any conventional weapon.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade (a greater striking rune in Pathfinder) and a second at paragon grade (major striking).</p>"
+          "value": "<p>The M-451 Firestorm projects a sustained stream of superheated incendiary gel across a short range cone. Originally designed for burning through bulkheads in derelict station salvage operations, it was repurposed as a combat weapon when salvagers discovered its effectiveness against Husks and other Reaper-derived infantry. The fuel tank limits engagement duration, but within those constraints it is capable of clearing a room faster than any conventional weapon.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade and a second at paragon grade.</p>"
         },
         "rules": [
           {
@@ -723,7 +723,7 @@
         "slug": "me-shield-regen-mod-t1",
         "description": {
           "gm": "",
-          "value": "<p>Boosts kinetic shield recharge rate by <strong>+50%</strong> (base 10 → 15 HP/turn).</p><p>Only one Shield Regen Mod can be installed at a time.</p>"
+          "value": "<p>Boosts kinetic shield recharge rate by <strong>+50%</strong> (base 5 → 8 HP/turn).</p><p>Only one Shield Regen Mod can be installed at a time.</p>"
         },
         "rules": [],
         "_migration": {

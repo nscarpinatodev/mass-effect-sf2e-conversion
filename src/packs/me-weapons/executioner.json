@@ -11,7 +11,7 @@
   "system": {
     "description": {
       "gm": "",
-      "value": "<p>Batarian State Arms built the Executioner for the Hegemony's enforcers, and its name describes its use. It fires a heavy slug with no spread and a recoil that punishes a weak grip. Hegemony export law keeps it out of most markets, which has done nothing to keep it out of the Terminus Systems.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade (a greater striking rune in Pathfinder) and a second at paragon grade (major striking).</p>"
+      "value": "<p>Batarian State Arms built the Executioner for the Hegemony's enforcers, and its name describes its use. It fires a heavy slug with no spread and a recoil that punishes a weak grip. Hegemony export law keeps it out of most markets, which has done nothing to keep it out of the Terminus Systems.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade and a second at paragon grade.</p>"
     },
     "rules": [
       {

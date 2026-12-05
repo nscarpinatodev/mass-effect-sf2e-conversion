@@ -11,7 +11,7 @@
   "system": {
     "description": {
       "gm": "",
-      "value": "<p>The Arc Projector fires a bolt of concentrated electromagnetic energy that ionizes the air between weapon and target, creating a conductive channel through which subsequent lightning arcs jump from enemy to enemy. A single shot can incapacitate an entire cluster of targets in rapid succession, bypassing their kinetic barriers entirely. Cerberus developed it for anti-Geth operations, where its chain lightning effect is most visible - and most lethal.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade (a greater striking rune in Pathfinder) and a second at paragon grade (major striking).</p>"
+      "value": "<p>The Arc Projector fires a bolt of concentrated electromagnetic energy that ionizes the air between weapon and target, creating a conductive channel through which subsequent lightning arcs jump from enemy to enemy. A single shot can incapacitate an entire cluster of targets in rapid succession, bypassing their kinetic barriers entirely. Cerberus developed it for anti-Geth operations, where its chain lightning effect is most visible - and most lethal.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade and a second at paragon grade.</p>"
     },
     "rules": [
       {

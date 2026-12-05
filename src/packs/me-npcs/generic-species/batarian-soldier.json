@@ -330,40 +330,9 @@
       "system": {
         "description": {
           "gm": "",
-          "value": "<p>The M-8 Avenger is the standard-issue assault rifle of the Systems Alliance military. Reliable, accurate, and easy to maintain, it serves as the backbone of Alliance infantry engagements across the galaxy. Its moderate fire rate and solid kinetic impact make it a dependable choice for soldiers of any experience level.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade (a greater striking rune in Pathfinder) and a second at paragon grade (major striking).</p>"
+          "value": "<p>The M-8 Avenger is the standard-issue assault rifle of the Systems Alliance military. Reliable, accurate, and easy to maintain, it serves as the backbone of Alliance infantry engagements across the galaxy. Its moderate fire rate and solid kinetic impact make it a dependable choice for soldiers of any experience level.</p><p><strong>Grades:</strong> This weapon gains damage dice with its grade in the standard way: two dice at advanced grade, three at elite and four at paragon.</p>"
         },
-        "rules": [
-          {
-            "key": "DamageDice",
-            "selector": "{item|_id}-damage",
-            "diceNumber": 1,
-            "predicate": [
-              {
-                "gte": [
-                  "item:level",
-                  12
-                ]
-              }
-            ],
-            "label": "Elite grade",
-            "slug": "me-grade-dice-elite"
-          },
-          {
-            "key": "DamageDice",
-            "selector": "{item|_id}-damage",
-            "diceNumber": 1,
-            "predicate": [
-              {
-                "gte": [
-                  "item:level",
-                  19
-                ]
-              }
-            ],
-            "label": "Paragon grade",
-            "slug": "me-grade-dice-paragon"
-          }
-        ],
+        "rules": [],
         "slug": "m-8-avenger",
         "_migration": {
           "version": 0.955,
@@ -410,8 +379,8 @@
           "value": 0
         },
         "damage": {
-          "dice": 2,
-          "die": "d4",
+          "dice": 1,
+          "die": "d8",
           "damageType": "piercing",
           "persistent": null
         },
@@ -426,7 +395,7 @@
           "builtIn": false
         },
         "reload": {
-          "value": "0"
+          "value": "1"
         },
         "grade": "commercial",
         "runes": {
@@ -450,7 +419,8 @@
           "strikeConditionValue": null,
           "criticalConditionType": "",
           "criticalConditionValue": null
-        }
+        },
+        "subitems": []
       },
       "effects": [],
       "folder": null,

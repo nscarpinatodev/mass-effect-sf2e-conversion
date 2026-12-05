@@ -1,5 +1,15 @@
-2026/11/30-01:09:27.751 1de8 Delete type=3 #1
-2026/11/30-01:09:27.753 27f8 Level-0 table #5: started
-2026/11/30-01:09:27.757 27f8 Level-0 table #5: 44508 bytes OK
-2026/11/30-01:09:27.759 27f8 Delete type=0 #3
-2026/11/30-01:09:27.759 27f8 Manual compaction at level-0 from '!folders!mebioticnpcfoldr' @ 72057594037927935 : 1 .. '!items!npcbiowarp000000' @ 0 : 0; will stop at (end)
+2026/12/01-01:31:01.485 89fc Recovering log #18
+2026/12/01-01:31:01.491 89fc Delete type=0 #18
+2026/12/01-01:31:01.491 89fc Delete type=3 #16
+2026/12/01-01:31:01.494 a160 Level-0 table #24: started
+2026/12/01-01:31:01.497 a160 Level-0 table #24: 44509 bytes OK
+2026/12/01-01:31:01.499 a160 Delete type=0 #22
+2026/12/01-01:31:01.499 a160 Manual compaction at level-0 from '!folders!mebioticnpcfoldr' @ 72057594037927935 : 1 .. '!items!npcbiowarp000000' @ 0 : 0; will stop at (end)
+2026/12/01-01:31:01.499 a160 Manual compaction at level-1 from '!folders!mebioticnpcfoldr' @ 72057594037927935 : 1 .. '!items!npcbiowarp000000' @ 0 : 0; will stop at '!items!npcbiowarp000000' @ 184 : 1
+2026/12/01-01:31:01.499 a160 Compacting 1@1 + 1@2 files
+2026/12/01-01:31:01.503 a160 Generated table #25@1: 40 keys, 44509 bytes
+2026/12/01-01:31:01.503 a160 Compacted 1@1 + 1@2 files => 44509 bytes
+2026/12/01-01:31:01.505 a160 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/01-01:31:01.505 a160 Delete type=2 #20
+2026/12/01-01:31:01.505 a160 Delete type=2 #24
+2026/12/01-01:31:01.505 a160 Manual compaction at level-1 from '!items!npcbiowarp000000' @ 184 : 1 .. '!items!npcbiowarp000000' @ 0 : 0; will stop at (end)

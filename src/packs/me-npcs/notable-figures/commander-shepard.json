@@ -545,7 +545,7 @@
       "system": {
         "description": {
           "gm": "",
-          "value": "<p>The M-99 Saber is a semi-automatic assault rifle built for N7 operatives who prioritize controlled precision over suppressive volume. Its reinforced kinetic coil assembly fires larger rounds than standard battle rifles with enough velocity to defeat medium armor at full combat range. Where the Mattock trades capacity for power, the Saber achieves both - at a price that reflects the engineering investment.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade (a greater striking rune in Pathfinder) and a second at paragon grade (major striking).</p>"
+          "value": "<p>The M-99 Saber is a semi-automatic assault rifle built for N7 operatives who prioritize controlled precision over suppressive volume. Its reinforced kinetic coil assembly fires larger rounds than standard battle rifles with enough velocity to defeat medium armor at full combat range. Where the Mattock trades capacity for power, the Saber achieves both - at a price that reflects the engineering investment.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade and a second at paragon grade.</p>"
         },
         "rules": [
           {
@@ -950,7 +950,7 @@
         "slug": "me-shield-regen-mod-t2",
         "description": {
           "gm": "",
-          "value": "<p>Boosts kinetic shield recharge rate by <strong>+100%</strong> (base 10 → 20 HP/turn).</p><p>Only one Shield Regen Mod can be installed at a time.</p>"
+          "value": "<p>Boosts kinetic shield recharge rate by <strong>+100%</strong> (base 5 → 10 HP/turn).</p><p>Only one Shield Regen Mod can be installed at a time.</p>"
         },
         "rules": [],
         "_migration": {

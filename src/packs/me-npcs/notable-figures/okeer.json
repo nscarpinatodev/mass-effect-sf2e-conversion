@@ -289,7 +289,7 @@
       "system": {
         "description": {
           "gm": "",
-          "value": "<p>The M-300 Claymore is the most powerful shotgun available to ground troops in Cerberus's arsenal. A single-shot weapon of staggering lethality, it fires a dense kinetic slug capable of piercing vehicle-grade armor at point-blank range. The recoil is severe enough to require Krogan physiology or specialized shock-absorbing harnesses - for everyone else, it is a weapon of last resort and absolute commitment.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade (a greater striking rune in Pathfinder) and a second at paragon grade (major striking).</p>"
+          "value": "<p>The M-300 Claymore is the most powerful shotgun available to ground troops in Cerberus's arsenal. A single-shot weapon of staggering lethality, it fires a dense kinetic slug capable of piercing vehicle-grade armor at point-blank range. The recoil is severe enough to require Krogan physiology or specialized shock-absorbing harnesses - for everyone else, it is a weapon of last resort and absolute commitment.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade and a second at paragon grade.</p>"
         },
         "rules": [
           {
@@ -701,7 +701,7 @@
         "slug": "me-shield-regen-mod-t1",
         "description": {
           "gm": "",
-          "value": "<p>Boosts kinetic shield recharge rate by <strong>+50%</strong> (base 10 → 15 HP/turn).</p><p>Only one Shield Regen Mod can be installed at a time.</p>"
+          "value": "<p>Boosts kinetic shield recharge rate by <strong>+50%</strong> (base 5 → 8 HP/turn).</p><p>Only one Shield Regen Mod can be installed at a time.</p>"
         },
         "rules": [],
         "_migration": {
@@ -781,7 +781,7 @@
         "slug": "me-activate-biotic-barrier-npc",
         "description": {
           "gm": "",
-          "value": "<p>You project a protective mass effect field. You gain a biotic barrier with Hit Points equal to 5 × half your level (rounded up). The barrier absorbs damage before your shields and actual HP.</p><p>The barrier persists until dismissed. It does not recharge automatically - spend 2 actions to reactivate at full strength. Reactivating replaces any remaining barrier HP with a fresh full barrier. When depleted, the barrier remains as an empty field (0 HP) rather than disappearing; certain abilities can restore HP to an empty barrier without a full reactivation.</p><table><tbody><tr><td><strong>Level</strong></td><td><strong>Barrier HP</strong></td></tr><tr><td>1-2</td><td>5</td></tr><tr><td>3-4</td><td>10</td></tr><tr><td>5-6</td><td>15</td></tr><tr><td>7-8</td><td>20</td></tr><tr><td>9-10</td><td>25</td></tr><tr><td>11-12</td><td>30</td></tr><tr><td>13-14</td><td>35</td></tr><tr><td>15-16</td><td>40</td></tr><tr><td>17-18</td><td>45</td></tr><tr><td>19-20</td><td>50</td></tr></tbody></table>"
+          "value": "<p>You project a protective mass effect field. You gain a biotic barrier with Hit Points equal to 5 × half your level (rounded up). The barrier absorbs damage before your shields and actual HP.</p><p>The barrier persists until dismissed. It does not recharge automatically - spend 2 actions to reactivate at full strength. Reactivating replaces any remaining barrier HP with a fresh full barrier. When depleted, the barrier remains as an empty field (0 HP) rather than disappearing; certain abilities can restore HP to an empty barrier without a full reactivation.</p><table><tbody><tr><td><strong>Level</strong></td><td><strong>Barrier HP</strong></td></tr><tr><td>1-2</td><td>5</td></tr><tr><td>3-4</td><td>10</td></tr><tr><td>5-6</td><td>15</td></tr><tr><td>7-8</td><td>20</td></tr><tr><td>9-10</td><td>25</td></tr><tr><td>11-12</td><td>30</td></tr><tr><td>13-14</td><td>35</td></tr><tr><td>15-16</td><td>40</td></tr><tr><td>17-18</td><td>45</td></tr><tr><td>19-20</td><td>50</td></tr></tbody></table><p><em>With the Auto-Apply Biotic Barrier setting, using this action raises the barrier at once, at full HP; the card's Apply Effect button is not needed.</em></p>"
         },
         "rules": [],
         "_migration": {

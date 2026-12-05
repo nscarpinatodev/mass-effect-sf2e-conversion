@@ -11,7 +11,7 @@
   "system": {
     "description": {
       "gm": "",
-      "value": "<p>The M-11 Suppressor is a lightweight combat pistol designed for operatives who need a reliable sidearm without the bulk and noise signature of heavier options. Its kinetic dampeners reduce acoustic discharge to levels below ambient station noise, making it genuinely difficult to locate by sound alone. Cerberus intelligence operatives and Shadow Broker agents carry it for exactly that reason - in environments where gunfire draws attention, the Suppressor keeps options available. The M-11 comes with a commercial silencer installed; the weapon does not make a loud noise when fired.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade (a greater striking rune in Pathfinder) and a second at paragon grade (major striking).</p>"
+      "value": "<p>The M-11 Suppressor is a lightweight combat pistol designed for operatives who need a reliable sidearm without the bulk and noise signature of heavier options. Its kinetic dampeners reduce acoustic discharge to levels below ambient station noise, making it genuinely difficult to locate by sound alone. Cerberus intelligence operatives and Shadow Broker agents carry it for exactly that reason - in environments where gunfire draws attention, the Suppressor keeps options available. The M-11 comes with a commercial silencer installed; the weapon does not make a loud noise when fired.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade and a second at paragon grade.</p>"
     },
     "rules": [
       {

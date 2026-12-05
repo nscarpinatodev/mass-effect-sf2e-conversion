@@ -1436,5 +1436,17 @@ console.log('The manifest keeps this release away from Pathfinder installs');
   assert(manifest.packs.every((p) => p.system === 'sf2e'), 'every pack is a Starfinder 2e pack');
 }
 
+console.log('The Omni-Gel art replaces only the UPB currency icon');
+{
+  // A src*="upb" match also caught any image whose path held those letters (Foundry's random
+  // file IDs, "popupbanner"…) and showed Omni-Gel art in its place across the whole server.
+  const shields = readFileSync(new URL('../scripts/shield-system.js', import.meta.url), 'utf8');
+  const css = shields.match(/style\.id = 'me-upb-omni-gel';[\s\S]*?style\.textContent = `([\s\S]*?)`;/)?.[1] ?? '';
+  const imgSelectors = [...css.matchAll(/img\[src([*$^~|]?)="([^"]+)"[^\]]*\]/g)];
+  assert(css && imgSelectors.length > 0, 'the UPB style is found');
+  assert(imgSelectors.every(([, , value]) => value.endsWith('/currency/upb.webp')), `img selectors name the icon's file (${imgSelectors.map((m) => m[0]).join(', ')})`);
+  assert(!/\bi\s*\]/.test(css), 'no case-insensitive attribute match');
+}
+
 console.log(failures ? `\n${failures} FAILED` : '\nall passed');
 process.exitCode = failures ? 1 : 0;

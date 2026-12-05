@@ -438,9 +438,40 @@
       "system": {
         "description": {
           "gm": "",
-          "value": "<p>The M-5 Phalanx is a mid-range combat pistol developed for operatives who must engage threats too distant for a standard sidearm. Its integrated laser targeting system reduces aim drift, allowing accurate fire at distances most pistols cannot reliably reach. A favorite of Spectres and special operations personnel who need a one-handed weapon that punches above its weight class.</p><p><strong>Grades:</strong> This weapon gains damage dice with its grade in the standard way: two dice at advanced grade, three at elite and four at paragon.</p>"
+          "value": "<p>The M-5 Phalanx is a mid-range combat pistol developed for operatives who must engage threats too distant for a standard sidearm. Its integrated laser targeting system reduces aim drift, allowing accurate fire at distances most pistols cannot reliably reach. A favorite of Spectres and special operations personnel who need a one-handed weapon that punches above its weight class.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade and a second at paragon grade.</p>"
         },
-        "rules": [],
+        "rules": [
+          {
+            "key": "DamageDice",
+            "selector": "{item|_id}-damage",
+            "diceNumber": 1,
+            "predicate": [
+              {
+                "gte": [
+                  "item:level",
+                  12
+                ]
+              }
+            ],
+            "label": "Elite grade",
+            "slug": "me-grade-dice-elite"
+          },
+          {
+            "key": "DamageDice",
+            "selector": "{item|_id}-damage",
+            "diceNumber": 1,
+            "predicate": [
+              {
+                "gte": [
+                  "item:level",
+                  19
+                ]
+              }
+            ],
+            "label": "Paragon grade",
+            "slug": "me-grade-dice-paragon"
+          }
+        ],
         "slug": "m-5-phalanx",
         "_migration": {
           "version": 0.955,
@@ -486,8 +517,8 @@
           "value": 0
         },
         "damage": {
-          "dice": 1,
-          "die": "d8",
+          "dice": 2,
+          "die": "d6",
           "damageType": "piercing",
           "persistent": null
         },
@@ -502,12 +533,12 @@
           "builtIn": false
         },
         "reload": {
-          "value": "0"
+          "value": "1"
         },
         "grade": "tactical",
         "runes": {
           "potency": 0,
-          "striking": 0,
+          "striking": 1,
           "property": []
         },
         "bonusDamage": {
@@ -526,7 +557,8 @@
           "strikeConditionValue": null,
           "criticalConditionType": "",
           "criticalConditionValue": null
-        }
+        },
+        "subitems": []
       },
       "effects": [],
       "folder": null,

@@ -1,5 +1,15 @@
-2026/11/30-01:09:27.232 1de8 Delete type=3 #1
-2026/11/30-01:09:27.235 27f8 Level-0 table #5: started
-2026/11/30-01:09:27.241 27f8 Level-0 table #5: 66449 bytes OK
-2026/11/30-01:09:27.243 27f8 Delete type=0 #3
-2026/11/30-01:09:27.243 27f8 Manual compaction at level-0 from '!items!MEAncFeat0000001' @ 72057594037927935 : 1 .. '!items!MEFeature0000024' @ 0 : 0; will stop at (end)
+2026/12/01-01:31:00.857 ab34 Recovering log #18
+2026/12/01-01:31:00.863 ab34 Delete type=0 #18
+2026/12/01-01:31:00.864 ab34 Delete type=3 #16
+2026/12/01-01:31:00.866 a160 Level-0 table #24: started
+2026/12/01-01:31:00.871 a160 Level-0 table #24: 66414 bytes OK
+2026/12/01-01:31:00.873 a160 Delete type=0 #22
+2026/12/01-01:31:00.873 a160 Manual compaction at level-0 from '!items!MEAncFeat0000001' @ 72057594037927935 : 1 .. '!items!MEFeature0000024' @ 0 : 0; will stop at (end)
+2026/12/01-01:31:00.873 a160 Manual compaction at level-1 from '!items!MEAncFeat0000001' @ 72057594037927935 : 1 .. '!items!MEFeature0000024' @ 0 : 0; will stop at '!items!MEFeature0000024' @ 309 : 1
+2026/12/01-01:31:00.873 a160 Compacting 1@1 + 1@2 files
+2026/12/01-01:31:00.877 a160 Generated table #25@1: 77 keys, 66414 bytes
+2026/12/01-01:31:00.878 a160 Compacted 1@1 + 1@2 files => 66414 bytes
+2026/12/01-01:31:00.879 a160 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/01-01:31:00.879 a160 Delete type=2 #20
+2026/12/01-01:31:00.880 a160 Delete type=2 #24
+2026/12/01-01:31:00.880 a160 Manual compaction at level-1 from '!items!MEFeature0000024' @ 309 : 1 .. '!items!MEFeature0000024' @ 0 : 0; will stop at (end)

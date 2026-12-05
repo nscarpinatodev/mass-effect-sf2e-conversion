@@ -18,7 +18,7 @@
     "slug": "me-feat-phasic",
     "description": {
       "gm": "",
-      "value": "<p>You have been trained in the use of phasic rounds. Using two actions, you can modify your ammunition to gain the following features:</p><p>Rounds coated in a mass effect field that phases through all defensive layers. Phasic rounds bypass kinetic shields, biotic barriers, and Combat Armor Frames entirely — damage is dealt directly to HP. However, the phasing effect reduces total damage dealt to <strong>40%</strong>.</p><p>Ammo powers change what a gun fires: they do nothing for a melee Strike.</p><p>Remove this effect to return to standard ammunition.</p>"
+      "value": "<p>You have been trained in the use of phasic rounds. Using two actions, you can modify your ammunition to gain the following features:</p><p>Rounds coated in a mass effect field that disrupts ablative plating. Your ranged Strikes deal an additional <strong>1d4 force damage</strong>.</p><p>Phasic rounds bypass Combat Armor Frames entirely — damage goes directly to shields and HP. However, the phasing effect reduces total damage dealt to <strong>60%</strong>.</p><p>Ammo powers change what a gun fires: they do nothing for a melee Strike.</p><p>Remove this effect to return to standard ammunition.</p>"
     },
     "rules": [],
     "_migration": {

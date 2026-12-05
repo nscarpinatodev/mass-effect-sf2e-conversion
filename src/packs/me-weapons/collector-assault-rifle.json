@@ -11,7 +11,7 @@
   "system": {
     "description": {
       "gm": "",
-      "value": "<p>The Collector Assault Rifle is a weapon of Reaper-derived design, grown rather than manufactured. Its organic components generate kinetic mass effect fields through biological processes that no conventional engineering can replicate. The weapon's internal structure self-repairs minor damage over time and its ammunition capacity far exceeds any human-built equivalent, making it a prized and deeply unsettling battlefield acquisition.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade (a greater striking rune in Pathfinder) and a second at paragon grade (major striking).</p>"
+      "value": "<p>The Collector Assault Rifle is a weapon of Reaper-derived design, grown rather than manufactured. Its organic components generate kinetic mass effect fields through biological processes that no conventional engineering can replicate. The weapon's internal structure self-repairs minor damage over time and its ammunition capacity far exceeds any human-built equivalent, making it a prized and deeply unsettling battlefield acquisition.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade and a second at paragon grade.</p>"
     },
     "rules": [
       {

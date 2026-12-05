@@ -336,9 +336,40 @@
       "system": {
         "description": {
           "gm": "",
-          "value": "<p>The M-9 Tempest is an Alliance-issue submachine gun optimized for the highest sustained fire rate of any one-handed weapon in service. Its enormous heat sink holds one hundred rounds that it can expend in seconds, filling a volume with kinetic fire that makes individual accuracy less critical than statistical certainty. The Tempest is light enough that experienced users can sprint and fire simultaneously without significant penalty.</p><p><strong>Grades:</strong> This weapon gains damage dice with its grade in the standard way: two dice at advanced grade, three at elite and four at paragon.</p>"
+          "value": "<p>The M-9 Tempest is an Alliance-issue submachine gun optimized for the highest sustained fire rate of any one-handed weapon in service. Its enormous heat sink holds one hundred rounds that it can expend in seconds, filling a volume with kinetic fire that makes individual accuracy less critical than statistical certainty. The Tempest is light enough that experienced users can sprint and fire simultaneously without significant penalty.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade and a second at paragon grade.</p>"
         },
-        "rules": [],
+        "rules": [
+          {
+            "key": "DamageDice",
+            "selector": "{item|_id}-damage",
+            "diceNumber": 1,
+            "predicate": [
+              {
+                "gte": [
+                  "item:level",
+                  12
+                ]
+              }
+            ],
+            "label": "Elite grade",
+            "slug": "me-grade-dice-elite"
+          },
+          {
+            "key": "DamageDice",
+            "selector": "{item|_id}-damage",
+            "diceNumber": 1,
+            "predicate": [
+              {
+                "gte": [
+                  "item:level",
+                  19
+                ]
+              }
+            ],
+            "label": "Paragon grade",
+            "slug": "me-grade-dice-paragon"
+          }
+        ],
         "slug": "m-9-tempest",
         "_migration": {
           "version": 0.955,
@@ -386,7 +417,7 @@
           "value": 0
         },
         "damage": {
-          "dice": 1,
+          "dice": 3,
           "die": "d4",
           "damageType": "piercing",
           "persistent": null
@@ -394,7 +425,7 @@
         "splashDamage": {
           "value": 0
         },
-        "range": 30,
+        "range": 25,
         "expend": 1,
         "ammo": {
           "capacity": 100,
@@ -402,12 +433,12 @@
           "builtIn": false
         },
         "reload": {
-          "value": "0"
+          "value": "1"
         },
         "grade": "tactical",
         "runes": {
           "potency": 0,
-          "striking": 0,
+          "striking": 2,
           "property": []
         },
         "bonusDamage": {
@@ -426,7 +457,8 @@
           "strikeConditionValue": null,
           "criticalConditionType": "",
           "criticalConditionValue": null
-        }
+        },
+        "subitems": []
       },
       "effects": [],
       "folder": null,

@@ -286,7 +286,7 @@
       "system": {
         "description": {
           "gm": "",
-          "value": "<p>Developed by Kassa Fabrication for Shadow Broker operatives, the M-12 Locust bridges the gap between submachine gun and assault rifle. Heavier than standard SMGs but still manageable one-handed, it fires a larger round than its competitors with enough precision to engage targets at significantly greater range. Intelligence operatives who expect contact in confined environments but cannot afford to be caught with a full-sized rifle favor the Locust as their primary weapon.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade (a greater striking rune in Pathfinder) and a second at paragon grade (major striking).</p>"
+          "value": "<p>Developed by Kassa Fabrication for Shadow Broker operatives, the M-12 Locust bridges the gap between submachine gun and assault rifle. Heavier than standard SMGs but still manageable one-handed, it fires a larger round than its competitors with enough precision to engage targets at significantly greater range. Intelligence operatives who expect contact in confined environments but cannot afford to be caught with a full-sized rifle favor the Locust as their primary weapon.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade and a second at paragon grade.</p>"
         },
         "rules": [
           {
@@ -695,7 +695,7 @@
         "slug": "me-shield-regen-mod-t1",
         "description": {
           "gm": "",
-          "value": "<p>Boosts kinetic shield recharge rate by <strong>+50%</strong> (base 10 → 15 HP/turn).</p><p>Only one Shield Regen Mod can be installed at a time.</p>"
+          "value": "<p>Boosts kinetic shield recharge rate by <strong>+50%</strong> (base 5 → 8 HP/turn).</p><p>Only one Shield Regen Mod can be installed at a time.</p>"
         },
         "rules": [],
         "_migration": {
@@ -827,7 +827,7 @@
       "system": {
         "slug": "me-npc-tech-tactical-cloak",
         "description": {
-          "value": "<p>You activate a personal light-bending cloaking device, becoming completely invisible to enemies while setting up a devastating ambush strike.</p><p>You become <strong>Undetected</strong> by all creatures until the start of your next turn or until you make a Strike, whichever comes first. You gain the Tactical Cloak effect, which adds <strong>+2d6 precision damage</strong> to your first Strike made while Undetected and makes its target off-guard to it. The dice are multiplied as the creature's other powers are: doubled at 4th level, tripled at 8th, and multiplied by 4 at 12th, by 5 at 16th and by 6 at 20th. The effect comes off by itself after that Strike.</p><p><strong>Recharge</strong> The creature can't use this power again for [[/br 1d4 #Recharge]]{1d4 rounds}.</p><hr/><p><em>NPC version. Use it from the chat card to apply its effect.</em></p>",
+          "value": "<p>You activate a personal light-bending cloaking device, becoming completely invisible to enemies while setting up a devastating ambush strike.</p><p>You become <strong>Undetected</strong> by all creatures until the start of your next turn or until you make a Strike, whichever comes first. You gain the Tactical Cloak effect, which adds <strong>+3d6 precision damage</strong> to your first Strike made while Undetected and makes its target off-guard to it. The dice are multiplied as the creature's other powers are: doubled at 4th level, tripled at 8th, and multiplied by 4 at 12th, by 5 at 16th and by 6 at 20th. The effect comes off by itself after that Strike.</p><p><strong>Recharge</strong> The creature can't use this power again for [[/br 1d4 #Recharge]]{1d4 rounds}.</p><hr/><p><em>NPC version. Use it from the chat card to apply its effect.</em></p>",
           "gm": ""
         },
         "rules": [],

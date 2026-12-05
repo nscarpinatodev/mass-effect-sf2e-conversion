@@ -441,7 +441,7 @@
       "system": {
         "description": {
           "gm": "",
-          "value": "<p>The N7 Valiant is a semi-automatic precision rifle developed for N7 special operations snipers who must engage hardened targets across multiple shots without the vulnerability of a bolt-action reload. Its five-round heat sink allows rapid follow-up fire while maintaining the kinetic impact necessary to defeat heavy armor. Between the Widow's devastating single shot and the Viper's rapid volume, the Valiant occupies the premium tier for operators who need both.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade (a greater striking rune in Pathfinder) and a second at paragon grade (major striking).</p>"
+          "value": "<p>The N7 Valiant is a semi-automatic precision rifle developed for N7 special operations snipers who must engage hardened targets across multiple shots without the vulnerability of a bolt-action reload. Its five-round heat sink allows rapid follow-up fire while maintaining the kinetic impact necessary to defeat heavy armor. Between the Widow's devastating single shot and the Viper's rapid volume, the Valiant occupies the premium tier for operators who need both.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade and a second at paragon grade.</p>"
         },
         "rules": [
           {
@@ -847,7 +847,7 @@
         "slug": "me-shield-regen-mod-t1",
         "description": {
           "gm": "",
-          "value": "<p>Boosts kinetic shield recharge rate by <strong>+50%</strong> (base 10 → 15 HP/turn).</p><p>Only one Shield Regen Mod can be installed at a time.</p>"
+          "value": "<p>Boosts kinetic shield recharge rate by <strong>+50%</strong> (base 5 → 8 HP/turn).</p><p>Only one Shield Regen Mod can be installed at a time.</p>"
         },
         "rules": [],
         "_migration": {
@@ -920,7 +920,7 @@
       "system": {
         "description": {
           "gm": "",
-          "value": "<p>The M-6 Carnifex is a heavy combat pistol that delivers assault-rifle stopping power in a one-handed platform. Its oversized kinetic coils accelerate dense tungsten rounds with considerable force, and the recoil requires a firm grip to manage. Favored by soldiers who trust a single devastating shot over a hail of lighter rounds, the Carnifex earns its name at close range.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade (a greater striking rune in Pathfinder) and a second at paragon grade (major striking).</p>"
+          "value": "<p>The M-6 Carnifex is a heavy combat pistol that delivers assault-rifle stopping power in a one-handed platform. Its oversized kinetic coils accelerate dense tungsten rounds with considerable force, and the recoil requires a firm grip to manage. Favored by soldiers who trust a single devastating shot over a hail of lighter rounds, the Carnifex earns its name at close range.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade and a second at paragon grade.</p>"
         },
         "rules": [
           {

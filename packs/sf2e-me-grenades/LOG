@@ -1,5 +1,15 @@
-2026/11/30-01:09:27.806 1710 Delete type=3 #1
-2026/11/30-01:09:27.809 27f8 Level-0 table #5: started
-2026/11/30-01:09:27.812 27f8 Level-0 table #5: 6276 bytes OK
-2026/11/30-01:09:27.813 27f8 Delete type=0 #3
-2026/11/30-01:09:27.814 27f8 Manual compaction at level-0 from '!items!meGrenadeArc0000' @ 72057594037927935 : 1 .. '!items!meGrenadeProxMin' @ 0 : 0; will stop at (end)
+2026/12/01-01:31:01.547 87ec Recovering log #18
+2026/12/01-01:31:01.553 87ec Delete type=0 #18
+2026/12/01-01:31:01.553 87ec Delete type=3 #16
+2026/12/01-01:31:01.556 a160 Level-0 table #24: started
+2026/12/01-01:31:01.559 a160 Level-0 table #24: 6276 bytes OK
+2026/12/01-01:31:01.560 a160 Delete type=0 #22
+2026/12/01-01:31:01.561 a160 Manual compaction at level-0 from '!items!meGrenadeArc0000' @ 72057594037927935 : 1 .. '!items!meGrenadeProxMin' @ 0 : 0; will stop at (end)
+2026/12/01-01:31:01.561 a160 Manual compaction at level-1 from '!items!meGrenadeArc0000' @ 72057594037927935 : 1 .. '!items!meGrenadeProxMin' @ 0 : 0; will stop at '!items!meGrenadeProxMin' @ 30 : 1
+2026/12/01-01:31:01.561 a160 Compacting 1@1 + 1@2 files
+2026/12/01-01:31:01.564 a160 Generated table #25@1: 6 keys, 6276 bytes
+2026/12/01-01:31:01.564 a160 Compacted 1@1 + 1@2 files => 6276 bytes
+2026/12/01-01:31:01.565 a160 compacted to: files[ 0 0 1 0 0 0 0 ]
+2026/12/01-01:31:01.566 a160 Delete type=2 #20
+2026/12/01-01:31:01.566 a160 Delete type=2 #24
+2026/12/01-01:31:01.566 a160 Manual compaction at level-1 from '!items!meGrenadeProxMin' @ 30 : 1 .. '!items!meGrenadeProxMin' @ 0 : 0; will stop at (end)

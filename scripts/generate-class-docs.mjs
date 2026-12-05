@@ -12,7 +12,7 @@ import { readFile, writeFile, mkdir, readdir } from 'fs/promises';
 import { join } from 'path';
 import {
   bakeLevel, flattenEnrichers, indexPacks, summarizeClass, loadClassContent, sharedProficiencyFeatures, ordinalLevel, listLevels,
-  shieldEffect, baseShield, combatFrames, boostLabels, weaponTraitKey, oneDieWeapons,
+  shieldEffect, baseShield, combatFrames, boostLabels, weaponTraitKey, oneDieWeapons, itemNoteGroups,
 } from './doc-helpers.mjs';
 
 const SRC = 'src/packs';
@@ -311,7 +311,7 @@ function weaponMd(list, heading) {
     const traits = (s.traits?.value ?? []).filter(t => !['tech', 'common'].includes(t)).join(', ') || '—';
     L.push(`| ${w.name} | ${s.level?.value ?? '?'} | ${s.bulk?.value ?? '?'} | ${credits(s)} | ${s.damage?.dice ?? '?'}${s.damage?.die ?? ''} | ${DTYPE[s.damage?.damageType] ?? s.damage?.damageType ?? '?'} | ${s.range ?? '—'} ft | ${traits} |`);
   }
-  L.push('');
+  L.push('', ...notesMd(list));
   return L;
 }
 
@@ -322,8 +322,30 @@ function armorMd(list, heading) {
     const s = a.system;
     L.push(`| ${a.name} | ${s.level?.value ?? 0} | ${s.bulk?.value ?? '?'} | ${credits(s)} | +${s.acBonus ?? '?'} | ${s.dexCap ?? '?'} | ${s.checkPenalty ?? 0} | ${s.speedPenalty ?? 0} | ${s.strength ?? '?'} |`);
   }
-  L.push('');
+  L.push('', ...notesMd(list));
   return L;
+}
+
+// Each item's own Foundry text, under its table: the table carries the numbers, this the rules and flavour.
+function notesMd(list) {
+  return itemNoteGroups(list).flatMap(({ label, html }) => [`**${label}.** ${htmlToMd(html)}`, '']);
+}
+
+const CAST_TIME = { 1: '◆', 2: '◆◆', 3: '◆◆◆', reaction: '↺', free: '◇' };
+
+// A spell a feat grants (Unity), printed as Foundry has it.
+function renderSpell(spell) {
+  const s = spell.system;
+  const traits = s.traits?.value ?? [];
+  const rank = `${traits.includes('focus') ? 'Focus' : 'Spell'} ${s.level?.value ?? 1}`;
+  const facts = [
+    s.time?.value && `**Cast** ${CAST_TIME[s.time.value] ?? s.time.value}`,
+    s.range?.value && `**Range** ${s.range.value}`,
+    s.area?.value && `**Area** ${s.area.value}-foot ${s.area.type}`,
+    s.target?.value && `**Targets** ${s.target.value}`,
+    s.duration?.value && `**Duration** ${s.duration.value}`,
+  ].filter(Boolean).join('; ');
+  return [`#### ${spell.name} — ${rank}`, '', `*${traits.map(titleCase).join(', ')}*`, '', facts, '', htmlToMd(s.description?.value ?? '')].join('\n');
 }
 
 // Mods and field gear print in full, like grenades: a table could only carry a clipped first sentence.
@@ -387,10 +409,11 @@ function renderEquipment(weapons, armors, weaponMods, armorMods, grenades, shiel
     L.push(`| ${s.name.replace(' - ', ' — ')} | ${s.system.level?.value ?? '?'} | ${credits(s.system)} | ${shieldEffect(s, base)} |`);
   }
   L.push('', '*Only one HP Mod and one Regen Mod can be installed at a time.*', '');
+  L.push(...notesMd(shields.filter(x => shieldEffect(x, base))));
   L.push('#### Combat Frames', '');
   L.push('| Frame | Armor Points |', '|---|---|');
   for (const f of combatFrames(shields)) L.push(`| ${f.name} | ${f.armor} |`);
-  L.push('');
+  L.push('', ...notesMd(shields.filter(x => combatFrames([x]).length)));
   L.push('#### Biotic Barrier', '');
   L.push(BARRIER_SUMMARY, '');
 
@@ -403,7 +426,7 @@ function renderEquipment(weapons, armors, weaponMods, armorMods, grenades, shiel
     const rarity = a.system.traits?.rarity && a.system.traits.rarity !== 'common' ? ` *(${a.system.traits.rarity})*` : '';
     L.push(`| ${a.name}${rarity} | ${a.system.level?.value ?? '?'} | ${credits(a.system)} | −${s.recharge} | ${s.recharge >= 3 ? '1 round (first power each turn), then 2' : `${4 - s.recharge} rounds`} | ${power} |`);
   }
-  L.push('');
+  L.push('', ...notesMd(amps));
 
   L.push(...itemEntriesMd(weaponMods, 'Weapon Modifications', 'Weapon mods install into a single weapon and provide passive or triggered bonuses. Most weapons accept one mod.'));
   L.push(...itemEntriesMd(armorMods, 'Armor Modifications', 'Armor mods install into a single suit of armor. Most armors accept one mod.'));
@@ -469,7 +492,7 @@ function renderNpcs(factions) {
 }
 
 
-function renderFeats(classFeatSets, ancestryFeats, ancestries, generalFeats) {
+function renderFeats(classFeatSets, ancestryFeats, ancestries, generalFeats, spells = []) {
   const L = ['## FEATS', ''];
   L.push('*Class feats by class, an index of racial (ancestry) feats, and the powers and feats several classes share.*', '');
   L.push('---', '');
@@ -509,6 +532,11 @@ function renderFeats(classFeatSets, ancestryFeats, ancestries, generalFeats) {
   L.push('*Powers and feats shared by two or more classes. Each class\'s feat table lists the ones it can take.*', '');
   L.push('**Power Scaling.** A power\'s entry prints its dice at 1st level. All of a biotic power\'s, tech power\'s or grenade feat\'s dice are **doubled at 4th level, tripled at 8th, and multiplied by 4 at 12th, by 5 at 16th and by 6 at 20th**: Warp\'s 2d6 on a failed save is 6d6 at 8th level and 12d6 at 20th. This covers persistent damage and any healing dice. Powers gained at higher levels print the dice for the level you gain them. Biotic Charge and Nova use their own formulas, grenade items keep their printed dice, and flat bonuses from gear and feats are added once. NPC powers follow the same rule.', '');
   for (const f of generalFeats) L.push(renderFeat(f), '', '---', '');
+  if (spells.length) {
+    L.push('### Focus Spells', '');
+    L.push('*Spells that feats grant. The feat that grants each one is listed above.*', '');
+    for (const sp of spells) L.push(renderSpell(sp), '', '---', '');
+  }
   return L;
 }
 
@@ -785,7 +813,8 @@ async function main() {
     .sort((a, b) => (a.system.level.value - b.system.level.value) || a.name.localeCompare(b.name));
 
   lines.push(...renderBackgrounds(backgrounds));
-  lines.push(...renderFeats(classFeatSets, ancestryFeats, ancestries, generalFeats));
+  const spells = [...await loadDir('me-biotic-powers'), ...await loadDir('me-tech-powers')].filter((i) => i.type === 'spell');
+  lines.push(...renderFeats(classFeatSets, ancestryFeats, ancestries, generalFeats, spells));
   lines.push(...renderEquipment(weapons, armors, weaponMods, armorMods, grenades, shields, amps, fieldGear));
   lines.push(...renderBestiary(npcFactions, creatures, vehicles, ships));
   lines.push(...renderShieldMechanics(shields));

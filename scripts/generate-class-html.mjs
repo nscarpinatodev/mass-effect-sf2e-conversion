@@ -5,7 +5,7 @@ import { readFile, writeFile, mkdir, readdir } from 'fs/promises';
 import { join } from 'path';
 import {
   bakeLevel, flattenEnrichers, indexPacks, summarizeClass, loadClassContent, sharedProficiencyFeatures, ordinalLevel, listLevels,
-  shieldEffect, baseShield, combatFrames, boostLabels, weaponTraitKey, oneDieWeapons,
+  shieldEffect, baseShield, combatFrames, boostLabels, weaponTraitKey, oneDieWeapons, itemNoteGroups,
 } from './doc-helpers.mjs';
 
 const SRC = 'src/packs';
@@ -1074,6 +1074,12 @@ body{
 .mech-ability p{margin:0.06rem 0;color:#bccfe2;font-size:0.578rem;line-height:1.36}
 .mech-ability ul{margin:0.08rem 0 0.08rem 0.8rem;color:#bccfe2;font-size:0.578rem}
 .ancestry-sub{font-family:'Korataki',sans-serif;font-size:0.75rem;text-transform:uppercase;letter-spacing:0.07em;color:#0f2034;padding:0.26rem 0.75rem;background:#e2e8f0;margin:0}
+.item-notes{columns:2;column-gap:1.2rem;padding:0.45rem 0.9rem 0.6rem;font-size:0.68rem;line-height:1.45;color:#1a1a2e}
+.item-note{break-inside:avoid;page-break-inside:avoid;margin:0 0 0.4rem}
+.item-note p{margin:0 0 0.2rem}
+.item-note table{border-collapse:collapse;margin:0.3rem 0;font-size:0.95em}
+.item-note td,.item-note th{border:1px solid #e2e8f0;padding:0.08rem 0.45rem;text-align:left}
+.item-note-name{color:#0f2034}
 .heritage-block{padding:0.35rem 0.9rem;font-size:0.7rem;line-height:1.45;color:#1a1a2e;break-inside:avoid;page-break-inside:avoid}
 .heritage-block p{margin:0 0 0.25rem}
 .heritage-block .prof-classes{color:#4a5568;font-style:italic;font-size:0.66rem}
@@ -1428,7 +1434,7 @@ function partDivider(id, eyebrow, title, blurb) {
 
 // Feats: class feats grouped by class, then racial (ancestry) feats, then
 // general & skill feats. Full text lives here; class sections carry an index.
-function renderFeatsSection(classFeatSets, ancestryFeats, ancestries, generalByPack) {
+function renderFeatsSection(classFeatSets, ancestryFeats, ancestries, generalByPack, spells = []) {
   let body = `<h3 class="section-bar" style="background:#0f2034" id="feats-class">Class Feats</h3>`;
   for (const { cls, feats } of classFeatSets) {
     const colors = CLASS_COLORS[cls.name];
@@ -1471,6 +1477,11 @@ function renderFeatsSection(classFeatSets, ancestryFeats, ancestries, generalByP
   body += `<p class="section-intro">Powers and feats shared by two or more classes. Each class's feat table lists the ones it can take.</p>`;
   body += `<p class="section-intro"><strong>Power Scaling.</strong> A power's entry prints its dice at 1st level. All of a biotic power's, tech power's or grenade feat's dice are <strong>doubled at 4th level, tripled at 8th, and multiplied by 4 at 12th, by 5 at 16th and by 6 at 20th</strong>: Warp's 2d6 on a failed save is 6d6 at 8th level and 12d6 at 20th. This covers persistent damage and any healing dice. Powers gained at higher levels print the dice for the level you gain them. Biotic Charge and Nova use their own formulas, grenade items keep their printed dice, and flat bonuses from gear and feats are added once. NPC powers follow the same rule.</p>`;
   body += renderGeneralPacks(generalByPack);
+  if (spells.length) {
+    body += `<h3 class="section-bar" style="background:#0f2034" id="feats-spells">Focus Spells</h3>`;
+    body += `<p class="section-intro">Spells that feats grant. The feat that grants each one is listed above.</p>`;
+    body += `<div class="equipment-table-wrap"><div class="entry-grid">${spells.map(renderSpellEntry).join('\n')}</div></div>`;
+  }
 
   return `<section class="general-section" id="feats">
 <div class="class-main">
@@ -1759,6 +1770,34 @@ function creditPrice(sys) {
   return `${(Math.round(total * 100) / 100).toLocaleString('en-US')} cr`;
 }
 
+// Each item's own Foundry text, under its table: the table carries the numbers, this the rules and flavour.
+function itemNotes(list) {
+  const notes = itemNoteGroups(list).map(({ label, html }) => {
+    const name = `<strong class="item-note-name">${label}.</strong> `;
+    return `<div class="item-note">${/^<p>/.test(html) ? html.replace(/^<p>/, `<p>${name}`) : `${name}${html}`}</div>`;
+  }).join('\n');
+  return notes ? `<div class="item-notes">${notes}</div>` : '';
+}
+
+const CAST_TIME = { 1: '◆', 2: '◆◆', 3: '◆◆◆', reaction: '↺', free: '◇' };
+
+// A spell a feat grants (Unity), printed as Foundry has it.
+function renderSpellEntry(spell) {
+  const s = spell.system;
+  const traits = s.traits?.value ?? [];
+  const rank = `${traits.includes('focus') ? 'FOCUS' : 'SPELL'} ${s.level?.value ?? 1}`;
+  const facts = [
+    s.range?.value && `<strong>Range</strong> ${s.range.value}`,
+    s.area?.value && `<strong>Area</strong> ${s.area.value}-foot ${s.area.type}`,
+    s.target?.value && `<strong>Targets</strong> ${s.target.value}`,
+    s.duration?.value && `<strong>Duration</strong> ${s.duration.value}`,
+  ].filter(Boolean).join('; ');
+  const sym = CAST_TIME[s.time?.value] ? `<span class="feat-action-sym">${CAST_TIME[s.time.value]}</span>` : '';
+  return `<div class="feat-entry"><div class="feat-header"><div class="feat-name-line"><span class="feat-name">${spell.name}</span>${sym}</div><div class="feat-level-badge">${rank}</div></div>`
+    + `<div class="feat-traits">${traits.map((t) => `<span class="trait-badge">${t}</span>`).join('')}</div>`
+    + `${facts ? `<p class="feat-prereq">${facts}</p>` : ''}<div class="feat-description">${s.description?.value ?? ''}</div></div>`;
+}
+
 function weaponTable(weapons, heading) {
   const DTYPE = { piercing:'P', bludgeoning:'B', slashing:'S', electricity:'E', fire:'Fire', cold:'Cold', force:'Force', void:'Void' };
   const rows = [...weapons].sort((a,b) => (a.system.level?.value??0)-(b.system.level?.value??0) || a.name.localeCompare(b.name)).map(w => {
@@ -1772,7 +1811,7 @@ function weaponTable(weapons, heading) {
   }).join('\n');
   return `<div class="equipment-subsection"><h4 class="equip-table-title">${heading}</h4><div class="equipment-table-wrap">
     <table class="data-table"><thead><tr><th>Name</th><th>Lvl</th><th>Bulk</th><th>Credits</th><th>Damage</th><th>Range</th><th>Traits</th></tr></thead><tbody>${rows}</tbody></table>
-  </div></div>`;
+  </div>${itemNotes(weapons)}</div>`;
 }
 
 function armorTable(armors, heading) {
@@ -1783,7 +1822,7 @@ function armorTable(armors, heading) {
   }).join('\n');
   return `<div class="equipment-subsection"><h4 class="equip-table-title">${heading}</h4><div class="equipment-table-wrap">
     <table class="data-table"><thead><tr><th>Name</th><th>Lvl</th><th>Bulk</th><th>Credits</th><th>AC</th><th>Dex Cap</th><th>Check</th><th>Speed</th><th>Str</th></tr></thead><tbody>${rows}</tbody></table>
-  </div></div>`;
+  </div>${itemNotes(armors)}</div>`;
 }
 
 // Mods and field gear print in full, like grenades: a table could only carry a clipped first sentence.
@@ -1864,15 +1903,15 @@ function renderEquipmentSection(weapons, armors, weaponMods, armorMods, grenades
   <p class="section-intro">A bio-amp plugs into a biotic's implant. Biotic powers cool down for <strong>4 rounds, less the Recharge of the amp you wear</strong> (minimum 1); powers with a fixed cooldown of their own, such as Biotic Charge, keep it. A 1-round cooldown goes only to the first biotic power used each turn (Nova apart): any others that turn take 2 rounds. Power adds an item bonus to biotic power damage and class DC, and Hit Points to the Biotic Barrier. Amps don't stack: wearing more than one gives only the highest of each bonus.</p>
   <div class="equipment-subsection"><div class="equipment-table-wrap">
     <table class="data-table"><thead><tr><th>Amp</th><th>Lvl</th><th>Credits</th><th>Recharge</th><th>Cooldown</th><th>Power</th></tr></thead><tbody>${ampRows}</tbody></table>
-  </div></div>
+  </div>${itemNotes(amps)}</div>
   <h3 class="section-bar" style="background:#0f2034" id="equip-shields">Kinetic Shields &amp; Upgrades</h3>
   <p class="section-intro">Shield hardware and its upgrade mods. See <strong>Shield Mechanics</strong> for how these layers behave in play.</p>
   <div class="equipment-subsection"><div class="equipment-table-wrap">
     <table class="data-table"><thead><tr><th>Item</th><th>Lvl</th><th>Credits</th><th>Effect</th></tr></thead><tbody>${shieldRows}</tbody></table>
-  </div></div>
+  </div>${itemNotes(shields.filter(x => shieldEffect(x, base)))}</div>
   <div class="equipment-subsection"><h4 class="equip-table-title">Combat Frames</h4><div class="equipment-table-wrap">
     <table class="data-table"><thead><tr><th>Frame</th><th>Armor Points</th></tr></thead><tbody>${frameRows}</tbody></table>
-  </div></div>
+  </div>${itemNotes(shields.filter(x => combatFrames([x]).length))}</div>
   <div class="keep-together">
   <h3 class="section-bar" style="background:#0f2034" id="equip-field-gear">Medi-Gel &amp; Omni-Gel</h3>
   <p class="section-intro">Field consumables, and the dispenser upgrades that raise what a dose of medi-gel heals.</p>
@@ -1952,7 +1991,8 @@ async function main() {
   const ancestriesSection  = renderAncestriesSection(ancestries, heritages, ancestryFeats);
   const backgroundsSection = renderBackgroundsSection(backgrounds);
   const equipmentSection   = renderEquipmentSection(weapons, armors, weaponMods, armorMods, grenades, shields, amps, fieldGear);
-  const featsSection       = renderFeatsSection(classFeatSets, ancestryFeats, ancestries, sortedGeneralPacks);
+  const spells = [...await loadDir('me-biotic-powers'), ...await loadDir('me-tech-powers')].filter((i) => i.type === 'spell');
+  const featsSection       = renderFeatsSection(classFeatSets, ancestryFeats, ancestries, sortedGeneralPacks, spells);
   const bestiarySection    = renderBestiarySection(npcFactions, creatures, { vehicles, ships });
   const shieldSection      = renderShieldMechanicsSection(shields);
 
@@ -1973,6 +2013,7 @@ async function main() {
     sub('feats-class', 'Class Feats', '2.6rem'),
     sub('feats-racial', 'Racial Feats', '2.6rem'),
     sub('feats-general', 'General &amp; Skill Feats', '2.6rem'),
+    ...(spells.length ? [sub('feats-spells', 'Focus Spells', '2.6rem')] : []),
     sub('equipment', 'Equipment'),
     sub('equip-weapons', 'Weapons', '2.6rem'),
     sub('equip-weapon-mods', 'Weapon Mods', '2.6rem'),

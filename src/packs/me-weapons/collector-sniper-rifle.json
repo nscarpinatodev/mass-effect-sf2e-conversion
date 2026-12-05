@@ -11,7 +11,7 @@
   "system": {
     "description": {
       "gm": "",
-      "value": "<p>The Collector Sniper Rifle projects a sustained beam of superheated particle energy rather than discrete kinetic rounds. Recovered from Collector casualties during the Suicide Mission, its biological ammunition reservoir requires no conventional heat sinks. The beam burns through barriers and scorches everything behind them, delivering incendiary damage at extreme range with a precision that implies the weapon was designed to assassinate specific targets rather than engage formations.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade (a greater striking rune in Pathfinder) and a second at paragon grade (major striking).</p>"
+      "value": "<p>The Collector Sniper Rifle projects a sustained beam of superheated particle energy rather than discrete kinetic rounds. Recovered from Collector casualties during the Suicide Mission, its biological ammunition reservoir requires no conventional heat sinks. The beam burns through barriers and scorches everything behind them, delivering incendiary damage at extreme range with a precision that implies the weapon was designed to assassinate specific targets rather than engage formations.</p><p><strong>Grades:</strong> This weapon rolls one more damage die at elite grade and a second at paragon grade.</p>"
     },
     "rules": [
       {
